@@ -3,6 +3,7 @@ import type { ChangeEvent, FormEvent } from 'react';
 import { ArrowUpRight, Check, LoaderCircle } from 'lucide-react';
 import { submitLead } from '../../lib/leadSubmission';
 import { services } from '../../data/services';
+import { INFO_EMAIL } from '../../lib/site';
 
 type Fields = { name: string; email: string; company: string; service: string; description: string; budget: string };
 type Errors = Partial<Record<keyof Fields, string>>;
@@ -79,7 +80,7 @@ export function ContactSection() {
         <div className="field"><label htmlFor="description">A little about your project <span aria-hidden="true">*</span></label><textarea {...fieldProps('description')} rows={5} minLength={20} maxLength={6000} required placeholder="What are you looking to build or improve? What problem would you like to solve?" /><p className="field-hint" id="description-hint">A few sentences are enough to get started.</p>{error('description')}</div>
         <div className="field"><label htmlFor="budget">Approximate budget <span className="optional">(optional)</span></label><input {...fieldProps('budget')} placeholder="An estimate or range, including currency" maxLength={120} /></div>
       </fieldset>
-      {status === 'error' ? <div className="submit-error" role="alert" tabIndex={-1} ref={feedbackRef}><strong>Your inquiry couldn’t be sent.</strong><p>Please try again. You can also email <a href="mailto:mesingh9719@gmail.com">mesingh9719@gmail.com</a> directly. Your details are still here.</p></div> : null}
+      {status === 'error' ? <div className="submit-error" role="alert" tabIndex={-1} ref={feedbackRef}><strong>Your inquiry couldn’t be sent.</strong><p>Please try again. You can also email <a href={`mailto:${INFO_EMAIL}`}>{INFO_EMAIL}</a> directly. Your details are still here.</p></div> : null}
       <button className="button button-primary submit-button" type="submit" disabled={status === 'sending'}>{status === 'sending' ? <>Sending your inquiry <LoaderCircle className="loading-icon" size={18} aria-hidden="true" /></> : <>Send Project Inquiry <ArrowUpRight size={18} aria-hidden="true" /></>}</button>
       <p className="form-note">We’ll use these details to respond to your project inquiry.</p>
     </form>

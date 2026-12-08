@@ -33,6 +33,12 @@ export function HomePage() {
       </Reveal>)}</div>
       <div className="services-bottom"><p>Not sure where to start? That’s what the first conversation is for.</p><a className="text-link" href="/services/">View all services <ArrowRight size={17} aria-hidden="true" /></a></div>
     </div></section>
+    <section className="section featured-work-section" id="work" aria-labelledby="work-title"><div className="container">
+      <Reveal className="section-heading"><div><p className="eyebrow">OUR WORK</p><h2 id="work-title">Software we’ve built<br />and run ourselves.</h2></div><p>See how we approach a real product, from the problem to the finished system.</p></Reveal>
+      <Reveal className="featured-work"><div><p className="eyebrow">CASE STUDY / SAAS CRM</p><h3>Synchronic: a WhatsApp CRM for small sales teams</h3><p>We designed and built a lead management CRM that captures enquiries from Meta, Instagram, Google Ads, and website forms, replies automatically on WhatsApp, and gives every lead an owner and a next step.</p><div className="hero-actions"><a className="button button-primary" href="/case-studies/synchronic-whatsapp-crm/">Read the case study <ArrowRight size={18} aria-hidden="true" /></a><a className="text-link" href="https://thesynchronic.tech/" target="_blank" rel="noopener">Visit thesynchronic.tech <ArrowUpRight size={17} aria-hidden="true" /></a></div></div>
+        <ul>{['Lead capture from ads, forms, and spreadsheets', 'Instant WhatsApp replies and auto-assignment', 'Shared inbox and daily follow-up lists', 'Pipelines, reports, quotes, and GST invoices'].map(item => <li key={item}><Check size={15} aria-hidden="true" />{item}</li>)}</ul>
+      </Reveal>
+    </div></section>
     <section className="section why-section" id="why-us" aria-labelledby="why-title"><div className="container why-grid">
       <Reveal className="why-intro"><p className="eyebrow">WHY TECHSYNCHRONIC</p><h2 id="why-title">Built for your business.<br /><span>With the bigger<br />picture in mind.</span></h2><p>Good software should make things easier. We focus on what your business needs today, while leaving room for where it goes tomorrow.</p><a className="text-link" href="/about/">Get to know us <ArrowRight size={17} aria-hidden="true" /></a></Reveal>
       <div className="benefits">{benefits.map((benefit, index) => <Reveal className="benefit" key={benefit.title} delay={index * 0.08}><span className="check-icon"><Check size={16} aria-hidden="true" /></span><div><h3>{benefit.title}</h3><p>{benefit.description}</p></div></Reveal>)}</div>

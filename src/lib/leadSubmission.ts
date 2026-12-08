@@ -1,5 +1,7 @@
-const PRIMARY_LEAD_EMAIL = 'mesingh9719@gmail.com';
-const SECONDARY_LEAD_EMAIL = 'susingh9719@gmail.com';
+import { CONTACT_EMAIL, INFO_EMAIL } from './site';
+
+const PRIMARY_LEAD_EMAIL = INFO_EMAIL;
+const SECONDARY_LEAD_EMAIL = CONTACT_EMAIL;
 const LEAD_ENDPOINT = `https://formsubmit.co/ajax/${PRIMARY_LEAD_EMAIL}`;
 
 export async function submitLead(subject: string, fields: Record<string, string>) {

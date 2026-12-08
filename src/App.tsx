@@ -6,6 +6,8 @@ import { HomePage } from './pages/HomePage';
 import { ServicesPage } from './pages/ServicesPage';
 import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
+import { SynchronicCaseStudyPage } from './pages/SynchronicCaseStudyPage';
+import { SITE_URL } from './lib/site';
 import { getPage } from './lib/pages';
 import { AnimationProvider } from './components/animation/AnimationProvider';
 import { SiteParticles } from './components/animation/SiteParticles';
@@ -34,13 +36,15 @@ export default function App({ pathname = typeof window === 'undefined' ? '/' : w
     for (const [selector, content] of Object.entries(metadata)) {
       document.querySelector(selector)?.setAttribute('content', content);
     }
-  }, [page.title, page.description]);
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', SITE_URL + page.path);
+    document.querySelector('meta[property="og:url"]')?.setAttribute('content', SITE_URL + page.path);
+  }, [page.title, page.description, page.path]);
   return <AnimationProvider>
     <a className="skip-link" href="#main-content">Skip to content</a>
     <Navbar currentPage={page.id} />
     <main id="main-content" tabIndex={-1}>
       <SiteParticles />
-      {page.id === 'home' ? <HomePage /> : page.id === 'services' ? <ServicesPage /> : page.id === 'about' ? <AboutPage /> : page.id === 'contact' ? <ContactPage /> : (
+      {page.id === 'home' ? <HomePage /> : page.id === 'services' ? <ServicesPage /> : page.id === 'about' ? <AboutPage /> : page.id === 'contact' ? <ContactPage /> : page.id === 'synchronic' ? <SynchronicCaseStudyPage /> : (
         <section className="container page-intro not-found">
           <p className="eyebrow">PAGE NOT FOUND</p><h1>Let’s get you<br />back on track.</h1>
           <p className="lead">This page may have moved. Explore our services or tell us what you’re looking to build.</p>
