@@ -8,7 +8,7 @@ const externalLink = { href: SYNCHRONIC_URL, target: '_blank', rel: 'noopener' }
 
 export function SynchronicCaseStudyPage() {
   return <>
-    <nav className="container breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/services/#custom-software">Custom software</a></li><li aria-current="page">Synchronic case study</li></ol></nav>
+    <nav className="container breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/services/custom-software-development/">Custom software</a></li><li aria-current="page">Synchronic case study</li></ol></nav>
 
     <Reveal as="section" className="container page-intro case-intro" staggerChildren>
       <p className="eyebrow" data-reveal-item><span className="blue-line" />CASE STUDY / SAAS CRM</p>

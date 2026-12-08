@@ -1,0 +1,56 @@
+import { ArrowRight, ArrowUpRight, Check, MapPin } from 'lucide-react';
+import { Reveal } from '../components/animation/Reveal';
+import { Process } from '../components/common/Process';
+import { ProjectCTA } from '../components/common/ProjectCTA';
+import { services } from '../data/services';
+import { serviceDetails } from '../data/serviceDetails';
+import { pages, servicePath } from '../lib/pages';
+import { ADDRESS } from '../lib/site';
+
+export function ServiceDetailPage({ serviceId }: { serviceId: string }) {
+  const service = services.find(item => item.id === serviceId)!;
+  const detail = serviceDetails[serviceId];
+  const others = services.filter(item => item.id !== serviceId);
+  const contactHref = `/contact/?service=${service.id}`;
+  return <>
+    <nav className="container breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/services/">Services</a></li><li aria-current="page">{service.name}</li></ol></nav>
+
+    <Reveal as="section" className="container page-intro case-intro" staggerChildren>
+      <p className="eyebrow" data-reveal-item><span className="blue-line" />{detail.eyebrow}</p>
+      <h1 data-reveal-item>{detail.h1[0]}<br /><span>{detail.h1[1]}</span></h1>
+      <p className="lead" data-reveal-item>{detail.intro}</p>
+      <div className="hero-actions" data-reveal-item><a className="button button-primary" href={contactHref}>Discuss your project <ArrowUpRight size={18} aria-hidden="true" /></a><a className="text-link" href="#what-we-build">What we build <ArrowRight size={17} aria-hidden="true" /></a></div>
+      <p className="hero-note service-location" data-reveal-item><MapPin size={14} aria-hidden="true" />Based in {ADDRESS.street}, {ADDRESS.city}. Working with businesses across Delhi NCR and India.</p>
+    </Reveal>
+
+    <section className="container section" aria-labelledby="service-problems-title">
+      <Reveal className="section-heading"><div><p className="eyebrow">THE PROBLEMS WE SOLVE</p><h2 id="service-problems-title">Sound familiar?</h2></div><p>{service.fit}</p></Reveal>
+      <div className="principles-grid">{detail.problems.map((item, index) => <Reveal as="article" key={item.title} delay={index * 0.08}><span className="eyebrow">0{index + 1}</span><h3>{item.title}</h3><p>{item.description}</p></Reveal>)}</div>
+    </section>
+
+    <section className="section why-section" id="what-we-build" aria-labelledby="service-build-title"><div className="container service-detail service-detail-page">
+      <Reveal className="service-detail-intro"><div className="detail-label"><service.icon size={23} strokeWidth={1.5} aria-hidden="true" /><span>WHAT WE BUILD</span></div><h2 id="service-build-title">{service.title}</h2><p>{service.detail}</p><a className="text-link" href={contactHref}>Tell us what you need <ArrowUpRight size={17} aria-hidden="true" /></a></Reveal>
+      <Reveal className="service-detail-offerings" delay={0.08}><h3>Services include</h3><ul>{service.offerings.map(offering => <li key={offering}><Check size={15} aria-hidden="true" />{offering}</li>)}</ul><div className="fit-note"><h3>Who we work with</h3><ul className="fit-list">{detail.forWho.map(item => <li key={item}>{item}</li>)}</ul></div></Reveal>
+    </div></section>
+
+    {detail.caseStudy ? <section className="container section featured-work-section service-case" aria-labelledby="service-case-title">
+      <Reveal className="featured-work"><div><p className="eyebrow">CASE STUDY</p><h3 id="service-case-title">Synchronic: a WhatsApp CRM for small sales teams</h3><p>{detail.caseStudy}</p><div className="hero-actions"><a className="button button-primary" href={pages.synchronic.path}>Read the case study <ArrowRight size={18} aria-hidden="true" /></a></div></div>
+        <ul>{['Lead capture from ads, forms, and spreadsheets', 'Instant WhatsApp replies and auto-assignment', 'Shared inbox and daily follow-up lists', 'Pipelines, reports, quotes, and GST invoices'].map(item => <li key={item}><Check size={15} aria-hidden="true" />{item}</li>)}</ul>
+      </Reveal>
+    </section> : null}
+
+    <Process />
+
+    <section className="container section case-faq" aria-labelledby="service-faq-title">
+      <Reveal className="section-heading"><div><p className="eyebrow">QUESTIONS</p><h2 id="service-faq-title">{service.name} FAQs</h2></div></Reveal>
+      <div className="faq-list">{detail.faqs.map(faq => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</div>
+    </section>
+
+    <section className="container section related-services" aria-labelledby="related-title">
+      <Reveal className="section-heading"><div><p className="eyebrow">MORE SERVICES</p><h2 id="related-title">One partner for<br />the whole project.</h2></div></Reveal>
+      <div className="case-industries">{others.map(item => <Reveal as="article" key={item.id}><h3><a href={servicePath(item.id)}>{item.name} <ArrowUpRight size={16} aria-hidden="true" /></a></h3><p>{item.description}</p></Reveal>)}</div>
+    </section>
+
+    <ProjectCTA />
+  </>;
+}

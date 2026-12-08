@@ -7,6 +7,7 @@ import { ServicesPage } from './pages/ServicesPage';
 import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
 import { SynchronicCaseStudyPage } from './pages/SynchronicCaseStudyPage';
+import { ServiceDetailPage } from './pages/ServiceDetailPage';
 import { SITE_URL } from './lib/site';
 import { getPage } from './lib/pages';
 import { AnimationProvider } from './components/animation/AnimationProvider';
@@ -44,7 +45,7 @@ export default function App({ pathname = typeof window === 'undefined' ? '/' : w
     <Navbar currentPage={page.id} />
     <main id="main-content" tabIndex={-1}>
       <SiteParticles />
-      {page.id === 'home' ? <HomePage /> : page.id === 'services' ? <ServicesPage /> : page.id === 'about' ? <AboutPage /> : page.id === 'contact' ? <ContactPage /> : page.id === 'synchronic' ? <SynchronicCaseStudyPage /> : (
+      {page.id === 'home' ? <HomePage /> : page.id === 'services' ? <ServicesPage /> : page.id === 'about' ? <AboutPage /> : page.id === 'contact' ? <ContactPage /> : page.id === 'synchronic' ? <SynchronicCaseStudyPage /> : 'serviceId' in page ? <ServiceDetailPage serviceId={page.serviceId} /> : (
         <section className="container page-intro not-found">
           <p className="eyebrow">PAGE NOT FOUND</p><h1>Let’s get you<br />back on track.</h1>
           <p className="lead">This page may have moved. Explore our services or tell us what you’re looking to build.</p>

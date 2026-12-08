@@ -1,5 +1,6 @@
 import { ArrowRight, ArrowUpRight, Check, MoveDownRight } from 'lucide-react';
 import { services } from '../data/services';
+import { servicePath } from '../lib/pages';
 import { BusinessDiagram } from '../components/hero/BusinessDiagram';
 import { Process } from '../components/common/Process';
 import { ProjectCTA } from '../components/common/ProjectCTA';
@@ -27,9 +28,9 @@ export function HomePage() {
       <Reveal className="section-heading"><div><p className="eyebrow">WHAT WE DO</p><h2 id="services-title">The right expertise.<br />One development partner.</h2></div><p>Practical digital solutions for the way you work.<br className="desktop-break" /> From a better website to a business-wide system.</p></Reveal>
       <div className="services-grid">{services.map((service, index) => <Reveal as="article" className="service-item" key={service.id} delay={(index % 2) * 0.08}>
         <div className="service-top"><service.icon size={25} strokeWidth={1.5} aria-hidden="true" /><span>{service.number}</span></div>
-        <h3><a href={`/services/#${service.id}`}>{service.name}<ArrowUpRight size={21} aria-hidden="true" /></a></h3>
+        <h3><a href={servicePath(service.id)}>{service.name}<ArrowUpRight size={21} aria-hidden="true" /></a></h3>
         <p>{service.description}</p><ul className="service-examples">{service.examples.map(example => <li key={example}>{example}</li>)}</ul>
-        <a className="text-link service-learn" href={`/services/#${service.id}`}>Explore {service.name.toLowerCase()} <ArrowRight size={16} aria-hidden="true" /></a>
+        <a className="text-link service-learn" href={servicePath(service.id)}>Explore {service.name.toLowerCase()} <ArrowRight size={16} aria-hidden="true" /></a>
       </Reveal>)}</div>
       <div className="services-bottom"><p>Not sure where to start? That’s what the first conversation is for.</p><a className="text-link" href="/services/">View all services <ArrowRight size={17} aria-hidden="true" /></a></div>
     </div></section>

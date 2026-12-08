@@ -262,6 +262,26 @@ h3 { font-size: 19px; letter-spacing: -.55px; line-height: 1.4; }
 .breadcrumbs a:hover { color: var(--blue-ink); }
 .case-intro { padding-top: 40px; }
 .featured-work-section { padding-top: 0; }
+.service-case { padding-top: 100px; }
+.service-location { align-items: flex-start; font-size: 11px; color: #59626e; }
+.service-location svg { color: var(--blue-ink); margin-top: 2px; }
+.service-detail-page { border-top: 0; padding-block: 0; }
+.fit-list { margin: 8px 0 0 !important; padding-left: 18px !important; list-style: disc !important; }
+.fit-list li { display: list-item !important; font-size: 12px; padding-block: 3px !important; color: var(--muted); }
+.service-detail h2 a:hover { color: var(--blue-ink); }
+.service-detail-intro .text-link + .text-link { margin-left: 22px; }
+.related-services { padding-top: 0; }
+.related-services h3 a { display: inline-flex; align-items: center; gap: 8px; }
+.related-services h3 a:hover { color: var(--blue-ink); }
+.footer-address { font-style: normal; margin-top: 10px; }
+.footer-address a { display: flex; flex-direction: column; font-size: 10px; line-height: 1.7; color: #59626f; }
+.footer-address a:hover { color: var(--blue-ink); }
+.contact-visit { margin-top: 24px; }
+.contact-address { font-style: normal; }
+.contact-address a { display: inline-grid; grid-template-columns: auto auto; column-gap: 12px; font-size: 13px; line-height: 1.8; }
+.contact-address a span { grid-column: 1; }
+.contact-address a svg { grid-column: 2; grid-row: 1; align-self: center; }
+.contact-address a:hover { color: var(--blue-ink); }
 .case-intro .hero-actions { margin-top: 32px; }
 .case-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px; margin: 55px 0 0; padding-top: 26px; border-top: 1px solid var(--border); }
 .case-facts dt { font-size: 9px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: #59626e; }
