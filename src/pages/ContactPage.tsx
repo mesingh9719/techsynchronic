@@ -1,7 +1,80 @@
-import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight, MessageCircle } from 'lucide-react';
 import { ContactSection } from '../components/contact/ContactSection';
 import { ADDRESS_LINES, CONTACT_EMAILS, MAP_URL } from '../lib/site';
+import { contactTimeline } from '../data/solutions';
 import { Reveal } from '../components/animation/Reveal';
+
 export function ContactPage() {
-  return <section className="container contact-page" id="contact"><Reveal className="contact-intro"><p className="eyebrow">LET’S TALK</p><h1>What would you<br />like to <span>build?</span></h1><p className="lead">A clear brief or an early idea — either is a good place to start. Tell us a little about your business and what you have in mind.</p><div className="contact-direct"><p className="eyebrow">PREFER EMAIL?</p>{CONTACT_EMAILS.map(email => <a key={email} href={`mailto:${email}`}>{email} <ArrowUpRight size={17} aria-hidden="true" /></a>)}<p className="eyebrow contact-visit">VISIT US</p><address className="contact-address"><a href={MAP_URL} target="_blank" rel="noopener">{ADDRESS_LINES.map(line => <span key={line}>{line}</span>)}<ArrowUpRight size={17} aria-hidden="true" /></a></address></div><div className="what-next"><ArrowDownRight size={25} strokeWidth={1.5} aria-hidden="true" /><div><h2>What happens next?</h2><p>We’ll review your inquiry and get in touch to understand your requirements, answer questions, and discuss a practical next step.</p></div></div></Reveal><Reveal delay={0.1}><ContactSection /></Reveal></section>;
+  return (
+    <section className="container contact-page" id="contact">
+      <Reveal className="contact-intro">
+        <p className="eyebrow">LET’S TALK · NOIDA, INDIA</p>
+        <h1>
+          What would you
+          <br />
+          like to <span>build?</span>
+        </h1>
+        <p className="lead">
+          A clear brief or an early idea—either is a great place to start. Tell us about your business and what you want to improve, and we’ll come back with practical next steps.
+        </p>
+
+        <figure className="media-frame contact-studio-photo">
+          <img
+            src="/images/discovery-planning.jpg"
+            alt="Architecture diagram and UI wireframe sketches prepared during project discovery at TechSynchronic"
+            width={1408}
+            height={792}
+            loading="eager"
+            decoding="async"
+          />
+          <figcaption className="media-caption">
+            <strong>Discovery-first scoping</strong> — Every project starts with clear workflows before a quote is finalized.
+          </figcaption>
+        </figure>
+
+        <div className="contact-direct">
+          <p className="eyebrow">PREFER EMAIL OR WHATSAPP?</p>
+          {CONTACT_EMAILS.map(email => (
+            <a key={email} href={`mailto:${email}`}>
+              {email} <ArrowUpRight size={17} aria-hidden="true" />
+            </a>
+          ))}
+          <a href="https://wa.me/919650266046" target="_blank" rel="noopener noreferrer">
+            <MessageCircle size={15} aria-hidden="true" /> Chat on WhatsApp (+91 9650266046) <ArrowUpRight size={17} aria-hidden="true" />
+          </a>
+
+          <p className="eyebrow contact-visit">VISIT OUR STUDIO</p>
+          <address className="contact-address">
+            <a href={MAP_URL} target="_blank" rel="noopener">
+              {ADDRESS_LINES.map(line => (
+                <span key={line}>{line}</span>
+              ))}
+              <ArrowUpRight size={17} aria-hidden="true" />
+            </a>
+          </address>
+        </div>
+
+        <div className="what-next">
+          <ArrowDownRight size={25} strokeWidth={1.5} aria-hidden="true" />
+          <div>
+            <h2>What happens after you send this?</h2>
+            <ol className="contact-timeline">
+              {contactTimeline.map(item => (
+                <li key={item.step}>
+                  <span>{item.step}</span>
+                  <div>
+                    <strong>{item.title}</strong>
+                    <p>{item.detail}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </Reveal>
+      <Reveal delay={0.1}>
+        <ContactSection />
+      </Reveal>
+    </section>
+  );
 }
