@@ -1,4 +1,5 @@
 import { AppWindow, Blocks, PenTool, Smartphone } from 'lucide-react';
+import { BUSINESS } from './business';
 
 export const services = [
   {
@@ -10,7 +11,7 @@ export const services = [
     image: '/images/service-custom-software.jpg',
     imageAlt: 'Custom ERP and operations management web application displaying supplier workflow tracking, order dispatch, and automated GST invoicing',
     imageCaption: 'Operations ERP, order dispatch & automated GST invoicing',
-    stack: ['Custom CRM & ERP', 'WhatsApp & Payment APIs', 'Role-Based Portals'],
+    stack: BUSINESS.techStack.customSoftware,
     description: 'Bring your people, processes, and data together with software that works the way your business does.',
     examples: ['CRM & ERP systems', 'Business automation', 'LMS & management tools'],
     detail:
@@ -33,7 +34,7 @@ export const services = [
     image: '/images/service-web-development.jpg',
     imageAlt: 'Modern web application dashboard and clean frontend code on a sunlit developer desk',
     imageCaption: 'High-speed SaaS portals, dashboards & business websites',
-    stack: ['React & TypeScript', 'Node.js & PostgreSQL', 'Technical SEO'],
+    stack: BUSINESS.techStack.webDevelopment,
     description: 'From your first impression online to the platform your customers use every day. Fast, responsive, and easy to use.',
     examples: ['Business websites', 'Web apps & SaaS', 'Dashboards & CMS'],
     detail:
@@ -56,7 +57,7 @@ export const services = [
     image: '/images/service-ui-ux-design.jpg',
     imageAlt: 'UI/UX design system, mobile and desktop wireframes, user flow diagrams, and grid sketchbook on a design studio desk',
     imageCaption: 'Component design systems, user flows & clickable prototypes',
-    stack: ['Figma Design Systems', 'Clickable Prototypes', 'Responsive UX'],
+    stack: BUSINESS.techStack.uiUxDesign,
     description: 'Make complex things feel simple. Clear, thoughtful digital experiences built around the people who use them.',
     examples: ['Product & website design', 'Responsive interfaces', 'Website redesigns'],
     detail:
@@ -79,7 +80,7 @@ export const services = [
     image: '/images/service-mobile-apps.jpg',
     imageAlt: 'Side-by-side iOS order tracking mobile app and Android field-service task checklist app on aluminum desk docks',
     imageCaption: 'Customer booking apps & field-team mobile workflows',
-    stack: ['Android & iOS', 'Cross-Platform Apps', 'Cloud API Backend'],
+    stack: BUSINESS.techStack.mobileApps,
     description: 'Put your business in your customers’ hands with purposeful mobile apps and the backend to support them.',
     examples: ['Android & iOS', 'Cross-platform apps', 'Backend & APIs'],
     detail:

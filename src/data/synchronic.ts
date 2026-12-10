@@ -1,4 +1,5 @@
 import { BarChart3, Inbox, ListChecks, MessageCircle, ReceiptText, Target } from 'lucide-react';
+import { BUSINESS } from './business';
 
 // Everything here describes Synchronic as it is live at thesynchronic.tech.
 // Keep it factual: no invented clients, metrics, or prices.
@@ -45,7 +46,35 @@ export const synchronicIntegrations = ['Meta lead ads', 'Instagram', 'Google Ads
 export const synchronicFaqs = [
   { question: 'Can TechSynchronic build a custom CRM for my business?', answer: 'Yes. Synchronic shows the kind of CRM work we do: lead capture, pipelines, automation, team permissions, and reporting. For a custom build we start from your sales process and build only what your team needs.' },
   { question: 'Can you integrate WhatsApp into our existing software?', answer: 'Yes. We have built WhatsApp template replies, a shared WhatsApp inbox, and automated follow-up workflows, and we can connect the same features to your website, CRM, or internal tools.' },
-  { question: 'Should I use Synchronic or build a custom CRM?', answer: 'If you are a small sales team that needs WhatsApp follow-up and lead management now, start with Synchronic. Its paid plans begin with a 14-day free trial and no card is needed. If your process needs custom workflows, ERP links, or features no ready-made tool offers, a custom build is the better fit.' },
+  { question: 'Should I use Synchronic or build a custom CRM?', answer: `If you are a small sales team that needs WhatsApp follow-up and lead management now, start with Synchronic. Its paid plans begin with a ${BUSINESS.synchronicTrial.answerText}. If your process needs custom workflows, ERP links, or features no ready-made tool offers, a custom build is the better fit.` },
   { question: 'How much does a custom CRM or SaaS product cost?', answer: 'It depends on the features, integrations, and number of user roles. We agree the scope with you first, then give a clear estimate and a phased plan, so you can launch the essentials before adding more.' },
   { question: 'Do you build SaaS products from scratch?', answer: 'Yes. Synchronic is a full SaaS product with subscription plans, a payments wallet, multi-user teams, and an API. We can take your product from idea and design through development, launch, and ongoing improvement.' },
+] as const;
+
+export const synchronicComparisonRows = [
+  {
+    criterion: 'Cost model',
+    synchronic: `SaaS subscription plans starting with a ${BUSINESS.synchronicTrial.answerText}.`,
+    customCrm: 'Scoped project estimate agreed upfront based on features, integrations, and user roles.',
+  },
+  {
+    criterion: 'Time to start',
+    synchronic: 'Start immediately with ready-made lead capture, WhatsApp inbox, and pipeline presets.',
+    customCrm: 'Begins with discovery, workflow scoping, UI/UX design, and phased engineering.',
+  },
+  {
+    criterion: 'Customization',
+    synchronic: 'Configurable stages, templates, team roles, and API/webhooks within the Synchronic platform.',
+    customCrm: 'Built specifically around your internal workflows, approvals, ERP links, and custom reporting.',
+  },
+  {
+    criterion: 'Ownership',
+    synchronic: 'Hosted and maintained SaaS product operated by TechSynchronic at thesynchronic.tech.',
+    customCrm: '100% ownership of source code, design files, cloud accounts, and database in your name.',
+  },
+  {
+    criterion: 'Best for',
+    synchronic: 'Small sales teams running Meta or Google ads that need fast WhatsApp follow-up now.',
+    customCrm: 'Growing businesses replacing disconnected tools or requiring custom ERP, LMS, or portal workflows.',
+  },
 ] as const;

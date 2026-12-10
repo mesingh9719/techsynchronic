@@ -1,16 +1,13 @@
-export const SITE_URL = 'https://www.techsynchronic.com';
-export const INFO_EMAIL = 'info@techsynchronic.com';
-export const CONTACT_EMAIL = 'contact@techsynchronic.com';
-export const CONTACT_EMAILS = [INFO_EMAIL, CONTACT_EMAIL] as const;
-export const SYNCHRONIC_URL = 'https://thesynchronic.tech/';
-export const ADDRESS = {
-  street: 'B-85, Sector 63',
-  city: 'Noida',
-  region: 'Uttar Pradesh',
-  postalCode: '201301',
-  country: 'IN',
-  countryName: 'India',
-} as const;
-export const ADDRESS_LINES = [ADDRESS.street, `${ADDRESS.city}, ${ADDRESS.region} ${ADDRESS.postalCode}`, ADDRESS.countryName] as const;
-export const MAP_URL = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('B-85, Sector 63, Noida, Uttar Pradesh 201301, India');
-export const OG_IMAGE = { path: '/og-image.png', width: 1200, height: 630, alt: 'TechSynchronic — custom software, web and mobile app development in Noida, India' } as const;
+import { ADDRESS_LINES as BUSINESS_ADDRESS_LINES, BUSINESS, MAP_URL as BUSINESS_MAP_URL } from '../data/business.ts';
+
+export const SITE_URL = BUSINESS.siteUrl;
+export const INFO_EMAIL = BUSINESS.infoEmail;
+export const CONTACT_EMAIL = BUSINESS.contactEmail;
+export const CONTACT_EMAILS = [BUSINESS.infoEmail, BUSINESS.contactEmail] as const;
+export const SYNCHRONIC_URL = BUSINESS.synchronicUrl;
+export const PHONE = BUSINESS.phone;
+export const WHATSAPP_URL = BUSINESS.whatsappUrl;
+export const ADDRESS = BUSINESS.address;
+export const ADDRESS_LINES = BUSINESS_ADDRESS_LINES;
+export const MAP_URL = BUSINESS_MAP_URL;
+export const OG_IMAGE = BUSINESS.ogImage;

@@ -381,6 +381,7 @@ h3 { font-size: 19px; letter-spacing: -.55px; line-height: 1.4; }
 .faq-list details[open] summary::after { content: '−'; }
 .faq-list details p { font-size: 13px; max-width: 760px; padding-bottom: 22px; }
 .featured-work { display: grid; grid-template-columns: 1fr 1.05fr; gap: 44px; align-items: center; border: 1px solid var(--border); border-radius: 14px; background: #fdfdfd; padding: 38px; box-shadow: 0 18px 42px -28px rgba(13, 26, 47, 0.14); }
+.featured-work h2,
 .featured-work h3 { font-size: clamp(24px, 2.4vw, 31px); letter-spacing: -1.1px; margin-block: 14px 14px; }
 .featured-work p:not(.eyebrow):not(.media-caption) { font-size: 13px; }
 .featured-work .hero-actions { margin-top: 24px; }
@@ -711,4 +712,34 @@ main { position: relative; isolation: isolate; }
 .whatsapp-field .whatsapp-message-hint { margin-top: 5px; font-size: 10px; line-height: 1.6; }
 @media (hover: none) and (pointer: coarse) {
   .whatsapp-suggestions button, .whatsapp-message-label button { min-height: 44px; }
+}
+
+/* Answer-first copy blocks, responsive comparison tables, and insights/solution cards */
+.answer-heading { display: grid; grid-template-columns: 1fr 1.1fr; gap: 36px; align-items: start; margin-bottom: 44px; }
+.answer-heading .eyebrow { margin-bottom: 16px; }
+.answer-heading h2 { max-width: 520px; }
+.answer-summary { font-size: 13.5px; line-height: 1.85; color: #242d38; max-width: 560px; }
+.table-section-block { margin-top: 48px; }
+.table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--border); border-radius: 12px; background: #fdfdfd; }
+.comparison-table { width: 100%; min-width: 640px; border-collapse: collapse; text-align: left; font-size: 12.5px; line-height: 1.65; }
+.comparison-table caption { padding: 16px 20px; text-align: left; font-size: 13px; font-weight: 650; color: #0d1a2f; background: var(--surface); border-bottom: 1px solid var(--border); caption-side: top; }
+.comparison-table th, .comparison-table td { padding: 15px 18px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.comparison-table thead th { font-size: 11px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; color: #36414f; background: #fbfcfe; }
+.comparison-table tbody tr:last-child th, .comparison-table tbody tr:last-child td { border-bottom: 0; }
+.comparison-table tbody th { font-weight: 650; color: #0d1a2f; width: 22%; }
+.comparison-table tbody td { color: var(--muted); }
+.coming-soon-badge { display: inline-flex; align-items: center; margin-left: 8px; padding: 2px 8px; border-radius: 999px; font-size: 9px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; color: #7a4b00; background: #fff4df; border: 1px solid #f2d49b; vertical-align: middle; }
+.insights-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.insight-card { display: flex; flex-direction: column; gap: 12px; padding: 28px; border: 1px solid var(--border); border-radius: 12px; background: #fdfdfd; }
+.insight-card h2 { font-size: 21px; letter-spacing: -.5px; line-height: 1.35; }
+.insight-card p:not(.eyebrow) { font-size: 12.5px; }
+.insight-card .text-link { margin-top: auto; }
+.insight-article { max-width: 780px; }
+.insight-article-meta { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 20px; font-size: 11px; color: #59626e; }
+.insight-outline-section { padding-block: 26px; border-top: 1px solid var(--border); }
+.insight-outline-section h2 { font-size: 23px; letter-spacing: -.6px; margin-bottom: 12px; }
+.insight-todo { padding: 14px 18px; border-left: 3px solid var(--blue); background: var(--surface); border-radius: 0 8px 8px 0; font-size: 12px; color: #2d3744; }
+@media (max-width: 799px) {
+  .answer-heading, .insights-grid { grid-template-columns: 1fr; gap: 18px; margin-bottom: 32px; }
+  .comparison-table th, .comparison-table td { padding: 12px 14px; font-size: 12px; }
 }

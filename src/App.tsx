@@ -8,6 +8,9 @@ import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
 import { SynchronicCaseStudyPage } from './pages/SynchronicCaseStudyPage';
 import { ServiceDetailPage } from './pages/ServiceDetailPage';
+import { ClinicsCrmPage } from './pages/ClinicsCrmPage';
+import { InsightsPage } from './pages/InsightsPage';
+import { InsightArticlePage } from './pages/InsightArticlePage';
 import { SITE_URL } from './lib/site';
 import { getPage } from './lib/pages';
 import { AnimationProvider } from './components/animation/AnimationProvider';
@@ -39,13 +42,15 @@ export default function App({ pathname = typeof window === 'undefined' ? '/' : w
     }
     document.querySelector('link[rel="canonical"]')?.setAttribute('href', SITE_URL + page.path);
     document.querySelector('meta[property="og:url"]')?.setAttribute('content', SITE_URL + page.path);
-  }, [page.title, page.description, page.path]);
+    const robotsContent = 'noindex' in page && page.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large';
+    document.querySelector('meta[name="robots"]')?.setAttribute('content', robotsContent);
+  }, [page]);
   return <AnimationProvider>
     <a className="skip-link" href="#main-content">Skip to content</a>
     <Navbar currentPage={page.id} />
     <main id="main-content" tabIndex={-1}>
       <SiteParticles />
-      {page.id === 'home' ? <HomePage /> : page.id === 'services' ? <ServicesPage /> : page.id === 'about' ? <AboutPage /> : page.id === 'contact' ? <ContactPage /> : page.id === 'synchronic' ? <SynchronicCaseStudyPage /> : 'serviceId' in page ? <ServiceDetailPage serviceId={page.serviceId} /> : (
+      {page.id === 'home' ? <HomePage /> : page.id === 'services' ? <ServicesPage /> : page.id === 'about' ? <AboutPage /> : page.id === 'contact' ? <ContactPage /> : page.id === 'synchronic' ? <SynchronicCaseStudyPage /> : page.id === 'solutions-clinics-crm' ? <ClinicsCrmPage /> : page.id === 'insights' ? <InsightsPage /> : 'insightSlug' in page ? <InsightArticlePage slug={page.insightSlug} /> : 'serviceId' in page ? <ServiceDetailPage serviceId={page.serviceId} /> : (
         <section className="container page-intro not-found">
           <p className="eyebrow">PAGE NOT FOUND</p><h1>Let’s get you<br />back on track.</h1>
           <p className="lead">This page may have moved. Explore our services or tell us what you’re looking to build.</p>

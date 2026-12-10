@@ -1,6 +1,6 @@
 import { ArrowDownRight, ArrowUpRight, MessageCircle } from 'lucide-react';
 import { ContactSection } from '../components/contact/ContactSection';
-import { ADDRESS_LINES, CONTACT_EMAILS, MAP_URL } from '../lib/site';
+import { ADDRESS_LINES, CONTACT_EMAILS, MAP_URL, PHONE, WHATSAPP_URL } from '../lib/site';
 import { contactTimeline } from '../data/solutions';
 import { Reveal } from '../components/animation/Reveal';
 
@@ -39,8 +39,8 @@ export function ContactPage() {
               {email} <ArrowUpRight size={17} aria-hidden="true" />
             </a>
           ))}
-          <a href="https://wa.me/919650266046" target="_blank" rel="noopener noreferrer">
-            <MessageCircle size={15} aria-hidden="true" /> Chat on WhatsApp (+91 9650266046) <ArrowUpRight size={17} aria-hidden="true" />
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+            <MessageCircle size={15} aria-hidden="true" /> Chat on WhatsApp ({PHONE}) <ArrowUpRight size={17} aria-hidden="true" />
           </a>
 
           <p className="eyebrow contact-visit">VISIT OUR STUDIO</p>

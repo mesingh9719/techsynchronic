@@ -1,10 +1,13 @@
-import { ArrowUpRight, Check } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Check } from 'lucide-react';
 import { Reveal } from '../components/animation/Reveal';
+import { FaqSection } from '../components/common/FaqSection';
 import { ProjectCTA } from '../components/common/ProjectCTA';
+import { BUSINESS } from '../data/business';
 import { SYNCHRONIC_URL } from '../lib/site';
 import {
   synchronicApproach,
   synchronicChallenges,
+  synchronicComparisonRows,
   synchronicFacts,
   synchronicFaqs,
   synchronicIndustries,
@@ -239,33 +242,54 @@ export function SynchronicCaseStudyPage() {
                 Discuss your project <ArrowUpRight size={18} aria-hidden="true" />
               </a>
               <a className="text-link" {...externalLink}>
-                Try Synchronic free for 14 days <ArrowUpRight size={17} aria-hidden="true" />
+                {BUSINESS.synchronicTrial.ctaText} <ArrowUpRight size={17} aria-hidden="true" />
+              </a>
+              <a className="text-link" href="/solutions/clinics-crm/">
+                Clinic &amp; healthcare CRM <ArrowRight size={17} aria-hidden="true" />
               </a>
             </div>
           </div>
         </Reveal>
       </section>
 
-      <section className="container section case-faq" aria-labelledby="case-faq-title">
-        <Reveal className="section-heading">
+      <section className="container section" aria-labelledby="case-compare-title">
+        <Reveal className="answer-heading">
           <div>
-            <p className="eyebrow">QUESTIONS</p>
-            <h2 id="case-faq-title">
-              Custom CRM and
-              <br />
-              WhatsApp software FAQs.
-            </h2>
+            <p className="eyebrow">CHOOSE THE RIGHT FIT</p>
+            <h2 id="case-compare-title">Ready-made Synchronic CRM vs Custom CRM build</h2>
           </div>
+          <p className="answer-summary">
+            Small sales teams needing immediate WhatsApp lead capture and follow-up can start with Synchronic’s {BUSINESS.synchronicTrial.answerText}. Businesses with custom approvals, ERP connections, or proprietary workflows choose a custom CRM built around their operations.
+          </p>
         </Reveal>
-        <div className="faq-list">
-          {synchronicFaqs.map(faq => (
-            <details key={faq.question}>
-              <summary>{faq.question}</summary>
-              <p>{faq.answer}</p>
-            </details>
-          ))}
-        </div>
+        <Reveal className="table-wrap">
+          <table className="comparison-table">
+            <caption>Ready-made Synchronic CRM vs Custom CRM build</caption>
+            <thead>
+              <tr>
+                <th scope="col">Comparison factor</th>
+                <th scope="col">Synchronic (Ready-Made SaaS CRM)</th>
+                <th scope="col">Custom CRM Build</th>
+              </tr>
+            </thead>
+            <tbody>
+              {synchronicComparisonRows.map(row => (
+                <tr key={row.criterion}>
+                  <th scope="row">{row.criterion}</th>
+                  <td>{row.synchronic}</td>
+                  <td>{row.customCrm}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </Reveal>
       </section>
+
+      <FaqSection
+        id="case-faq-title"
+        title="Custom CRM and WhatsApp software FAQs"
+        faqs={synchronicFaqs}
+      />
 
       <ProjectCTA />
     </>

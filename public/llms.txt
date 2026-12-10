@@ -1,0 +1,33 @@
+# TechSynchronic
+
+> TechSynchronic (Techsynchronic (OPC) Private Limited) is a software design and engineering studio based at B-85, Sector 63, Noida, Uttar Pradesh 201301, India. We design and build custom business software (CRM, ERP, LMS, automation), websites, SaaS web applications, UI/UX design systems, and Android/iOS mobile apps for businesses across Noida, Delhi NCR, India, and worldwide remote clients.
+
+## Core Services
+- [Custom Software](https://www.techsynchronic.com/services/custom-software-development/): Bring your people, processes, and data together with software that works the way your business does. Stack: React & TypeScript, Node.js & PostgreSQL, WhatsApp Business API, Razorpay & REST APIs.
+- [Web Development](https://www.techsynchronic.com/services/web-development/): From your first impression online to the platform your customers use every day. Fast, responsive, and easy to use. Stack: React & TypeScript, Node.js & PostgreSQL, Technical SEO.
+- [UI/UX Design](https://www.techsynchronic.com/services/ui-ux-design/): Make complex things feel simple. Clear, thoughtful digital experiences built around the people who use them. Stack: Figma Design Systems, Clickable Prototypes, Responsive UX.
+- [Mobile App Development](https://www.techsynchronic.com/services/mobile-app-development/): Put your business in your customers’ hands with purposeful mobile apps and the backend to support them. Stack: Android & iOS, Cross-Platform Apps, Cloud API Backend.
+
+## Engagement Models
+- **Fixed-Scope Project** (Websites, redesigns, & defined tools): Ideal when requirements are clear. We agree on features, timeline, and milestone pricing upfront before writing a single line of code.
+- **Phased Product & SaaS Build** (Startups, custom CRMs, & new platforms): Start with a focused Phase 1 release to validate with real users, then expand modules and integrations in structured two-week sprints.
+- **Ongoing Support & Growth** (Live products & growing teams): Keep your software fast, secure, and evolving after launch with feature additions, API integrations, monitoring, and technical support.
+
+## Products & Industry Solutions
+- [Synchronic WhatsApp CRM](https://thesynchronic.tech/) ([Case Study](https://www.techsynchronic.com/case-studies/synchronic-whatsapp-crm/)): SaaS lead management CRM built by TechSynchronic with Meta/Google Ads lead capture, instant WhatsApp template replies, shared team inbox, pipelines, GST invoices, and Razorpay links (1-month free trial and no card is needed).
+- [Clinic & Healthcare WhatsApp CRM](https://www.techsynchronic.com/solutions/clinics-crm/): Patient enquiry capture, WhatsApp appointment follow-up, shared reception inbox, and follow-up pipelines for clinics (call recording & telephony logs marked coming soon).
+- Restaurant POS with table QR menu: Point-of-sale and table QR menu capability (public product name and URL pending confirmation).
+
+## Key Pages
+- [Home](https://www.techsynchronic.com/)
+- [Services Overview](https://www.techsynchronic.com/services/)
+- [About TechSynchronic](https://www.techsynchronic.com/about/)
+- [Insights & Guides](https://www.techsynchronic.com/insights/)
+- [Contact & Project Inquiry](https://www.techsynchronic.com/contact/)
+- [Full Markdown Reference (llms-full.txt)](https://www.techsynchronic.com/llms-full.txt)
+
+## Contact & Ownership Guarantees
+- Address: B-85, Sector 63, Noida, Uttar Pradesh 201301, India
+- Phone / WhatsApp: +91 9650266046 (https://wa.me/919650266046)
+- Email: info@techsynchronic.com (sales), contact@techsynchronic.com (support)
+- Delivery guarantees: 100% source code, design, cloud, and database ownership; weekly working staging demos; direct access to builders; reply within 1 business day.

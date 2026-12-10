@@ -2,6 +2,7 @@ import { ArrowUpRight, MapPin } from 'lucide-react';
 import { Process } from '../components/common/Process';
 import { ProjectCTA } from '../components/common/ProjectCTA';
 import { Reveal } from '../components/animation/Reveal';
+import { BUSINESS } from '../data/business';
 import { deliveryCommitments } from '../data/solutions';
 import { ADDRESS, MAP_URL } from '../lib/site';
 
@@ -69,11 +70,10 @@ export function AboutPage() {
         <Reveal className="container story-grid">
           <p className="eyebrow">WHAT WE’RE HERE TO DO</p>
           <div>
-            <h2 id="about-story-title">
-              Make software useful.
-              <br />
-              Make business simpler.
-            </h2>
+            <h2 id="about-story-title">Who is TechSynchronic and how do we work?</h2>
+            <p className="answer-summary">
+              {BUSINESS.brand} ({BUSINESS.legalName}) is a software design and engineering studio at {ADDRESS.street}, {ADDRESS.city}. We build custom CRM, ERP, LMS, web, UI/UX, and mobile solutions for businesses in Noida, Delhi NCR, India, and worldwide—combining practical product design with maintainable code.
+            </p>
             <p>Disconnected systems. Repetitive work. A good idea waiting for the right product. These are the kinds of challenges we help solve.</p>
             <p>
               TechSynchronic designs and develops custom business software, websites, web applications, and mobile apps. We start by understanding the people and processes behind a project, then choose a practical path forward.
@@ -125,16 +125,14 @@ export function AboutPage() {
 
       <section className="section why-section" aria-labelledby="commitments-title">
         <div className="container">
-          <Reveal className="section-heading">
+          <Reveal className="answer-heading">
             <div>
               <p className="eyebrow">CLIENT COMMITMENTS</p>
-              <h2 id="commitments-title">
-                What working with us
-                <br />
-                looks like in practice.
-              </h2>
+              <h2 id="commitments-title">How does TechSynchronic protect your code and delivery?</h2>
             </div>
-            <p>Transparent milestones, clean handovers, and direct communication with the people writing your code.</p>
+            <p className="answer-summary">
+              Every project includes 100% source code, design, cloud, and database ownership in your name, weekly working demos on a staging link, direct communication with engineers and designers, and phased rollouts with clear milestones.
+            </p>
           </Reveal>
           <div className="commitments-grid commitments-grid-wide">
             {deliveryCommitments.map((item, index) => (

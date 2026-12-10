@@ -1,8 +1,11 @@
 import { ArrowRight, ArrowUpRight, Check, MapPin, MoveDownRight } from 'lucide-react';
 import { services } from '../data/services';
+import { homeFaqs } from '../data/faqs';
 import { deliveryCommitments, engagementModels, projectSolutions } from '../data/solutions';
 import { servicePath } from '../lib/pages';
+import { ADDRESS, SYNCHRONIC_URL } from '../lib/site';
 import { BusinessDiagram } from '../components/hero/BusinessDiagram';
+import { FaqSection } from '../components/common/FaqSection';
 import { Process } from '../components/common/Process';
 import { ProjectCTA } from '../components/common/ProjectCTA';
 import { Reveal } from '../components/animation/Reveal';
@@ -54,7 +57,7 @@ export function HomePage() {
           <ul className="hero-trust-list" data-reveal-item aria-label="Studio highlights">
             <li>
               <MapPin size={13} aria-hidden="true" />
-              Sector 63, Noida · Delhi NCR &amp; Global
+              {ADDRESS.street.replace('B-85, ', '')}, {ADDRESS.city} · Delhi NCR &amp; Global
             </li>
             <li>
               <Check size={13} aria-hidden="true" />
@@ -87,18 +90,13 @@ export function HomePage() {
 
       <section className="section services-section" id="services" aria-labelledby="services-title">
         <div className="container">
-          <Reveal className="section-heading">
+          <Reveal className="answer-heading">
             <div>
-              <p className="eyebrow">CORE CAPABILITIES</p>
-              <h2 id="services-title">
-                The right expertise.
-                <br />
-                One development partner.
-              </h2>
+              <p className="eyebrow">CORE CAPABILITIES · THE RIGHT EXPERTISE</p>
+              <h2 id="services-title">What custom software does TechSynchronic build?</h2>
             </div>
-            <p>
-              Practical digital solutions tailored to the way your team operates.
-              <br className="desktop-break" /> From a conversion-ready website to a business-wide system.
+            <p className="answer-summary">
+              TechSynchronic designs and builds custom CRM, ERP, LMS, and workflow automation software, fast business websites and SaaS web applications, UI/UX design systems, and Android/iOS mobile apps. Every system is scoped around your daily operations and delivered with 100% source code and IP ownership.
             </p>
           </Reveal>
           <div className="services-grid">
@@ -193,7 +191,7 @@ export function HomePage() {
                 <a className="button button-primary" href="/case-studies/synchronic-whatsapp-crm/">
                   Read the case study <ArrowRight size={18} aria-hidden="true" />
                 </a>
-                <a className="text-link" href="https://thesynchronic.tech/" target="_blank" rel="noopener">
+                <a className="text-link" href={SYNCHRONIC_URL} target="_blank" rel="noopener">
                   Visit thesynchronic.tech <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
               </div>
@@ -253,6 +251,17 @@ export function HomePage() {
               </Reveal>
             ))}
           </div>
+          <div className="services-bottom">
+            <p>Looking for a WhatsApp CRM tailored for clinics or practical guides on CRM &amp; lead automation?</p>
+            <div className="hero-actions" style={{ marginTop: 0 }}>
+              <a className="text-link" href="/solutions/clinics-crm/">
+                Clinic &amp; healthcare CRM <ArrowRight size={17} aria-hidden="true" />
+              </a>
+              <a className="text-link" href="/insights/">
+                Read insights &amp; guides <ArrowRight size={17} aria-hidden="true" />
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -260,18 +269,12 @@ export function HomePage() {
         <div className="container">
           <div className="why-grid">
             <Reveal className="why-intro">
-              <p className="eyebrow">WHY TECHSYNCHRONIC</p>
+              <p className="eyebrow">WHY TECHSYNCHRONIC · BUILT FOR YOUR BUSINESS</p>
               <h2 id="why-title">
-                Built for your business.
-                <br />
-                <span>
-                  With the bigger
-                  <br />
-                  picture in mind.
-                </span>
+                How does TechSynchronic work with clients in Noida and worldwide?
               </h2>
               <p>
-                Good software should make operations calmer and revenue easier to grow. We work directly from our Sector 63, Noida studio with founders and teams who want reliable execution without agency layers.
+                From our studio at {ADDRESS.street}, {ADDRESS.city}, we work directly with founders and operational teams across Delhi NCR, India, and worldwide remote time zones. We map workflows first, ship weekly working staging demos, and hand over full repository, design, and cloud ownership without agency layers.
               </p>
               <figure className="media-frame why-studio-photo">
                 <img
@@ -324,16 +327,14 @@ export function HomePage() {
 
       <section className="section engagement-section" aria-labelledby="engagement-title">
         <div className="container">
-          <Reveal className="section-heading">
+          <Reveal className="answer-heading">
             <div>
-              <p className="eyebrow">WAYS TO WORK TOGETHER</p>
-              <h2 id="engagement-title">
-                Flexible models matched
-                <br />
-                to your project stage.
-              </h2>
+              <p className="eyebrow">WAYS TO WORK TOGETHER · FLEXIBLE MODELS</p>
+              <h2 id="engagement-title">How can businesses engage TechSynchronic for a software build?</h2>
             </div>
-            <p>Start with a focused fixed-scope build or launch a new product in structured phases—always with clear deliverables.</p>
+            <p className="answer-summary">
+              Businesses can engage TechSynchronic through a Fixed-Scope Project with milestone pricing agreed upfront, a Phased Product &amp; SaaS Build delivered in two-week sprints, or Ongoing Support &amp; Growth for post-launch features, integrations, and reliability care.
+            </p>
           </Reveal>
           <div className="engagement-grid">
             {engagementModels.map((model, index) => (
@@ -360,6 +361,14 @@ export function HomePage() {
           </div>
         </div>
       </section>
+
+      <FaqSection
+        id="home-faq-title"
+        eyebrow="FREQUENTLY ASKED QUESTIONS"
+        title="Questions about custom software, process, and ownership"
+        description="Direct answers on what we build, how projects are scoped, and how we work with teams in India and globally."
+        faqs={homeFaqs}
+      />
 
       <ProjectCTA />
     </>

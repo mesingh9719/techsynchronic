@@ -2,8 +2,9 @@ import { useEffect, useRef, useState } from 'react';
 import type { FormEvent } from 'react';
 import { ArrowUpRight, X } from 'lucide-react';
 import { services } from '../../data/services';
+import { WHATSAPP_URL } from '../../lib/site';
 
-const whatsappAddress = 'https://wa.me/919650266046';
+const whatsappAddress = WHATSAPP_URL;
 
 const serviceMessages: Record<string, { label: string; text: string }[]> = {
   'custom-software': [

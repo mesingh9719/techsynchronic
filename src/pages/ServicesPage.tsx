@@ -1,7 +1,9 @@
 import { ArrowDown, ArrowRight, ArrowUpRight, Check } from 'lucide-react';
+import { engagementComparisonRows, servicesFaqs } from '../data/faqs';
 import { services } from '../data/services';
 import { engagementModels } from '../data/solutions';
 import { servicePath } from '../lib/pages';
+import { FaqSection } from '../components/common/FaqSection';
 import { ProjectCTA } from '../components/common/ProjectCTA';
 import { Reveal } from '../components/animation/Reveal';
 
@@ -48,6 +50,15 @@ export function ServicesPage() {
       </Reveal>
 
       <div className="container service-details">
+        <Reveal className="answer-heading">
+          <div>
+            <p className="eyebrow">SERVICE SCOPE</p>
+            <h2>What software, web, UI/UX, and mobile services does TechSynchronic provide?</h2>
+          </div>
+          <p className="answer-summary">
+            TechSynchronic delivers four integrated services from our Sector 63, Noida studio: custom business software (CRM, ERP, LMS, automation), websites and SaaS web applications, Figma-based UI/UX design, and Android/iOS mobile apps with cloud APIs—for clients in Noida, Delhi NCR, India, and globally.
+          </p>
+        </Reveal>
         {services.map(service => (
           <Reveal as="section" className="service-detail" id={service.id} key={service.id} aria-labelledby={`${service.id}-title`}>
             <div className="service-detail-intro">
@@ -117,16 +128,14 @@ export function ServicesPage() {
 
       <section className="section why-section engagement-section" aria-labelledby="services-engagement-title">
         <div className="container">
-          <Reveal className="section-heading">
+          <Reveal className="answer-heading">
             <div>
-              <p className="eyebrow">HOW WE ENGAGE</p>
-              <h2 id="services-engagement-title">
-                Clear scope before
-                <br />
-                development begins.
-              </h2>
+              <p className="eyebrow">HOW WE ENGAGE · CLEAR SCOPE</p>
+              <h2 id="services-engagement-title">How does TechSynchronic scope and bill software projects?</h2>
             </div>
-            <p>Choose the engagement model that matches your clarity of requirements and product timeline.</p>
+            <p className="answer-summary">
+              We begin with a 30-minute discovery conversation and written scope before any code is written. Depending on requirement clarity, clients choose Fixed-Scope milestone delivery, Phased Product &amp; SaaS Builds in two-week sprints, or Ongoing Support &amp; Growth after launch.
+            </p>
           </Reveal>
           <div className="engagement-grid">
             {engagementModels.map((model, index) => (
@@ -151,8 +160,43 @@ export function ServicesPage() {
               </Reveal>
             ))}
           </div>
+          <Reveal className="table-section-block">
+            <div className="table-wrap">
+              <table className="comparison-table">
+                <caption>Engagement models: Fixed-scope vs Phased build vs Ongoing support</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Engagement model</th>
+                    <th scope="col">Best for</th>
+                    <th scope="col">How scope works</th>
+                    <th scope="col">Billing approach</th>
+                    <th scope="col">What you get</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {engagementComparisonRows.map(row => (
+                    <tr key={row.model}>
+                      <th scope="row">{row.model}</th>
+                      <td>{row.bestFor}</td>
+                      <td>{row.scope}</td>
+                      <td>{row.billing}</td>
+                      <td>{row.deliverables}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </Reveal>
         </div>
       </section>
+
+      <FaqSection
+        id="services-faq-title"
+        eyebrow="SERVICE QUESTIONS"
+        title="Software, web, UI/UX, and mobile development FAQs"
+        description="Straightforward answers on technology stacks, integrations, engagement models, and project ownership."
+        faqs={servicesFaqs}
+      />
 
       <ProjectCTA />
     </>

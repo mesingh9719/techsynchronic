@@ -1,5 +1,6 @@
 import { ArrowRight, ArrowUpRight, Check, MapPin } from 'lucide-react';
 import { Reveal } from '../components/animation/Reveal';
+import { FaqSection } from '../components/common/FaqSection';
 import { Process } from '../components/common/Process';
 import { ProjectCTA } from '../components/common/ProjectCTA';
 import { services } from '../data/services';
@@ -136,7 +137,7 @@ export function ServiceDetailPage({ serviceId }: { serviceId: string }) {
           <Reveal className="featured-work featured-work-showcase">
             <div className="featured-work-body">
               <p className="eyebrow">CASE STUDY</p>
-              <h3 id="service-case-title">Synchronic: a WhatsApp CRM for small sales teams</h3>
+              <h2 id="service-case-title">Synchronic: a WhatsApp CRM for small sales teams</h2>
               <p>{detail.caseStudy}</p>
               <ul className="featured-work-list">
                 {[
@@ -154,6 +155,9 @@ export function ServiceDetailPage({ serviceId }: { serviceId: string }) {
               <div className="hero-actions">
                 <a className="button button-primary" href={pages.synchronic.path}>
                   Read the case study <ArrowRight size={18} aria-hidden="true" />
+                </a>
+                <a className="text-link" href={pages['solutions-clinics-crm'].path}>
+                  Clinic &amp; healthcare CRM <ArrowRight size={16} aria-hidden="true" />
                 </a>
               </div>
             </div>
@@ -188,22 +192,7 @@ export function ServiceDetailPage({ serviceId }: { serviceId: string }) {
 
       <Process />
 
-      <section className="container section case-faq" aria-labelledby="service-faq-title">
-        <Reveal className="section-heading">
-          <div>
-            <p className="eyebrow">QUESTIONS</p>
-            <h2 id="service-faq-title">{service.name} FAQs</h2>
-          </div>
-        </Reveal>
-        <div className="faq-list">
-          {detail.faqs.map(faq => (
-            <details key={faq.question}>
-              <summary>{faq.question}</summary>
-              <p>{faq.answer}</p>
-            </details>
-          ))}
-        </div>
-      </section>
+      <FaqSection id="service-faq-title" title={`${service.name} FAQs`} faqs={detail.faqs} />
 
       <section className="container section related-services" aria-labelledby="related-title">
         <Reveal className="section-heading">
@@ -230,6 +219,17 @@ export function ServiceDetailPage({ serviceId }: { serviceId: string }) {
               <p>{item.description}</p>
             </Reveal>
           ))}
+        </div>
+        <div className="services-bottom">
+          <p>Explore our healthcare CRM vertical or read practical implementation guides.</p>
+          <div className="hero-actions" style={{ marginTop: 0 }}>
+            <a className="text-link" href={pages['solutions-clinics-crm'].path}>
+              Clinic &amp; healthcare CRM <ArrowRight size={16} aria-hidden="true" />
+            </a>
+            <a className="text-link" href={pages.insights.path}>
+              Insights &amp; guides <ArrowRight size={16} aria-hidden="true" />
+            </a>
+          </div>
         </div>
       </section>
 

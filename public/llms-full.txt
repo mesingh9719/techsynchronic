@@ -1,0 +1,304 @@
+# TechSynchronic — Full Site Reference
+
+Legal entity: Techsynchronic (OPC) Private Limited
+Website: https://www.techsynchronic.com/
+Address: B-85, Sector 63, Noida, Uttar Pradesh 201301, India
+Areas served: Noida, Delhi NCR, India, Worldwide (remote)
+Phone / WhatsApp: +91 9650266046 (https://wa.me/919650266046)
+Email: info@techsynchronic.com, contact@techsynchronic.com
+
+## Delivery Commitments
+- **100% code & asset ownership**: Your repository, design files, cloud accounts, and database stay in your name—with clean documentation and zero vendor lock-in.
+- **Weekly working demos**: Review real progress on a live staging link every week instead of waiting months to see what is being built.
+- **Direct access to builders**: Speak directly with the designers and engineers working on your system—over call, WhatsApp, or at our Noida studio.
+- **Built to launch in phases**: We scope the essentials first so your team or customers can start using real software early, then iterate with feedback.
+
+## Project Solutions
+- **Lead & sales automation systems** (CRM & WHATSAPP): Capture enquiries from Meta, Google Ads, and your website into one pipeline with instant WhatsApp replies, team assignment, and follow-up tracking. Deliverables: Ad & form lead capture; WhatsApp Business API flows; Sales pipeline & GST billing.
+- **Internal tools & workflow portals** (OPERATIONS & ERP): Replace fragile spreadsheets and manual WhatsApp updates with a single web system for orders, inventory, approvals, and daily operations. Deliverables: Role-based team access; Automated PDF & Excel reports; Audit trails & notifications.
+- **SaaS MVPs & customer portals** (SAAS & PORTALS): Turn a product concept into a multi-user web application with onboarding, subscription billing, admin controls, and clean APIs. Deliverables: Interactive UI/UX prototype; Multi-tenant architecture; Razorpay / Stripe billing.
+- **Conversion-focused business websites** (WEB & REDESIGNS): Fast, responsive websites structured around what your buyers need to know, built with technical SEO and clear enquiry paths from day one. Deliverables: Responsive mobile-first UI; Technical SEO & fast load; CMS or static deployment.
+- **Customer & field-team mobile apps** (MOBILE & FIELD): Android and iOS apps for bookings, orders, tracking, or field staff updates—connected directly to your central database and dashboards. Deliverables: Android & iOS builds; Offline-friendly field sync; Push alerts & API backend.
+- **LMS & training management platforms** (EDUCATION & B2B): Manage batches, study material, student progress, counselling follow-ups, and fee schedules in one branded web and mobile experience. Deliverables: Student & batch portals; Counselling lead tracker; Attendance & fee records.
+
+## Engagement Models Comparison
+| Engagement Model | Best For | How Scope Works | Billing Approach | What You Get |
+|---|---|---|---|---|
+| Fixed-Scope Project | Business websites, website redesigns, and clearly defined tools | Features, deliverables, and timeline are agreed upfront before development starts | Milestone pricing agreed in writing prior to kickoff | Written scope, QA, launch handover, and 100% code & asset ownership |
+| Phased Product & SaaS Build | Startups, custom CRMs, internal portals, and new SaaS platforms | Core Phase 1 essentials launch early, then expand in structured two-week sprints | Phased estimate by release scope so essentials launch before optional modules | Clickable UI/UX prototype, weekly staging demos, full source & cloud ownership |
+| Ongoing Support & Growth | Live websites, SaaS products, and growing operational teams | Continuous feature additions, new API integrations, workflow tweaks, and fixes | Agreed post-launch support and maintenance scope based on team needs | Updates, bug fixes, new integrations, and ongoing performance & reliability care |
+
+## Service: Custom Software (https://www.techsynchronic.com/services/custom-software-development/)
+
+When spreadsheets, WhatsApp groups, and disconnected tools start slowing your team down, a system built around your own workflow makes everyday work simpler. We design and develop custom CRM, ERP, LMS, and automation software for businesses in Noida, Delhi NCR, and across India.
+
+Stack: React & TypeScript, Node.js & PostgreSQL, WhatsApp Business API, Razorpay & REST APIs
+
+### Problems We Solve
+- **Work lives in too many places**: Customer details, orders, and tasks are spread across spreadsheets, chats, and inboxes, so nobody sees the full picture.
+- **Repetitive manual steps**: Your team re-types the same data, chases the same follow-ups, and builds the same reports by hand every week.
+- **Off-the-shelf tools don’t fit**: Ready-made software forces you to change how you work, or charges for features you never use while missing the ones you need.
+
+### Offerings
+- Customer relationship management (CRM)
+- Enterprise resource planning (ERP)
+- Learning management systems (LMS)
+- E-commerce and business management platforms
+- Process automation and system integrations
+
+### Who We Work With
+- Sales teams that need a CRM with WhatsApp follow-up
+- Businesses replacing spreadsheets with one system
+- Training institutes that need an LMS
+- Companies connecting accounts, inventory, and operations
+
+### Custom Software FAQs
+**Q: What kind of custom software do you build?**
+CRM systems, ERP and operations software, learning management systems, e-commerce and business management platforms, and automation that connects the tools you already use.
+
+**Q: Should I buy ready-made software or build custom?**
+If a ready-made tool fits your process, start there. Custom software makes sense when your workflow is specific, you are paying for several tools that do not talk to each other, or you need features no product offers. We will tell you honestly which fits.
+
+**Q: Can you integrate WhatsApp, payment gateways, or our existing tools?**
+Yes. We have built WhatsApp messaging, lead capture from Meta and Google Ads, and Razorpay payment links into our own CRM, Synchronic, and can connect the same kinds of integrations to your system.
+
+**Q: How much does custom software cost?**
+It depends on the features, integrations, and number of user roles. We agree the scope with you first, then give a clear estimate and a phased plan so you can launch the essentials before adding more.
+
+## Service: Web Development (https://www.techsynchronic.com/services/web-development/)
+
+From a fast, clear business website to a customer portal or a full SaaS product, we build for the web with your customers and your team in mind. TechSynchronic develops websites and web applications for businesses in Noida, Delhi NCR, and across India.
+
+Stack: React & TypeScript, Node.js & PostgreSQL, Technical SEO
+
+### Problems We Solve
+- **Your website doesn’t bring enquiries**: It looks dated, loads slowly on phones, or doesn’t explain what you do clearly enough for visitors to get in touch.
+- **Customers need to do more online**: Bookings, orders, account details, or support requests still happen by phone and email when they could happen in a portal.
+- **A product idea needs building**: You have a SaaS or platform idea and need a team to take it from design to a working, launched product.
+
+### Offerings
+- Business websites and landing pages
+- Custom web applications and customer portals
+- SaaS product development
+- Dashboards and admin panels
+- Content management systems (CMS)
+
+### Who We Work With
+- Businesses launching or replacing a website
+- Startups building a SaaS product
+- Companies that need a customer or partner portal
+- Teams that need dashboards and admin panels
+
+### Web Development FAQs
+**Q: Do you build both websites and web applications?**
+Yes. We build business websites and landing pages, and also custom web applications such as customer portals, dashboards, admin panels, and SaaS products.
+
+**Q: Will my website work well on mobile and in Google search?**
+Every site we build is responsive, and we set up the technical basics search engines need, such as page titles, descriptions, a sitemap, and pages that load as real HTML.
+
+**Q: Can I update the website content myself?**
+Yes. Where you need to edit content regularly, we can include a content management system so your team can update pages without a developer.
+
+**Q: Do you build SaaS products?**
+Yes. Our own product, Synchronic, is a SaaS CRM with subscription plans, team accounts, a payments wallet, and an API, and we can take your product through the same journey.
+
+## Service: UI/UX Design (https://www.techsynchronic.com/services/ui-ux-design/)
+
+Good design helps people find what they need and take the next step with confidence. We work through user journeys, structure, and interaction details before building a consistent visual system for your website or product.
+
+Stack: Figma Design Systems, Clickable Prototypes, Responsive UX
+
+### Problems We Solve
+- **Visitors leave without acting**: People can’t quickly tell what you offer or how to get in touch, so they leave before enquiring.
+- **Users struggle with your product**: Screens are cluttered, tasks take too many steps, and support spends time explaining how things work.
+- **An idea needs shaping before code**: You want to test the flow and look of a product with real screens before investing in development.
+
+### Offerings
+- Website and product UI/UX design
+- User journeys, wireframes, and prototypes
+- Responsive desktop and mobile layouts
+- User experience improvements
+- Website redesign and modernization
+
+### Who We Work With
+- Businesses redesigning a dated website
+- Product teams improving an existing app
+- Founders who need prototypes before development
+- Teams that need a consistent design system
+
+### UI/UX Design FAQs
+**Q: What does your UI/UX design process include?**
+Understanding your users and goals, mapping user journeys, wireframes, clickable prototypes, and final responsive designs for desktop and mobile, ready for development.
+
+**Q: Can you redesign our existing website?**
+Yes. We review what works and what doesn’t, restructure content around what visitors need, and modernise the design, keeping your search visibility in mind.
+
+**Q: Do you also develop the designs you create?**
+Yes. Because we design and develop, the designs are built as intended. We can also hand designs over to your own developers.
+
+## Service: Mobile App Development (https://www.techsynchronic.com/services/mobile-app-development/)
+
+Put your business in your customers’ hands, or give your field team the tools they need away from a desk. We design and build Android, iOS, and cross-platform apps, plus the backend and APIs that connect them to the rest of your business.
+
+Stack: Android & iOS, Cross-Platform Apps, Cloud API Backend
+
+### Problems We Solve
+- **Customers expect an app**: Your customers want to book, order, track, or get support from their phone without calling you.
+- **Your team works in the field**: Sales, delivery, or service staff need to update records and see tasks on the move, not at the end of the day.
+- **An app needs to talk to your systems**: A mobile app is only useful if it connects reliably to your CRM, ERP, payments, and data.
+
+### Offerings
+- Android application development
+- iOS application development
+- Cross-platform mobile applications
+- Mobile backend and API development
+- Integration with existing business systems
+
+### Who We Work With
+- Businesses launching a customer app
+- Companies with sales or service teams in the field
+- Startups building a mobile-first product
+- Teams that need an app connected to existing systems
+
+### Mobile App Development FAQs
+**Q: Do you build native or cross-platform apps?**
+Both. Cross-platform apps let one codebase serve Android and iOS, which often suits a first release. Native development makes sense when you need deep device features or platform-specific performance. We recommend what fits your app.
+
+**Q: Do you build the backend and APIs too?**
+Yes. We build the server, database, admin panel, and APIs your app needs, and connect them to your existing business systems.
+
+**Q: Will you help publish the app to the Play Store and App Store?**
+Yes. We help prepare store listings and handle the submission process, and we support the app after launch.
+
+## Industry Solution: Clinic & Healthcare WhatsApp CRM (https://www.techsynchronic.com/solutions/clinics-crm/)
+
+Manage patient appointment enquiries with WhatsApp auto-replies, Meta and Google Ads lead capture, a shared reception inbox, and structured follow-up pipelines.
+
+### Capabilities
+- **Meta & Google Ads patient lead capture**: Automatically capture patient enquiries from Facebook, Instagram lead ads, Google Ads lead forms, and clinic website forms into one organized list with duplicate checks.
+- **Instant WhatsApp appointment follow-ups**: Send approved WhatsApp template replies the moment a patient submits an enquiry, share clinic location or consultation details, and trigger a front-desk follow-up task.
+- **Shared reception & counsellor inbox**: Manage WhatsApp conversations and Instagram DMs in one shared inbox filtered by Mine or Unassigned, so no patient message waits unanswered across personal phones.
+- **Patient enquiry pipeline & daily task list**: Track enquiries across stages from initial contact to booked visit and consultation, with round-robin assignment and a mobile-friendly “My day” follow-up list.
+- **Role-based access, audit logs & billing links**: Control staff permissions with two-step sign-in, track every lead update in an audit log, store data in India, and generate quotes, GST invoices, and Razorpay payment links.
+- **Call recording & telephony logs** (Coming soon): Attach recorded clinic follow-up calls and telephony history directly to each patient enquiry timeline for front-desk quality review.
+
+### Synchronic vs. Custom Clinic CRM
+| Aspect | Ready-Made Synchronic CRM | Custom Clinic CRM Build |
+|---|---|---|
+| Starting point | Start with Synchronic CRM (1-month free trial and no card is needed) at thesynchronic.tech. | Custom clinic CRM or patient portal scoped around your exact reception and doctor workflows. |
+| Lead & WhatsApp flow | Meta/Google Ads capture, instant WhatsApp template replies, shared inbox, and round-robin assignment. | All WhatsApp and ad integrations plus custom appointment slots, multi-branch routing, or EMR/HMS links. |
+| Data & permissions | Role-based team access, two-step sign-in, audit log, and data stored in India. | 100% ownership of source code, database, and cloud account hosted in your clinic’s name. |
+
+### Clinic CRM FAQs
+**Q: How can a clinic use WhatsApp CRM for appointment enquiries?**
+When a prospective patient submits a Facebook, Instagram, Google Ads, or website form, the CRM captures the enquiry automatically, sends an instant approved WhatsApp template reply, assigns a front-desk coordinator, and schedules a follow-up task so enquiries turn into booked visits.
+
+**Q: Can multiple receptionists or counsellors share one WhatsApp inbox?**
+Yes. Instead of answering patients on personal phones, your team works inside a shared WhatsApp Business inbox with Mine and Unassigned views, round-robin lead routing, and role-based permissions.
+
+**Q: Is call recording included in the clinic CRM?**
+One-tap calling and call follow-up tasks are available today in Synchronic, while integrated call recording and telephony logs are marked as coming soon. If your clinic requires custom telephony integration now, we can scope it in a custom CRM build.
+
+**Q: Should our clinic start with Synchronic or commission a custom CRM?**
+Small clinics and multi-specialist practices that want fast WhatsApp lead follow-up right away can start on Synchronic with a 1-month free trial and no card is needed. Clinics needing custom multi-branch workflows, patient portals, or existing system integrations can commission a custom build.
+
+**Q: Can you build a custom healthcare web or mobile portal alongside the CRM?**
+Yes. TechSynchronic designs and develops custom web portals, booking flows, admin dashboards, and Android/iOS apps connected to your CRM via APIs and webhooks.
+
+## Case Study: Synchronic WhatsApp CRM (https://www.techsynchronic.com/case-studies/synchronic-whatsapp-crm/)
+
+- **Product**: Synchronic — SaaS lead management CRM
+- **Built for**: Small sales teams that run ads and sell on WhatsApp
+- **Our role**: Product strategy, UI/UX, web app, integrations, launch
+- **Live at**: thesynchronic.tech
+
+### Challenges Solved
+- **Leads went cold before anyone replied**: An enquiry from a Facebook, Instagram, or Google ad is most interested in the first few minutes. Teams replying hours later were paying for leads they never really spoke to.
+- **Leads lived in too many places**: Ad platforms, website forms, spreadsheets, and personal WhatsApp chats each held part of the picture. Duplicates slipped in, and nobody could see the whole pipeline.
+- **No clear owner, no clear next step**: Without assignment and follow-up reminders, leads were either contacted twice or not at all, and managers had no way to tell which.
+
+### Modules Built
+- **Lead capture from every source**: Meta and Instagram lead ads, Google Ads lead forms, website forms, and CSV or Excel imports land in one list, with duplicate checks.
+- **Automatic WhatsApp replies**: New leads get an approved WhatsApp template reply straight away, are assigned to an owner by round robin, and create a call task.
+- **Shared team inbox**: WhatsApp conversations and Instagram DMs in one inbox, filtered to “Mine” or “Unassigned” so nothing waits without an owner.
+- **“My day” follow-ups**: Each salesperson opens a daily list with one-tap Call and Chat buttons, on desktop and as a mobile web app.
+- **Pipeline and reports**: Deal stages, values, and probabilities, lost reasons, cost per lead by source, first-response times, exports, and a weekly email.
+- **Quotes, invoices, and payments**: GST invoices and quotes with Razorpay payment links, plus team permissions, two-step sign-in, an audit log, and an API with webhooks.
+
+Integrations: Meta lead ads, Instagram, Google Ads lead forms, WhatsApp Business, Razorpay, CSV & Excel, Webhooks & API
+
+### Engineering Approach
+- **01 Follow the lead, not the feature list**: We mapped the path a single enquiry takes — from ad click to first reply, follow-up, quote, and payment — and designed the product around shortening each step.
+- **02 Speed of first reply comes first**: Instant WhatsApp replies and automatic assignment were built before anything else, because a fast first response is what turns paid traffic into conversations.
+- **03 Designed for the salesperson’s phone**: Sales teams work on the move, so the daily follow-up list, inbox, and call buttons were designed for small screens first and work as a mobile web app.
+- **04 Built to be trusted with customer data**: Role-based permissions, two-step sign-in, an audit log, and data stored in India, so growing teams can hand the system to more people with confidence.
+
+### Target Industries
+- **Real estate**: Track every buyer from enquiry to site visit and negotiation. (Contacted → Site visit → Negotiation)
+- **Education and coaching**: Reply to course enquiries quickly and follow up on counselling calls.
+- **Clinics and healthcare**: Turn appointment enquiries into booked visits without missed calls.
+- **Manufacturing and B2B**: Manage longer deals with quotes, values, and stage probabilities.
+- **Marketing agencies**: Capture campaign leads for clients and report on cost per lead.
+
+### Ready-Made Synchronic CRM vs. Custom CRM Build
+| Criterion | Synchronic (Ready-Made SaaS CRM) | Custom CRM Build |
+|---|---|---|
+| Cost model | SaaS subscription plans starting with a 1-month free trial and no card is needed. | Scoped project estimate agreed upfront based on features, integrations, and user roles. |
+| Time to start | Start immediately with ready-made lead capture, WhatsApp inbox, and pipeline presets. | Begins with discovery, workflow scoping, UI/UX design, and phased engineering. |
+| Customization | Configurable stages, templates, team roles, and API/webhooks within the Synchronic platform. | Built specifically around your internal workflows, approvals, ERP links, and custom reporting. |
+| Ownership | Hosted and maintained SaaS product operated by TechSynchronic at thesynchronic.tech. | 100% ownership of source code, design files, cloud accounts, and database in your name. |
+| Best for | Small sales teams running Meta or Google ads that need fast WhatsApp follow-up now. | Growing businesses replacing disconnected tools or requiring custom ERP, LMS, or portal workflows. |
+
+### Synchronic & Custom CRM FAQs
+**Q: Can TechSynchronic build a custom CRM for my business?**
+Yes. Synchronic shows the kind of CRM work we do: lead capture, pipelines, automation, team permissions, and reporting. For a custom build we start from your sales process and build only what your team needs.
+
+**Q: Can you integrate WhatsApp into our existing software?**
+Yes. We have built WhatsApp template replies, a shared WhatsApp inbox, and automated follow-up workflows, and we can connect the same features to your website, CRM, or internal tools.
+
+**Q: Should I use Synchronic or build a custom CRM?**
+If you are a small sales team that needs WhatsApp follow-up and lead management now, start with Synchronic. Its paid plans begin with a 1-month free trial and no card is needed. If your process needs custom workflows, ERP links, or features no ready-made tool offers, a custom build is the better fit.
+
+**Q: How much does a custom CRM or SaaS product cost?**
+It depends on the features, integrations, and number of user roles. We agree the scope with you first, then give a clear estimate and a phased plan, so you can launch the essentials before adding more.
+
+**Q: Do you build SaaS products from scratch?**
+Yes. Synchronic is a full SaaS product with subscription plans, a payments wallet, multi-user teams, and an API. We can take your product from idea and design through development, launch, and ongoing improvement.
+
+## General FAQs (Home)
+**Q: What software and digital products does TechSynchronic build?**
+TechSynchronic builds custom CRM, ERP, LMS, and business automation software, fast business websites and SaaS web applications, UI/UX design systems and prototypes, and Android, iOS, and cross-platform mobile apps with cloud APIs.
+
+**Q: Who does TechSynchronic work with?**
+We work from B-85, Sector 63, Noida with startups, growing sales and operations teams, clinics, training institutes, and B2B companies across Noida, Delhi NCR, India, and worldwide remote teams.
+
+**Q: How does your engagement process work from idea to launch?**
+Every project follows four stages: Discover (understanding your users, workflows, and bottlenecks), Plan (agreeing scope, priorities, and technical direction), Design & build (weekly staging demos and direct access to builders), and Launch & support.
+
+**Q: What engagement models does TechSynchronic offer?**
+You can work with us on a Fixed-Scope Project (milestone pricing agreed upfront for defined websites or tools), a Phased Product & SaaS Build (focused Phase 1 launch followed by structured two-week sprints), or Ongoing Support & Growth after launch.
+
+**Q: Do clients get full source code and IP ownership?**
+Yes. You retain 100% ownership of your code repository, Figma design files, cloud accounts, and database in your own name, with clean documentation and no vendor lock-in.
+
+**Q: How do you handle pricing estimates and post-launch support?**
+Because every build varies by features, integrations, and user roles, we scope the essentials in a 30-minute discovery call first and send a written breakdown of phases, deliverables, and pricing before you decide. After launch, we offer ongoing updates, integrations, and reliability support.
+
+## Services Overview FAQs
+**Q: What services are included under one roof at TechSynchronic?**
+We combine four core capabilities: Custom Software Development (CRM, ERP, LMS, automation), Web Development (websites, portals, dashboards, SaaS products), UI/UX Design (user journeys, Figma design systems, prototypes, redesigns), and Mobile App Development (Android, iOS, cross-platform apps, and API backends).
+
+**Q: What technology stack do you use for web and custom software?**
+Our web and custom software stack includes React, TypeScript, Node.js, PostgreSQL, REST APIs and webhooks, WhatsApp Business API, Razorpay payment links, Figma for UI/UX, and technical SEO foundations with static HTML prerendering.
+
+**Q: Can you connect WhatsApp, Meta Ads, Google Ads, or payment gateways?**
+Yes. In our own SaaS CRM, Synchronic, we built lead capture from Meta, Instagram, and Google Ads, automatic WhatsApp template replies, a shared team inbox, GST invoicing, and Razorpay payment links—and we build similar integrations into client systems.
+
+**Q: How do Fixed-Scope Projects differ from Phased Product & SaaS Builds?**
+Fixed-Scope Projects suit clearly defined websites, redesigns, and focused tools with upfront milestone pricing. Phased Product & SaaS Builds suit new platforms and custom CRMs: we design a clickable prototype, launch core features first, and iterate in two-week sprints.
+
+**Q: Who owns the code, designs, and cloud infrastructure?**
+You do. Every client receives 100% ownership of the repository, design assets, cloud accounts, and database, along with weekly working staging demos throughout delivery.
+
+**Q: Do you support teams outside Noida and Delhi NCR?**
+Yes. While our studio is at B-85, Sector 63, Noida, we work seamlessly with teams across India and international remote clients via scheduled discovery calls, weekly staging reviews, email, and WhatsApp.

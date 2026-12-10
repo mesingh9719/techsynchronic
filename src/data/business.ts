@@ -1,0 +1,101 @@
+// Single source of truth for TechSynchronic business facts.
+// Update values here to propagate across JSON-LD, pages, footer, contact page, and llms.txt.
+// Keep strictly factual: do not invent metrics, dates, team names, or external URLs.
+
+export const BUSINESS = {
+  brand: 'TechSynchronic',
+  legalName: 'Techsynchronic (OPC) Private Limited',
+  siteUrl: 'https://www.techsynchronic.com',
+  synchronicUrl: 'https://thesynchronic.tech/',
+  phone: '+91 9650266046',
+  phoneHref: 'tel:+919650266046',
+  whatsappDigits: '919650266046',
+  whatsappUrl: 'https://wa.me/919650266046',
+  // TODO(owner): Confirm primary email if different from info@techsynchronic.com / contact@techsynchronic.com.
+  infoEmail: 'info@techsynchronic.com',
+  contactEmail: 'contact@techsynchronic.com',
+  // TODO(owner): Confirm final public address (current B-85, Sector 63, Noida, UP 201301 vs. new registered virtual office).
+  address: {
+    street: 'B-85, Sector 63',
+    city: 'Noida',
+    region: 'Uttar Pradesh',
+    postalCode: '201301',
+    country: 'IN',
+    countryName: 'India',
+  },
+  // TODO(owner): Add foundingDate in YYYY or YYYY-MM format.
+  foundingDate: '',
+  // TODO(owner): Add founder name and role.
+  founder: {
+    name: '',
+    role: '',
+  },
+  // TODO(owner): Add verified profile URLs (LinkedIn, GitHub, Google Business Profile, Facebook, Clutch/GoodFirms).
+  sameAs: [] as string[],
+  areasServed: ['Noida', 'Delhi NCR', 'India', 'Worldwide (remote)'] as const,
+  // TODO(owner): Confirm Synchronic CRM free trial length ("1 month" from FACTS; previous copy stated "14-day").
+  synchronicTrial: {
+    label: '1 month',
+    ctaText: 'Try Synchronic free for 1 month',
+    answerText: '1-month free trial and no card is needed',
+    schemaDescription: '1-month free trial with no card required',
+  },
+  techStack: {
+    // TODO(owner): Confirm if any additional backend/cloud tools should be listed under Custom Software.
+    customSoftware: ['React & TypeScript', 'Node.js & PostgreSQL', 'WhatsApp Business API', 'Razorpay & REST APIs'] as const,
+    webDevelopment: ['React & TypeScript', 'Node.js & PostgreSQL', 'Technical SEO'] as const,
+    uiUxDesign: ['Figma Design Systems', 'Clickable Prototypes', 'Responsive UX'] as const,
+    // TODO(owner): Confirm exact mobile frameworks used (e.g., React Native, Flutter, Kotlin, or Swift).
+    mobileApps: ['Android & iOS', 'Cross-Platform Apps', 'Cloud API Backend'] as const,
+    // TODO(owner): Confirm hosting/cloud platforms used (e.g., AWS, Vercel, VPS).
+    hosting: [] as string[],
+  },
+  knowsAbout: [
+    'Custom software development',
+    'CRM development',
+    'ERP development',
+    'Learning management systems (LMS)',
+    'Web application development',
+    'SaaS product development',
+    'UI/UX design',
+    'Mobile app development',
+    'WhatsApp Business API integration',
+    'React',
+    'TypeScript',
+    'Node.js',
+    'PostgreSQL',
+    'REST APIs',
+    'Razorpay integration',
+    'Figma',
+    'Technical SEO',
+  ] as const,
+  engagementModels: ['Fixed-Scope Project', 'Phased Product & SaaS Build', 'Ongoing Support & Growth'] as const,
+  // TODO(owner): Add typical project/MVP timelines (e.g., MVP 6-10 weeks) only if factual and consistent.
+  typicalTimelines: '',
+  // TODO(owner): Confirm Restaurant POS with table QR menu product name, live URL, and features to enable /products/restaurant-pos/.
+  otherProducts: {
+    restaurantPos: {
+      name: '',
+      url: '',
+    },
+  },
+  ogImage: {
+    path: '/og-image.png',
+    width: 1200,
+    height: 630,
+    alt: 'TechSynchronic — custom software, web and mobile app development in Noida, India',
+  },
+  logoPath: '/favicon.svg',
+} as const;
+
+export const ADDRESS_LINES = [
+  BUSINESS.address.street,
+  `${BUSINESS.address.city}, ${BUSINESS.address.region} ${BUSINESS.address.postalCode}`,
+  BUSINESS.address.countryName,
+] as const;
+
+export const MAP_URL =
+  'https://www.google.com/maps/search/?api=1&query=' +
+  encodeURIComponent(
+    `${BUSINESS.address.street}, ${BUSINESS.address.city}, ${BUSINESS.address.region} ${BUSINESS.address.postalCode}, ${BUSINESS.address.countryName}`,
+  );
