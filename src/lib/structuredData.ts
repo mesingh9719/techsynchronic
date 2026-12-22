@@ -1,3 +1,4 @@
+import { landingPages } from '../data/landingPages';
 import { BUSINESS } from '../data/business';
 import { clinicsCrmFaqs } from '../data/clinicsCrm';
 import { homeFaqs, servicesFaqs, type FaqItem } from '../data/faqs';
@@ -235,6 +236,34 @@ export function pageStructuredData(id: PageId): object[] {
             { name: 'Home', path: '/' },
             { name: 'Services', path: '/services/' },
             { name: service.name, path: page.path },
+          ]),
+        ],
+      },
+    ];
+  }
+
+  if ('landingId' in page) {
+    const landing = landingPages[page.landingId];
+    return [
+      {
+        '@context': 'https://schema.org',
+        '@graph': [
+          ...baseNodes,
+          {
+            '@type': 'Service',
+            '@id': `${url}#service`,
+            name: landing.serviceType,
+            serviceType: landing.serviceType,
+            description: page.description,
+            url,
+            provider: organizationRef,
+            areaServed: areaServedEntities(),
+          },
+          { ...baseWebPage, '@type': ['WebPage', 'FAQPage'], mainEntity: faqEntities(landing.faqs) },
+          breadcrumbs([
+            { name: 'Home', path: '/' },
+            { name: 'Services', path: '/services/' },
+            { name: landing.serviceType, path: page.path },
           ]),
         ],
       },

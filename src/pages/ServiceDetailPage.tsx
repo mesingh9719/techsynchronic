@@ -246,8 +246,14 @@ export function ServiceDetailPage({ serviceId }: { serviceId: string }) {
           ))}
         </div>
         <div className="services-bottom">
-          <p>Looking for a WhatsApp CRM for your clinic?</p>
+          <p>Looking for something specific?</p>
           <div className="hero-actions" style={{ marginTop: 0 }}>
+            <a className="text-link" href={pages['landing-ecommerce'].path}>
+              E-commerce websites <ArrowRight size={16} aria-hidden="true" />
+            </a>
+            <a className="text-link" href={pages['landing-erp'].path}>
+              ERP software <ArrowRight size={16} aria-hidden="true" />
+            </a>
             <a className="text-link" href={pages['solutions-clinics-crm'].path}>
               Clinic &amp; healthcare CRM <ArrowRight size={16} aria-hidden="true" />
             </a>

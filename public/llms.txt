@@ -18,6 +18,11 @@
 - [Clinic & Healthcare WhatsApp CRM](https://www.techsynchronic.com/solutions/clinics-crm/): Patient enquiry capture, WhatsApp appointment follow-up, shared reception inbox, and follow-up pipelines for clinics (call recording & telephony logs marked coming soon).
 - Restaurant POS with table QR menu: Point-of-sale and table QR menu capability (public product name and URL pending confirmation).
 
+## Specific Services
+- [E-commerce website development](https://www.techsynchronic.com/services/ecommerce-website-development/): Online stores with catalogue, checkout, Razorpay and UPI payments, stock, and GST invoices. Built by TechSynchronic in Noida for businesses across Delhi NCR.
+- [Custom ERP software development](https://www.techsynchronic.com/services/erp-software-development/): Custom ERP software for orders, stock, purchase, production, and GST billing. Start with one module. Built by TechSynchronic in Noida for Delhi NCR businesses.
+- Pricing: Simple brand websites start at ₹4,500, including domain and hosting for the first year.
+
 ## Key Pages
 - [Home](https://www.techsynchronic.com/)
 - [Services Overview](https://www.techsynchronic.com/services/)

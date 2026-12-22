@@ -16,7 +16,7 @@ type ServiceDetail = {
 export const serviceDetails: Record<string, ServiceDetail> = {
   'custom-software': {
     eyebrow: 'CUSTOM SOFTWARE DEVELOPMENT · NOIDA',
-    h1: ['Custom CRM, ERP &', 'business software.'],
+    h1: ['Custom software development', 'in Noida and Delhi NCR.'],
     intro: 'When spreadsheets, WhatsApp groups, and disconnected tools start slowing your team down, a system built around your own workflow makes everyday work simpler. We design and develop custom CRM, ERP, LMS, and automation software for businesses in Noida, Delhi NCR, and across India.',
     problems: [
       { title: 'Work lives in too many places', description: 'Customer details, orders, and tasks are spread across spreadsheets, chats, and inboxes, so nobody sees the full picture.' },
@@ -34,7 +34,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
   },
   'web-development': {
     eyebrow: 'WEB DEVELOPMENT · NOIDA',
-    h1: ['Websites and web apps', 'that work for your business.'],
+    h1: ['Website development', 'company in Noida.'],
     intro: 'From a fast, clear business website to a customer portal or a full SaaS product, we build for the web with your customers and your team in mind. TechSynchronic develops websites and web applications for businesses in Noida, Delhi NCR, and across India.',
     problems: [
       { title: 'Your website doesn’t bring enquiries', description: 'It looks dated, loads slowly on phones, or doesn’t explain what you do clearly enough for visitors to get in touch.' },

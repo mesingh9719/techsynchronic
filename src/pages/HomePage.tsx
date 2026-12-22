@@ -33,7 +33,7 @@ export function HomePage() {
         <Reveal className="hero-copy" staggerChildren>
           <p className="eyebrow" data-reveal-item>
             <span className="blue-line" />
-            SOFTWARE STUDIO · NOIDA, INDIA
+            CUSTOM SOFTWARE DEVELOPMENT COMPANY · NOIDA
           </p>
           <h1 id="hero-title" data-reveal-item>
             Software built
@@ -259,8 +259,14 @@ export function HomePage() {
             ))}
           </div>
           <div className="services-bottom">
-            <p>Looking for a WhatsApp CRM tailored for clinics?</p>
+            <p>Looking for something specific?</p>
             <div className="hero-actions" style={{ marginTop: 0 }}>
+              <a className="text-link" href="/services/ecommerce-website-development/">
+                E-commerce websites <ArrowRight size={17} aria-hidden="true" />
+              </a>
+              <a className="text-link" href="/services/erp-software-development/">
+                ERP software <ArrowRight size={17} aria-hidden="true" />
+              </a>
               <a className="text-link" href="/solutions/clinics-crm/">
                 Clinic &amp; healthcare CRM <ArrowRight size={17} aria-hidden="true" />
               </a>

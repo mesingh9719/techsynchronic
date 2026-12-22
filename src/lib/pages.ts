@@ -5,6 +5,7 @@ type Page = {
   title: string;
   description: string;
   serviceId?: string;
+  landingId?: 'ecommerce' | 'erp';
   noindex?: boolean;
 };
 
@@ -13,15 +14,15 @@ const servicePages = {
     id: 'service-custom-software',
     serviceId: 'custom-software',
     path: '/services/custom-software-development/',
-    title: 'Custom Software & CRM Development Noida | TechSynchronic',
-    description: 'Custom CRM, ERP, LMS, and WhatsApp workflow automation built around your business processes by TechSynchronic in Noida, Delhi NCR, India, and worldwide.',
+    title: 'Custom Software Development Company in Noida & Delhi NCR',
+    description: 'Custom software development company in Sector 63, Noida. We build CRM, ERP, LMS, and automation software for businesses in Noida, Delhi, and across India.',
   },
   'service-web-development': {
     id: 'service-web-development',
     serviceId: 'web-development',
     path: '/services/web-development/',
-    title: 'Web & SaaS Application Development | TechSynchronic',
-    description: 'Fast business websites, SaaS MVPs, customer portals, and dashboards built with React, TypeScript, Node.js, and PostgreSQL by TechSynchronic in Noida, India.',
+    title: 'Website Development Company in Noida, From ₹4,500',
+    description: 'Brand websites from ₹4,500 with domain and hosting for the first year. TechSynchronic also builds web apps, portals, and SaaS products in Noida and Delhi NCR.',
   },
   'service-ui-ux-design': {
     id: 'service-ui-ux-design',
@@ -34,7 +35,7 @@ const servicePages = {
     id: 'service-mobile-apps',
     serviceId: 'mobile-apps',
     path: '/services/mobile-app-development/',
-    title: 'Android & iOS Mobile App Development | TechSynchronic',
+    title: 'Mobile App Development Company in Noida | TechSynchronic',
     description: 'Android, iOS, and cross-platform mobile apps with cloud APIs and CRM/ERP backend integrations built by TechSynchronic for businesses in India and worldwide.',
   },
 } as const satisfies Record<string, Page>;
@@ -45,7 +46,7 @@ export const pages = {
   home: {
     id: 'home',
     path: '/',
-    title: 'Custom Software & App Development Noida | TechSynchronic',
+    title: 'TechSynchronic: Software, Website & App Company in Noida',
     description: 'TechSynchronic builds custom CRM and ERP software, websites, SaaS apps, and mobile apps for businesses in Noida, India, and worldwide. Reply in 1 business day.',
   },
   services: {
@@ -55,6 +56,20 @@ export const pages = {
     description: 'Custom software, CRM and ERP systems, web applications, UI/UX design, and Android/iOS mobile app development by TechSynchronic in Noida, India, and globally.',
   },
   ...servicePages,
+  'landing-ecommerce': {
+    id: 'landing-ecommerce',
+    landingId: 'ecommerce',
+    path: '/services/ecommerce-website-development/',
+    title: 'E-commerce Website Development Company in Noida',
+    description: 'Online stores with catalogue, checkout, Razorpay and UPI payments, stock, and GST invoices. Built by TechSynchronic in Noida for businesses across Delhi NCR.',
+  },
+  'landing-erp': {
+    id: 'landing-erp',
+    landingId: 'erp',
+    path: '/services/erp-software-development/',
+    title: 'Custom ERP Software Development Company in Noida',
+    description: 'Custom ERP software for orders, stock, purchase, production, and GST billing. Start with one module. Built by TechSynchronic in Noida for Delhi NCR businesses.',
+  },
   'solutions-clinics-crm': {
     id: 'solutions-clinics-crm',
     path: '/solutions/clinics-crm/',
