@@ -185,7 +185,7 @@ Manage patient appointment enquiries with WhatsApp auto-replies, Meta and Google
 ### Synchronic vs. Custom Clinic CRM
 | Aspect | Ready-Made Synchronic CRM | Custom Clinic CRM Build |
 |---|---|---|
-| Starting point | Start with Synchronic CRM (1-month free trial and no card is needed) at thesynchronic.tech. | Custom clinic CRM or patient portal scoped around your exact reception and doctor workflows. |
+| Starting point | Start with Synchronic CRM (14-day free trial and no card is needed) at thesynchronic.tech. | Custom clinic CRM or patient portal scoped around your exact reception and doctor workflows. |
 | Lead & WhatsApp flow | Meta/Google Ads capture, instant WhatsApp template replies, shared inbox, and round-robin assignment. | All WhatsApp and ad integrations plus custom appointment slots, multi-branch routing, or EMR/HMS links. |
 | Data & permissions | Role-based team access, two-step sign-in, audit log, and data stored in India. | 100% ownership of source code, database, and cloud account hosted in your clinic’s name. |
 
@@ -200,7 +200,7 @@ Yes. Instead of answering patients on personal phones, your team works inside a 
 One-tap calling and call follow-up tasks are available today in Synchronic, while integrated call recording and telephony logs are marked as coming soon. If your clinic requires custom telephony integration now, we can scope it in a custom CRM build.
 
 **Q: Should our clinic start with Synchronic or commission a custom CRM?**
-Small clinics and multi-specialist practices that want fast WhatsApp lead follow-up right away can start on Synchronic with a 1-month free trial and no card is needed. Clinics needing custom multi-branch workflows, patient portals, or existing system integrations can commission a custom build.
+Small clinics and multi-specialist practices that want fast WhatsApp lead follow-up right away can start on Synchronic with a 14-day free trial and no card is needed. Clinics needing custom multi-branch workflows, patient portals, or existing system integrations can commission a custom build.
 
 **Q: Can you build a custom healthcare web or mobile portal alongside the CRM?**
 Yes. TechSynchronic designs and develops custom web portals, booking flows, admin dashboards, and Android/iOS apps connected to your CRM via APIs and webhooks.
@@ -243,7 +243,7 @@ Integrations: Meta lead ads, Instagram, Google Ads lead forms, WhatsApp Business
 ### Ready-Made Synchronic CRM vs. Custom CRM Build
 | Criterion | Synchronic (Ready-Made SaaS CRM) | Custom CRM Build |
 |---|---|---|
-| Cost model | SaaS subscription plans starting with a 1-month free trial and no card is needed. | Scoped project estimate agreed upfront based on features, integrations, and user roles. |
+| Cost model | SaaS subscription plans starting with a 14-day free trial and no card is needed. | Scoped project estimate agreed upfront based on features, integrations, and user roles. |
 | Time to start | Start immediately with ready-made lead capture, WhatsApp inbox, and pipeline presets. | Begins with discovery, workflow scoping, UI/UX design, and phased engineering. |
 | Customization | Configurable stages, templates, team roles, and API/webhooks within the Synchronic platform. | Built specifically around your internal workflows, approvals, ERP links, and custom reporting. |
 | Ownership | Hosted and maintained SaaS product operated by TechSynchronic at thesynchronic.tech. | 100% ownership of source code, design files, cloud accounts, and database in your name. |
@@ -257,7 +257,7 @@ Yes. Synchronic shows the kind of CRM work we do: lead capture, pipelines, autom
 Yes. We have built WhatsApp template replies, a shared WhatsApp inbox, and automated follow-up workflows, and we can connect the same features to your website, CRM, or internal tools.
 
 **Q: Should I use Synchronic or build a custom CRM?**
-If you are a small sales team that needs WhatsApp follow-up and lead management now, start with Synchronic. Its paid plans begin with a 1-month free trial and no card is needed. If your process needs custom workflows, ERP links, or features no ready-made tool offers, a custom build is the better fit.
+If you are a small sales team that needs WhatsApp follow-up and lead management now, start with Synchronic. Its paid plans begin with a 14-day free trial and no card is needed. If your process needs custom workflows, ERP links, or features no ready-made tool offers, a custom build is the better fit.
 
 **Q: How much does a custom CRM or SaaS product cost?**
 It depends on the features, integrations, and number of user roles. We agree the scope with you first, then give a clear estimate and a phased plan, so you can launch the essentials before adding more.

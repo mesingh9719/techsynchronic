@@ -315,7 +315,7 @@ export function pageStructuredData(id: PageId): object[] {
             headline: 'Synchronic: building a WhatsApp lead management CRM for small sales teams',
             description: page.description,
             url,
-            image: `${BUSINESS.siteUrl}/images/synchronic-crm-showcase.jpg`,
+            image: `${BUSINESS.siteUrl}/images/synchronic-pipeline.webp`,
             datePublished: '2026-12-08',
             dateModified: '2026-12-10',
             author: organizationRef,

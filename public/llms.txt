@@ -14,7 +14,7 @@
 - **Ongoing Support & Growth** (Live products & growing teams): Keep your software fast, secure, and evolving after launch with feature additions, API integrations, monitoring, and technical support.
 
 ## Products & Industry Solutions
-- [Synchronic WhatsApp CRM](https://thesynchronic.tech/) ([Case Study](https://www.techsynchronic.com/case-studies/synchronic-whatsapp-crm/)): SaaS lead management CRM built by TechSynchronic with Meta/Google Ads lead capture, instant WhatsApp template replies, shared team inbox, pipelines, GST invoices, and Razorpay links (1-month free trial and no card is needed).
+- [Synchronic WhatsApp CRM](https://thesynchronic.tech/) ([Case Study](https://www.techsynchronic.com/case-studies/synchronic-whatsapp-crm/)): SaaS lead management CRM built by TechSynchronic with Meta/Google Ads lead capture, instant WhatsApp template replies, shared team inbox, pipelines, GST invoices, and Razorpay links (14-day free trial and no card is needed).
 - [Clinic & Healthcare WhatsApp CRM](https://www.techsynchronic.com/solutions/clinics-crm/): Patient enquiry capture, WhatsApp appointment follow-up, shared reception inbox, and follow-up pipelines for clinics (call recording & telephony logs marked coming soon).
 - Restaurant POS with table QR menu: Point-of-sale and table QR menu capability (public product name and URL pending confirmation).
 

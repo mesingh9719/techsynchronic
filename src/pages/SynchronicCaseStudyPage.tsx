@@ -63,15 +63,15 @@ export function SynchronicCaseStudyPage() {
         </dl>
         <figure className="media-frame case-hero-media" data-reveal-item>
           <img
-            src="/images/synchronic-crm-showcase.jpg"
-            alt="Illustration of a CRM pipeline dashboard on a laptop and a daily follow-up list on a phone"
-            width={1408}
-            height={792}
+            src="/images/synchronic-pipeline.webp"
+            alt="Synchronic sales pipeline with sample leads in New, Contacted, Site visit, Quote sent and Won stages"
+            width={1920}
+            height={1080}
             loading="eager"
             decoding="async"
           />
           <figcaption className="media-caption">
-            <strong>Illustration, not a product screenshot</strong> — Lead capture, WhatsApp team inbox, pipeline tracking, and one-tap daily follow-ups.
+            <strong>Synchronic product screen with sample data</strong> — Lead capture, WhatsApp team inbox, pipeline tracking, and one-tap daily follow-ups.
           </figcaption>
         </figure>
       </Reveal>
@@ -138,15 +138,15 @@ export function SynchronicCaseStudyPage() {
           <Reveal className="case-module-showcase">
             <figure className="media-frame">
               <img
-                src="/images/synchronic-inbox-mobile.jpg"
-                alt="Illustration of a shared message inbox on a tablet and phone"
-                width={1408}
-                height={792}
+                src="/images/synchronic-inbox.webp"
+                alt="Synchronic shared inbox showing an automatic WhatsApp reply and a sample customer’s answer"
+                width={1600}
+                height={886}
                 loading="lazy"
                 decoding="async"
               />
               <figcaption className="media-caption">
-                <strong>Illustration, not a product screenshot</strong> — Automated WhatsApp replies, round-robin assignment, and one-tap mobile calling.
+                <strong>Synchronic product screen with sample data</strong> — Automated WhatsApp replies, round-robin assignment, and one-tap mobile calling.
               </figcaption>
             </figure>
           </Reveal>

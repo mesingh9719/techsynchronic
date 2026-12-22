@@ -33,13 +33,14 @@ export const BUSINESS = {
   // TODO(owner): Add verified profile URLs (LinkedIn, GitHub, Google Business Profile, Facebook, Clutch/GoodFirms).
   sameAs: [] as string[],
   areasServed: ['Noida', 'Delhi NCR', 'India', 'Worldwide (remote)'] as const,
-  // TODO(owner): Confirm Synchronic CRM free trial length ("1 month" from FACTS; previous copy stated "14-day").
+  // Trial and prices must match https://thesynchronic.tech/pricing (checked 2026-12-22).
   synchronicTrial: {
-    label: '1 month',
-    ctaText: 'Try Synchronic free for 1 month',
-    answerText: '1-month free trial and no card is needed',
-    schemaDescription: '1-month free trial with no card required',
+    label: '14 days',
+    ctaText: 'Try Synchronic free for 14 days',
+    answerText: '14-day free trial and no card is needed',
+    schemaDescription: '14-day free trial with no card required',
   },
+  synchronicPlansText: 'Free plan available. Paid plans start at ₹999 per month plus GST, with a 14-day free trial and no card needed.',
   techStack: {
     // TODO(owner): Confirm if any additional backend/cloud tools should be listed under Custom Software.
     customSoftware: ['React & TypeScript', 'Node.js & PostgreSQL', 'WhatsApp Business API', 'Razorpay & REST APIs'] as const,

@@ -196,18 +196,19 @@ export function HomePage() {
                   {BUSINESS.synchronicTrial.ctaText} <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
               </div>
+              <p className="hero-note">{BUSINESS.synchronicPlansText}</p>
             </div>
             <figure className="media-frame featured-work-media">
               <img
-                src="/images/synchronic-crm-showcase.jpg"
-                alt="Illustration of a CRM pipeline dashboard on a laptop and a daily follow-up list on a phone"
-                width={1408}
-                height={792}
+                src="/images/synchronic-pipeline.webp"
+                alt="Synchronic sales pipeline with sample leads in New, Contacted, Site visit, Quote sent and Won stages"
+                width={1920}
+                height={1080}
                 loading="lazy"
                 decoding="async"
               />
               <figcaption className="media-caption">
-                <strong>Illustration, not a product screenshot</strong> — Synchronic pairs a pipeline and WhatsApp inbox with mobile “My day” follow-ups.
+                <strong>Synchronic product screen with sample data</strong> — Synchronic pairs a pipeline and WhatsApp inbox with mobile “My day” follow-ups.
               </figcaption>
             </figure>
           </Reveal>

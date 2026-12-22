@@ -52,15 +52,15 @@ export function ClinicsCrmPage() {
           </div>
           <figure className="media-frame">
             <img
-              src="/images/synchronic-inbox-mobile.jpg"
-              alt="Illustration of a shared message inbox on a tablet and phone"
-              width={1408}
-              height={792}
+              src="/images/synchronic-inbox.webp"
+              alt="Synchronic shared inbox showing an automatic WhatsApp reply and a sample customer’s answer"
+              width={1600}
+              height={886}
               loading="eager"
               decoding="async"
             />
             <figcaption className="media-caption">
-              <strong>Illustration, not a product screenshot</strong> — Shared WhatsApp Business inbox, instant replies, and daily follow-up tasks.
+              <strong>Synchronic product screen with sample data</strong> — Shared WhatsApp Business inbox, instant replies, and daily follow-up tasks.
             </figcaption>
           </figure>
         </div>

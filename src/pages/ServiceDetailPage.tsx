@@ -163,15 +163,15 @@ export function ServiceDetailPage({ serviceId }: { serviceId: string }) {
             </div>
             <figure className="media-frame featured-work-media">
               <img
-                src="/images/synchronic-inbox-mobile.jpg"
-                alt="Illustration of a shared message inbox on a tablet and phone"
-                width={1408}
-                height={792}
+                src="/images/synchronic-inbox.webp"
+                alt="Synchronic shared inbox showing an automatic WhatsApp reply and a sample customer’s answer"
+                width={1600}
+                height={886}
                 loading="lazy"
                 decoding="async"
               />
               <figcaption className="media-caption">
-                <strong>Illustration, not a product screenshot</strong> — WhatsApp team inbox &amp; lead routing.
+                <strong>Synchronic product screen with sample data</strong> — WhatsApp team inbox &amp; lead routing.
               </figcaption>
             </figure>
           </Reveal>

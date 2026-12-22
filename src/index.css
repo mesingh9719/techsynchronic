@@ -705,3 +705,4 @@ main { position: relative; isolation: isolate; }
 .legal-copy ul { padding-left: 20px; }
 .legal-copy li { margin-bottom: 9px; }
 .about-hero-copy { max-width: 760px; margin-top: 24px; }
+.featured-work .hero-note { margin-top: 18px; font-size: 12px; }
