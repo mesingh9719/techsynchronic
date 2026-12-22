@@ -45,7 +45,14 @@ export const BUSINESS = {
   websiteOffer: {
     price: 4500,
     label: 'Simple brand websites from ₹4,500',
-    text: 'Simple brand websites start at ₹4,500, including domain and hosting.',
+    text: 'Simple brand websites start at ₹4,500, including domain and hosting for the first year.',
+    includes: [
+      'Up to 5 pages',
+      'Domain and hosting for the first year',
+      '2 rounds of changes',
+      'Floating WhatsApp button',
+      'Contact form enquiries sent straight to your email',
+    ],
   },
   techStack: {
     // TODO(owner): Confirm if any additional backend/cloud tools should be listed under Custom Software.

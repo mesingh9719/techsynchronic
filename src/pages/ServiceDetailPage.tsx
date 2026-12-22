@@ -73,6 +73,29 @@ export function ServiceDetailPage({ serviceId }: { serviceId: string }) {
         </div>
       </Reveal>
 
+      {service.id === 'web-development' ? (
+        <section className="section why-section" id="brand-website" aria-labelledby="brand-website-title">
+          <Reveal className="container website-offer">
+            <div>
+              <p className="eyebrow">SIMPLE BRAND WEBSITE</p>
+              <h2 id="brand-website-title">Your business online from ₹{BUSINESS.websiteOffer.price.toLocaleString('en-IN')}</h2>
+              <p>Domain and hosting renewals after the first year are charged separately. You get the full cost in writing before work starts.</p>
+              <a className="button button-primary" href={contactHref}>
+                Get my website <ArrowUpRight size={18} aria-hidden="true" />
+              </a>
+            </div>
+            <ul className="featured-work-list" aria-label="What’s included">
+              {BUSINESS.websiteOffer.includes.map(item => (
+                <li key={item}>
+                  <Check size={16} aria-hidden="true" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </Reveal>
+        </section>
+      ) : null}
+
       <section className="container section" aria-labelledby="service-problems-title">
         <Reveal className="section-heading">
           <div>

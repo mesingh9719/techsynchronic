@@ -70,7 +70,7 @@ export function HomePage() {
             </li>
             <li>
               <Check size={13} aria-hidden="true" />
-              <a href="/services/web-development/">{BUSINESS.websiteOffer.label}</a>
+              <a href="/services/web-development/#brand-website">{BUSINESS.websiteOffer.label}</a>
             </li>
           </ul>
         </Reveal>

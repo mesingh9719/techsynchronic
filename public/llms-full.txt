@@ -91,7 +91,7 @@ Stack: React & TypeScript, Node.js & PostgreSQL, Technical SEO
 
 ### Web Development FAQs
 **Q: How much does a website cost?**
-Simple brand websites start at ₹4,500, including domain and hosting. Larger websites, online stores, and web applications are quoted after we agree the scope. You get the full price and any renewal costs in writing before work starts.
+Simple brand websites start at ₹4,500, including domain and hosting for the first year. That covers up to 5 pages, 2 rounds of changes, a floating WhatsApp button, and a contact form that sends enquiries straight to your email. Larger websites, online stores, and web applications are quoted after we agree the scope. You get the full price and any renewal costs in writing before work starts.
 
 **Q: Do you build both websites and web applications?**
 Yes. We build business websites and landing pages, and also custom web applications such as customer portals, dashboards, admin panels, and SaaS products.
@@ -285,7 +285,7 @@ You can work with us on a Fixed-Scope Project (milestone pricing agreed upfront 
 Yes. You retain 100% ownership of your code repository, Figma design files, cloud accounts, and database in your own name, with clean documentation and no vendor lock-in.
 
 **Q: How do you handle pricing estimates and post-launch support?**
-Simple brand websites start at ₹4,500, including domain and hosting. Custom software and apps vary by features, integrations, and user roles, so we scope the essentials in a 30-minute discovery call first and send a written breakdown of phases, deliverables, and pricing before you decide. After launch, we offer ongoing updates, integrations, and reliability support.
+Simple brand websites start at ₹4,500, including domain and hosting for the first year. Custom software and apps vary by features, integrations, and user roles, so we scope the essentials in a 30-minute discovery call first and send a written breakdown of phases, deliverables, and pricing before you decide. After launch, we offer ongoing updates, integrations, and reliability support.
 
 ## Services Overview FAQs
 **Q: What services are included under one roof at TechSynchronic?**
