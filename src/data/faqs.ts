@@ -6,7 +6,6 @@ export type FaqItem = {
 };
 
 // Keep strictly factual: every Q&A here is rendered visibly on the page and mirrored in FAQPage JSON-LD.
-// TODO(owner): Add a timeline/pricing FAQ item once typical project timelines or starting budget tiers are confirmed in business.ts.
 
 export const homeFaqs: readonly FaqItem[] = [
   {
@@ -36,7 +35,7 @@ export const homeFaqs: readonly FaqItem[] = [
   {
     question: 'How do you handle pricing estimates and post-launch support?',
     answer:
-      'Because every build varies by features, integrations, and user roles, we scope the essentials in a 30-minute discovery call first and send a written breakdown of phases, deliverables, and pricing before you decide. After launch, we offer ongoing updates, integrations, and reliability support.',
+      `${BUSINESS.websiteOffer.text} Custom software and apps vary by features, integrations, and user roles, so we scope the essentials in a 30-minute discovery call first and send a written breakdown of phases, deliverables, and pricing before you decide. After launch, we offer ongoing updates, integrations, and reliability support.`,
   },
 ];
 

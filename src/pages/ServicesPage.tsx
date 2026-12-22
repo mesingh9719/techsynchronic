@@ -1,3 +1,4 @@
+import { BUSINESS } from '../data/business';
 import { ArrowDown, ArrowRight, ArrowUpRight, Check } from 'lucide-react';
 import { engagementComparisonRows, servicesFaqs } from '../data/faqs';
 import { services } from '../data/services';
@@ -70,6 +71,7 @@ export function ServicesPage() {
                 <a href={servicePath(service.id)}>{service.title}</a>
               </h2>
               <p>{service.detail}</p>
+              {service.id === 'web-development' ? <p className="price-note">{BUSINESS.websiteOffer.text}</p> : null}
               <ul className="service-stack-list" aria-label={`${service.name} capabilities`}>
                 {service.stack.map(item => (
                   <li key={item}>{item}</li>

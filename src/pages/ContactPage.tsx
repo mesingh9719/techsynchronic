@@ -44,7 +44,7 @@ export function ContactPage() {
             <MessageCircle size={15} aria-hidden="true" /> Chat on WhatsApp ({PHONE}) <ArrowUpRight size={17} aria-hidden="true" />
           </a>
 
-          <p className="eyebrow contact-visit">OUR ADDRESS</p>
+          <p className="eyebrow contact-visit">OUR OFFICE</p>
           <address className="contact-address">
             <a href={MAP_URL} target="_blank" rel="noopener">
               {ADDRESS_LINES.map(line => (

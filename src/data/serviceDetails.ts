@@ -1,3 +1,5 @@
+import { BUSINESS } from './business';
+
 // Extra content for each service's own page. Keep claims factual:
 // no invented clients, numbers, prices, or technology commitments.
 
@@ -41,6 +43,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     ],
     forWho: ['Businesses launching or replacing a website', 'Startups building a SaaS product', 'Companies that need a customer or partner portal', 'Teams that need dashboards and admin panels'],
     faqs: [
+      { question: 'How much does a website cost?', answer: `${BUSINESS.websiteOffer.text} Larger websites, online stores, and web applications are quoted after we agree the scope. You get the full price and any renewal costs in writing before work starts.` },
       { question: 'Do you build both websites and web applications?', answer: 'Yes. We build business websites and landing pages, and also custom web applications such as customer portals, dashboards, admin panels, and SaaS products.' },
       { question: 'Will my website work well on mobile and in Google search?', answer: 'Every site we build is responsive, and we set up the technical basics search engines need, such as page titles, descriptions, a sitemap, and pages that load as real HTML.' },
       { question: 'Can I update the website content myself?', answer: 'Yes. Where you need to edit content regularly, we can include a content management system so your team can update pages without a developer.' },

@@ -14,7 +14,7 @@ export const BUSINESS = {
   // TODO(owner): Confirm primary email if different from info@techsynchronic.com / contact@techsynchronic.com.
   infoEmail: 'info@techsynchronic.com',
   contactEmail: 'contact@techsynchronic.com',
-  // TODO(owner): Confirm final public address (current B-85, Sector 63, Noida, UP 201301 vs. new registered virtual office).
+  // Office address, confirmed by the owner on 2026-12-22.
   address: {
     street: 'B-85, Sector 63',
     city: 'Noida',
@@ -41,6 +41,12 @@ export const BUSINESS = {
     schemaDescription: '14-day free trial with no card required',
   },
   synchronicPlansText: 'Free plan available. Paid plans start at ₹999 per month plus GST, with a 14-day free trial and no card needed.',
+  // Starting price confirmed by the owner on 2026-12-22.
+  websiteOffer: {
+    price: 4500,
+    label: 'Simple brand websites from ₹4,500',
+    text: 'Simple brand websites start at ₹4,500, including domain and hosting.',
+  },
   techStack: {
     // TODO(owner): Confirm if any additional backend/cloud tools should be listed under Custom Software.
     customSoftware: ['React & TypeScript', 'Node.js & PostgreSQL', 'WhatsApp Business API', 'Razorpay & REST APIs'] as const,

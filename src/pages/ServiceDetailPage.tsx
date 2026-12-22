@@ -1,3 +1,4 @@
+import { BUSINESS } from '../data/business';
 import { ArrowRight, ArrowUpRight, Check, MapPin } from 'lucide-react';
 import { Reveal } from '../components/animation/Reveal';
 import { FaqSection } from '../components/common/FaqSection';
@@ -42,6 +43,7 @@ export function ServiceDetailPage({ serviceId }: { serviceId: string }) {
               <span>{detail.h1[1]}</span>
             </h1>
             <p className="lead">{detail.intro}</p>
+            {service.id === 'web-development' ? <p className="price-note">{BUSINESS.websiteOffer.text}</p> : null}
             <div className="hero-actions">
               <a className="button button-primary" href={contactHref}>
                 Discuss your project <ArrowUpRight size={18} aria-hidden="true" />

@@ -208,6 +208,15 @@ export function pageStructuredData(id: PageId): object[] {
             url,
             provider: organizationRef,
             areaServed: areaServedEntities(),
+            ...(service.id === 'web-development'
+              ? {
+                  offers: {
+                    '@type': 'Offer',
+                    description: BUSINESS.websiteOffer.text,
+                    priceSpecification: { '@type': 'PriceSpecification', minPrice: BUSINESS.websiteOffer.price, priceCurrency: 'INR' },
+                  },
+                }
+              : {}),
             hasOfferCatalog: {
               '@type': 'OfferCatalog',
               name: service.title,

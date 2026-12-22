@@ -706,3 +706,4 @@ main { position: relative; isolation: isolate; }
 .legal-copy li { margin-bottom: 9px; }
 .about-hero-copy { max-width: 760px; margin-top: 24px; }
 .featured-work .hero-note { margin-top: 18px; font-size: 12px; }
+.price-note { margin-top: 14px; font-size: 14px; font-weight: 650; color: var(--blue-ink); }

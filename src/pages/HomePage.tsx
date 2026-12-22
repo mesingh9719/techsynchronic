@@ -68,6 +68,10 @@ export function HomePage() {
               <Check size={13} aria-hidden="true" />
               Reply within 1 business day
             </li>
+            <li>
+              <Check size={13} aria-hidden="true" />
+              <a href="/services/web-development/">{BUSINESS.websiteOffer.label}</a>
+            </li>
           </ul>
         </Reveal>
         <Reveal className="diagram-reveal" delay={0.18}>
@@ -128,6 +132,7 @@ export function HomePage() {
                     </a>
                   </h3>
                   <p>{service.description}</p>
+                  {service.id === 'web-development' ? <p className="price-note">{BUSINESS.websiteOffer.text}</p> : null}
                   <ul className="service-examples">
                     {service.examples.map(example => (
                       <li key={example}>{example}</li>
