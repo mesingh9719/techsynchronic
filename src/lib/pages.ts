@@ -5,7 +5,6 @@ type Page = {
   title: string;
   description: string;
   serviceId?: string;
-  insightSlug?: string;
   noindex?: boolean;
 };
 
@@ -37,25 +36,6 @@ const servicePages = {
     path: '/services/mobile-app-development/',
     title: 'Android & iOS Mobile App Development | TechSynchronic',
     description: 'Android, iOS, and cross-platform mobile apps with cloud APIs and CRM/ERP backend integrations built by TechSynchronic for businesses in India and worldwide.',
-  },
-} as const satisfies Record<string, Page>;
-
-const insightShellPages = {
-  'insight-meta-whatsapp': {
-    id: 'insight-meta-whatsapp',
-    insightSlug: 'meta-lead-ads-to-whatsapp-crm',
-    path: '/insights/meta-lead-ads-to-whatsapp-crm/',
-    title: 'Send Meta Lead Ads to WhatsApp CRM | TechSynchronic',
-    description: 'Guide outline on capturing Facebook and Instagram Lead Ads into a CRM and triggering instant WhatsApp Business API auto-replies and team assignment.',
-    noindex: true,
-  },
-  'insight-custom-vs-off-the-shelf-crm': {
-    id: 'insight-custom-vs-off-the-shelf-crm',
-    insightSlug: 'custom-crm-vs-off-the-shelf-crm-india',
-    path: '/insights/custom-crm-vs-off-the-shelf-crm-india/',
-    title: 'Custom CRM vs Off-the-Shelf CRM India | TechSynchronic',
-    description: 'Guide outline comparing custom CRM development against off-the-shelf SaaS CRMs for small and growing businesses in India across workflows and ownership.',
-    noindex: true,
   },
 } as const satisfies Record<string, Page>;
 
@@ -93,18 +73,17 @@ export const pages = {
     title: 'Synchronic WhatsApp CRM Case Study | TechSynchronic',
     description: 'How TechSynchronic built Synchronic, a WhatsApp lead management CRM with Meta and Google ad capture, shared inbox, pipelines, GST invoices, and Razorpay links.',
   },
-  insights: {
-    id: 'insights',
-    path: '/insights/',
-    title: 'Software & CRM Guides & Insights | TechSynchronic',
-    description: 'Practical guides from TechSynchronic on WhatsApp lead automation, custom CRM vs off-the-shelf software, and building business web and mobile applications.',
-  },
-  ...insightShellPages,
   contact: {
     id: 'contact',
     path: '/contact/',
     title: 'Contact TechSynchronic Noida | Scope Your Project',
     description: 'Discuss your custom software, CRM, website, UI/UX, or mobile app project with TechSynchronic in Sector 63, Noida. Email, WhatsApp, or send a project brief.',
+  },
+  privacy: {
+    id: 'privacy',
+    path: '/privacy/',
+    title: 'Privacy Policy | TechSynchronic',
+    description: 'What personal details TechSynchronic collects through this website, why we collect them, which services process them, and how to contact us about your data.',
   },
   'not-found': {
     id: 'not-found',

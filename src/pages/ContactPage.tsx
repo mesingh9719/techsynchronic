@@ -1,6 +1,7 @@
 import { ArrowDownRight, ArrowUpRight, MessageCircle } from 'lucide-react';
 import { ContactSection } from '../components/contact/ContactSection';
 import { ADDRESS_LINES, CONTACT_EMAILS, MAP_URL, PHONE, WHATSAPP_URL } from '../lib/site';
+import { trackWhatsAppClick } from '../lib/analytics';
 import { contactTimeline } from '../data/solutions';
 import { Reveal } from '../components/animation/Reveal';
 
@@ -21,7 +22,7 @@ export function ContactPage() {
         <figure className="media-frame contact-studio-photo">
           <img
             src="/images/discovery-planning.jpg"
-            alt="Architecture diagram and UI wireframe sketches prepared during project discovery at TechSynchronic"
+            alt="Illustration of an architecture diagram on a laptop beside a notebook of sketches"
             width={1408}
             height={792}
             loading="eager"
@@ -39,11 +40,11 @@ export function ContactPage() {
               {email} <ArrowUpRight size={17} aria-hidden="true" />
             </a>
           ))}
-          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppClick('contact_page')}>
             <MessageCircle size={15} aria-hidden="true" /> Chat on WhatsApp ({PHONE}) <ArrowUpRight size={17} aria-hidden="true" />
           </a>
 
-          <p className="eyebrow contact-visit">VISIT OUR STUDIO</p>
+          <p className="eyebrow contact-visit">OUR ADDRESS</p>
           <address className="contact-address">
             <a href={MAP_URL} target="_blank" rel="noopener">
               {ADDRESS_LINES.map(line => (

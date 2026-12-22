@@ -64,14 +64,14 @@ export function SynchronicCaseStudyPage() {
         <figure className="media-frame case-hero-media" data-reveal-item>
           <img
             src="/images/synchronic-crm-showcase.jpg"
-            alt="Synchronic WhatsApp CRM desktop pipeline, team inbox, and mobile My Day follow-up app"
+            alt="Illustration of a CRM pipeline dashboard on a laptop and a daily follow-up list on a phone"
             width={1408}
             height={792}
             loading="eager"
             decoding="async"
           />
           <figcaption className="media-caption">
-            <strong>Synchronic Web &amp; Mobile App</strong> — Lead capture, WhatsApp team inbox, pipeline tracking, and one-tap daily follow-ups.
+            <strong>Illustration, not a product screenshot</strong> — Lead capture, WhatsApp team inbox, pipeline tracking, and one-tap daily follow-ups.
           </figcaption>
         </figure>
       </Reveal>
@@ -139,14 +139,14 @@ export function SynchronicCaseStudyPage() {
             <figure className="media-frame">
               <img
                 src="/images/synchronic-inbox-mobile.jpg"
-                alt="Synchronic shared WhatsApp Business inbox with lead routing automation on tablet and quick-reply mobile view"
+                alt="Illustration of a shared message inbox on a tablet and phone"
                 width={1408}
                 height={792}
                 loading="lazy"
                 decoding="async"
               />
               <figcaption className="media-caption">
-                <strong>Shared Inbox &amp; Automation</strong> — Automated WhatsApp replies, round-robin assignment, and one-tap mobile calling.
+                <strong>Illustration, not a product screenshot</strong> — Automated WhatsApp replies, round-robin assignment, and one-tap mobile calling.
               </figcaption>
             </figure>
           </Reveal>
@@ -227,12 +227,12 @@ export function SynchronicCaseStudyPage() {
           <p className="eyebrow">WHAT IT MEANS FOR YOU</p>
           <div>
             <h2 id="case-learn-title">
-              The same team can
+              We can build
               <br />
-              build your system.
+              your system too.
             </h2>
             <p>
-              Synchronic is more than a product we run. It is proof of the work we do for clients: understanding how a team really works, designing screens people use every day, and connecting the tools a business already depends on.
+              Synchronic is more than a product we run. It shows the kind of work we can do for you: understanding how a team really works, designing screens people use every day, and connecting the tools a business already depends on.
             </p>
             <p>
               Whether you need a custom CRM, a WhatsApp integration for your existing software, or a SaaS product of your own, we bring the same approach from first conversation to launch and beyond.

@@ -164,14 +164,14 @@ export function ServiceDetailPage({ serviceId }: { serviceId: string }) {
             <figure className="media-frame featured-work-media">
               <img
                 src="/images/synchronic-inbox-mobile.jpg"
-                alt="Synchronic shared WhatsApp Business inbox on tablet and one-tap mobile follow-up screen"
+                alt="Illustration of a shared message inbox on a tablet and phone"
                 width={1408}
                 height={792}
                 loading="lazy"
                 decoding="async"
               />
               <figcaption className="media-caption">
-                <strong>Live product proof</strong> — WhatsApp team inbox &amp; lead routing running in production.
+                <strong>Illustration, not a product screenshot</strong> — WhatsApp team inbox &amp; lead routing.
               </figcaption>
             </figure>
           </Reveal>
@@ -221,13 +221,10 @@ export function ServiceDetailPage({ serviceId }: { serviceId: string }) {
           ))}
         </div>
         <div className="services-bottom">
-          <p>Explore our healthcare CRM vertical or read practical implementation guides.</p>
+          <p>Looking for a WhatsApp CRM for your clinic?</p>
           <div className="hero-actions" style={{ marginTop: 0 }}>
             <a className="text-link" href={pages['solutions-clinics-crm'].path}>
               Clinic &amp; healthcare CRM <ArrowRight size={16} aria-hidden="true" />
-            </a>
-            <a className="text-link" href={pages.insights.path}>
-              Insights &amp; guides <ArrowRight size={16} aria-hidden="true" />
             </a>
           </div>
         </div>

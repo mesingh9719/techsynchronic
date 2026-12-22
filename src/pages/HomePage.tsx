@@ -3,6 +3,7 @@ import { services } from '../data/services';
 import { homeFaqs } from '../data/faqs';
 import { deliveryCommitments, engagementModels, projectSolutions } from '../data/solutions';
 import { servicePath } from '../lib/pages';
+import { BUSINESS } from '../data/business';
 import { ADDRESS, SYNCHRONIC_URL } from '../lib/site';
 import { BusinessDiagram } from '../components/hero/BusinessDiagram';
 import { FaqSection } from '../components/common/FaqSection';
@@ -192,21 +193,21 @@ export function HomePage() {
                   Read the case study <ArrowRight size={18} aria-hidden="true" />
                 </a>
                 <a className="text-link" href={SYNCHRONIC_URL} target="_blank" rel="noopener">
-                  Visit thesynchronic.tech <ArrowUpRight size={17} aria-hidden="true" />
+                  {BUSINESS.synchronicTrial.ctaText} <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
               </div>
             </div>
             <figure className="media-frame featured-work-media">
               <img
                 src="/images/synchronic-crm-showcase.jpg"
-                alt="Synchronic WhatsApp CRM desktop pipeline dashboard and mobile daily follow-up screen designed and built by TechSynchronic"
+                alt="Illustration of a CRM pipeline dashboard on a laptop and a daily follow-up list on a phone"
                 width={1408}
                 height={792}
                 loading="lazy"
                 decoding="async"
               />
               <figcaption className="media-caption">
-                <strong>Synchronic CRM</strong> — Desktop pipeline &amp; WhatsApp inbox paired with mobile “My Day” follow-ups.
+                <strong>Illustration, not a product screenshot</strong> — Synchronic pairs a pipeline and WhatsApp inbox with mobile “My day” follow-ups.
               </figcaption>
             </figure>
           </Reveal>
@@ -219,13 +220,13 @@ export function HomePage() {
             <div>
               <p className="eyebrow">PROJECT SOLUTIONS</p>
               <h2 id="solutions-title">
-                What businesses hire
+                What TechSynchronic
                 <br />
-                TechSynchronic to build.
+                can build for you.
               </h2>
             </div>
             <p>
-              Whether you’re replacing manual spreadsheets or launching a new digital product, here is where our team delivers the fastest impact.
+              Whether you’re replacing manual spreadsheets or launching a new digital product, here is where we can help.
             </p>
           </Reveal>
           <div className="solutions-grid">
@@ -252,13 +253,10 @@ export function HomePage() {
             ))}
           </div>
           <div className="services-bottom">
-            <p>Looking for a WhatsApp CRM tailored for clinics or practical guides on CRM &amp; lead automation?</p>
+            <p>Looking for a WhatsApp CRM tailored for clinics?</p>
             <div className="hero-actions" style={{ marginTop: 0 }}>
               <a className="text-link" href="/solutions/clinics-crm/">
                 Clinic &amp; healthcare CRM <ArrowRight size={17} aria-hidden="true" />
-              </a>
-              <a className="text-link" href="/insights/">
-                Read insights &amp; guides <ArrowRight size={17} aria-hidden="true" />
               </a>
             </div>
           </div>
@@ -274,23 +272,10 @@ export function HomePage() {
                 How does TechSynchronic work with clients in Noida and worldwide?
               </h2>
               <p>
-                From our studio at {ADDRESS.street}, {ADDRESS.city}, we work directly with founders and operational teams across Delhi NCR, India, and worldwide remote time zones. We map workflows first, ship weekly working staging demos, and hand over full repository, design, and cloud ownership without agency layers.
+                TechSynchronic is founder-led and based in {ADDRESS.city}. You speak directly with the person building your software, not an account manager. We work with founders and operational teams across Delhi NCR, India, and worldwide remote time zones. We map workflows first, ship weekly working staging demos, and hand over full repository, design, and cloud ownership without agency layers.
               </p>
-              <figure className="media-frame why-studio-photo">
-                <img
-                  src="/images/studio-collaboration.jpg"
-                  alt="TechSynchronic designers and software engineers reviewing product wireframes and code together in our Noida studio"
-                  width={1408}
-                  height={792}
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption className="media-caption">
-                  <strong>Our Noida studio</strong> — Designers and engineers collaborating closely from discovery to release.
-                </figcaption>
-              </figure>
               <a className="text-link" href="/about/">
-                Get to know our team &amp; approach <ArrowRight size={17} aria-hidden="true" />
+                Get to know our approach <ArrowRight size={17} aria-hidden="true" />
               </a>
             </Reveal>
 

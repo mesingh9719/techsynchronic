@@ -207,7 +207,6 @@ h3 { font-size: 19px; letter-spacing: -.55px; line-height: 1.4; }
 .why-grid { display: grid; grid-template-columns: 1fr 1.08fr; gap: 72px; align-items: start; }
 .why-intro h2 span { color: #66707c; }
 .why-intro > p:not(.eyebrow) { max-width: 420px; font-size: 13px; margin-top: 20px; }
-.why-studio-photo { margin-top: 26px; }
 .why-intro > .text-link { margin-top: 16px; }
 .why-right { display: flex; flex-direction: column; gap: 32px; }
 .benefits { padding-top: 1px; }
@@ -304,9 +303,9 @@ h3 { font-size: 19px; letter-spacing: -.55px; line-height: 1.4; }
 }
 .case-module-showcase { margin-bottom: 28px; }
 .about-intro { padding-bottom: 75px; }
-.about-hero-split, .services-hero-split { display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: center; margin-top: 24px; }
-.about-hero-split .lead, .services-hero-split .lead { margin-top: 0; }
-.about-hero-split .hero-actions { margin-top: 24px; }
+.services-hero-split { display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: center; margin-top: 24px; }
+.services-hero-split .lead { margin-top: 0; }
+.about-hero-copy .hero-actions { margin-top: 24px; }
 .services-hero-split h1 { font-size: clamp(38px, 4.4vw, 58px); margin-bottom: 20px; }
 .service-detail-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 22px; }
 .hero-note.service-location { display: flex; align-items: center; gap: 8px; font-size: 11px; margin-top: 20px; color: #59626e; }
@@ -484,7 +483,7 @@ main { position: relative; isolation: isolate; }
   .why-grid, .service-detail, .contact-page { gap: 45px; }
   .solutions-grid, .engagement-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .commitments-grid-wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .about-hero-split, .services-hero-split { grid-template-columns: 1fr; gap: 30px; }
+  .services-hero-split { grid-template-columns: 1fr; gap: 30px; }
   .footer-grid { gap: 25px; grid-template-columns: 1.2fr .6fr 1fr 1.2fr; }
   .footer-brand .brand { font-size: 16px; }
   .footer-brand .brand-symbol { height: 29px; width: 29px; }
@@ -670,49 +669,15 @@ main { position: relative; isolation: isolate; }
 .whatsapp-widget { position: fixed; z-index: 50; right: max(20px, env(safe-area-inset-right)); bottom: max(20px, env(safe-area-inset-bottom)); }
 .whatsapp-trigger { display: flex; align-items: center; justify-content: center; gap: 9px; min-width: 56px; min-height: 56px; padding: 12px 18px; border: 1px solid #ffffff55; border-radius: 999px; background: #087c43; color: #fff; box-shadow: 0 7px 22px #064b282b; font-size: 12px; font-weight: 650; transition: background-color .2s, box-shadow .2s; margin-left: auto; }
 .whatsapp-trigger:hover { background: #066836; box-shadow: 0 9px 26px #064b2838; }
-.whatsapp-panel { position: absolute; right: 0; bottom: calc(100% + 12px); width: min(360px, calc(100vw - 40px)); max-height: calc(100dvh - 110px - env(safe-area-inset-bottom)); overflow-y: auto; overscroll-behavior: contain; border: 1px solid #dce5df; border-radius: 16px; background: #fdfdfd; box-shadow: 0 16px 55px #0c241c26; }
-.whatsapp-panel-header { display: flex; align-items: center; gap: 10px; padding: 17px 16px; background: #f0f8f3; border-bottom: 1px solid #dce9e0; }
-.whatsapp-panel-icon { display: grid; place-items: center; flex-shrink: 0; width: 40px; height: 40px; border-radius: 50%; background: #087c43; color: #fff; }
-.whatsapp-panel-header h2 { font-size: 14px; line-height: 1.5; letter-spacing: -.35px; }
-.whatsapp-panel-header p { margin-top: 2px; font-size: 11px; color: #4b6254; }
-.whatsapp-close { display: grid; place-items: center; flex-shrink: 0; width: 36px; height: 36px; margin-left: auto; border: 1px solid transparent; border-radius: 50%; background: transparent; color: #405749; }
-.whatsapp-close:hover { background: #e0eee5; }
-.whatsapp-form { padding: 18px; }
-.whatsapp-form > p:first-child { margin-bottom: 18px; font-size: 12px; line-height: 1.7; }
-.whatsapp-field { margin-bottom: 17px; }
-.whatsapp-field label { display: block; margin-bottom: 7px; font-size: 11px; font-weight: 650; }
-.whatsapp-field input, .whatsapp-field select, .whatsapp-field textarea { font-size: 13px; }
-.whatsapp-field textarea { min-height: 110px; }
-.whatsapp-continue { display: flex; align-items: center; justify-content: center; gap: 9px; width: 100%; min-height: 47px; padding: 11px 12px; border: 1px solid #087c43; border-radius: 5px; background: #087c43; color: #fff; font-size: 12px; font-weight: 650; transition: background-color .2s, border-color .2s; }
-.whatsapp-continue > svg:last-child { margin-left: auto; }
-.whatsapp-continue:hover { background: #066836; border-color: #066836; }
-.whatsapp-form .whatsapp-note { margin-top: 12px; font-size: 10px; line-height: 1.7; text-align: center; }
 @media (max-width: 599px) {
   .whatsapp-widget { right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); }
   .whatsapp-trigger { width: 56px; padding: 12px; }
   .whatsapp-trigger > span { display: none; }
-  .whatsapp-panel { width: min(360px, calc(100vw - 32px)); }
-  .whatsapp-field select, .whatsapp-field textarea { font-size: 16px; }
-  .whatsapp-field textarea::placeholder { font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .whatsapp-trigger, .whatsapp-continue { transition: none; }
+  .whatsapp-trigger { transition: none; }
 }
 
-.whatsapp-suggestions { margin-bottom: 15px; }
-.whatsapp-suggestions legend { margin-bottom: 8px; padding: 0; font-size: 11px; font-weight: 650; }
-.whatsapp-suggestions > div { display: flex; flex-wrap: wrap; gap: 7px; }
-.whatsapp-suggestions button { min-height: 34px; padding: 7px 10px; border: 1px solid #d6e4db; border-radius: 999px; background: #fdfdfd; color: #385642; font-size: 10px; line-height: 1.5; }
-.whatsapp-suggestions button[aria-pressed="true"] { border-color: #087c43; background: #e9f5ed; color: #065d32; }
-.whatsapp-suggestions button:hover { border-color: #087c43; background: #f0f8f3; }
-.whatsapp-message-label { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 7px; }
-.whatsapp-message-label label { margin-bottom: 0; }
-.whatsapp-message-label button { min-height: 32px; padding: 5px 0 5px 8px; border: 0; background: transparent; color: #087c43; font-size: 10px; font-weight: 600; }
-.whatsapp-message-label button:hover { text-decoration: underline; }
-.whatsapp-field .whatsapp-message-hint { margin-top: 5px; font-size: 10px; line-height: 1.6; }
-@media (hover: none) and (pointer: coarse) {
-  .whatsapp-suggestions button, .whatsapp-message-label button { min-height: 44px; }
-}
 
 /* Answer-first copy blocks, responsive comparison tables, and insights/solution cards */
 .answer-heading { display: grid; grid-template-columns: 1fr 1.1fr; gap: 36px; align-items: start; margin-bottom: 44px; }
@@ -729,17 +694,14 @@ main { position: relative; isolation: isolate; }
 .comparison-table tbody th { font-weight: 650; color: #0d1a2f; width: 22%; }
 .comparison-table tbody td { color: var(--muted); }
 .coming-soon-badge { display: inline-flex; align-items: center; margin-left: 8px; padding: 2px 8px; border-radius: 999px; font-size: 9px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; color: #7a4b00; background: #fff4df; border: 1px solid #f2d49b; vertical-align: middle; }
-.insights-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-.insight-card { display: flex; flex-direction: column; gap: 12px; padding: 28px; border: 1px solid var(--border); border-radius: 12px; background: #fdfdfd; }
-.insight-card h2 { font-size: 21px; letter-spacing: -.5px; line-height: 1.35; }
-.insight-card p:not(.eyebrow) { font-size: 12.5px; }
-.insight-card .text-link { margin-top: auto; }
-.insight-article { max-width: 780px; }
-.insight-article-meta { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 20px; font-size: 11px; color: #59626e; }
-.insight-outline-section { padding-block: 26px; border-top: 1px solid var(--border); }
-.insight-outline-section h2 { font-size: 23px; letter-spacing: -.6px; margin-bottom: 12px; }
-.insight-todo { padding: 14px 18px; border-left: 3px solid var(--blue); background: var(--surface); border-radius: 0 8px 8px 0; font-size: 12px; color: #2d3744; }
 @media (max-width: 799px) {
-  .answer-heading, .insights-grid { grid-template-columns: 1fr; gap: 18px; margin-bottom: 32px; }
+  .answer-heading { grid-template-columns: 1fr; gap: 18px; margin-bottom: 32px; }
   .comparison-table th, .comparison-table td { padding: 12px 14px; font-size: 12px; }
 }
+
+.legal-copy { padding-bottom: 90px; }
+.legal-copy > * { max-width: 780px; }
+.legal-copy h2 { margin: 34px 0 12px; font-size: 23px; letter-spacing: -.6px; }
+.legal-copy ul { padding-left: 20px; }
+.legal-copy li { margin-bottom: 9px; }
+.about-hero-copy { max-width: 760px; margin-top: 24px; }

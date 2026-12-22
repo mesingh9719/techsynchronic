@@ -88,9 +88,9 @@ export const deliveryCommitments = [
   },
   {
     icon: ShieldCheck,
-    title: 'Direct access to builders',
+    title: 'Direct access to the builder',
     description:
-      'Speak directly with the designers and engineers working on your system—over call, WhatsApp, or at our Noida studio.',
+      'Speak directly with the person building your system, by call or WhatsApp.',
   },
   {
     icon: Layers,

@@ -1,7 +1,6 @@
 import { BUSINESS } from '../data/business';
 import { clinicsCrmFaqs } from '../data/clinicsCrm';
 import { homeFaqs, servicesFaqs, type FaqItem } from '../data/faqs';
-import { insightArticles } from '../data/insights';
 import { serviceDetails } from '../data/serviceDetails';
 import { services } from '../data/services';
 import { synchronicFaqs, synchronicModules } from '../data/synchronic';
@@ -351,75 +350,6 @@ export function pageStructuredData(id: PageId): object[] {
             { name: 'Home', path: '/' },
             { name: 'Custom software', path: pages['service-custom-software'].path },
             { name: 'Synchronic case study', path: page.path },
-          ]),
-        ],
-      },
-    ];
-  }
-
-  if (id === 'insights') {
-    return [
-      {
-        '@context': 'https://schema.org',
-        '@graph': [
-          ...baseNodes,
-          {
-            ...baseWebPage,
-            '@type': 'CollectionPage',
-          },
-          {
-            '@type': 'ItemList',
-            '@id': `${url}#article-list`,
-            name: 'TechSynchronic Software & CRM Guides',
-            itemListElement: insightArticles.map((article, index) => ({
-              '@type': 'ListItem',
-              position: index + 1,
-              item: {
-                '@type': 'Article',
-                '@id': `${BUSINESS.siteUrl}${article.path}#article`,
-                headline: article.title,
-                description: article.summary,
-                url: BUSINESS.siteUrl + article.path,
-                datePublished: article.datePublished,
-                dateModified: article.dateModified,
-                author: organizationRef,
-                publisher: organizationRef,
-              },
-            })),
-          },
-          breadcrumbs([
-            { name: 'Home', path: '/' },
-            { name: 'Insights', path: page.path },
-          ]),
-        ],
-      },
-    ];
-  }
-
-  if ('insightSlug' in page) {
-    const article = insightArticles.find(item => item.slug === page.insightSlug)!;
-    return [
-      {
-        '@context': 'https://schema.org',
-        '@graph': [
-          ...baseNodes,
-          baseWebPage,
-          {
-            '@type': 'Article',
-            '@id': `${url}#article`,
-            headline: article.title,
-            description: page.description,
-            url,
-            datePublished: article.datePublished,
-            dateModified: article.dateModified,
-            author: organizationRef,
-            publisher: organizationRef,
-            mainEntityOfPage: { '@id': `${url}#webpage` },
-          },
-          breadcrumbs([
-            { name: 'Home', path: '/' },
-            { name: 'Insights', path: '/insights/' },
-            { name: article.title, path: page.path },
           ]),
         ],
       },

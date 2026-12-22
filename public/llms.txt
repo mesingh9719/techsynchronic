@@ -22,7 +22,7 @@
 - [Home](https://www.techsynchronic.com/)
 - [Services Overview](https://www.techsynchronic.com/services/)
 - [About TechSynchronic](https://www.techsynchronic.com/about/)
-- [Insights & Guides](https://www.techsynchronic.com/insights/)
+- [Privacy Policy](https://www.techsynchronic.com/privacy/)
 - [Contact & Project Inquiry](https://www.techsynchronic.com/contact/)
 - [Full Markdown Reference (llms-full.txt)](https://www.techsynchronic.com/llms-full.txt)
 
@@ -30,4 +30,4 @@
 - Address: B-85, Sector 63, Noida, Uttar Pradesh 201301, India
 - Phone / WhatsApp: +91 9650266046 (https://wa.me/919650266046)
 - Email: info@techsynchronic.com (sales), contact@techsynchronic.com (support)
-- Delivery guarantees: 100% source code, design, cloud, and database ownership; weekly working staging demos; direct access to builders; reply within 1 business day.
+- Delivery guarantees: 100% source code, design, cloud, and database ownership; weekly working staging demos; direct access to the builder; reply within 1 business day.

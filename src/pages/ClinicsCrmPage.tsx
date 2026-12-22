@@ -53,14 +53,14 @@ export function ClinicsCrmPage() {
           <figure className="media-frame">
             <img
               src="/images/synchronic-inbox-mobile.jpg"
-              alt="Shared WhatsApp Business inbox and mobile follow-up workflow designed for clinic reception and sales teams"
+              alt="Illustration of a shared message inbox on a tablet and phone"
               width={1408}
               height={792}
               loading="eager"
               decoding="async"
             />
             <figcaption className="media-caption">
-              <strong>Patient enquiry workflow</strong> — Shared WhatsApp Business inbox, instant replies, and daily follow-up tasks.
+              <strong>Illustration, not a product screenshot</strong> — Shared WhatsApp Business inbox, instant replies, and daily follow-up tasks.
             </figcaption>
           </figure>
         </div>

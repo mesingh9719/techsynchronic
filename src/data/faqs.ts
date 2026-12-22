@@ -21,7 +21,7 @@ export const homeFaqs: readonly FaqItem[] = [
   {
     question: 'How does your engagement process work from idea to launch?',
     answer:
-      'Every project follows four stages: Discover (understanding your users, workflows, and bottlenecks), Plan (agreeing scope, priorities, and technical direction), Design & build (weekly staging demos and direct access to builders), and Launch & support.',
+      'Every project follows four stages: Discover (understanding your users, workflows, and bottlenecks), Plan (agreeing scope, priorities, and technical direction), Design & build (weekly staging demos and direct access to the builder), and Launch & support.',
   },
   {
     question: 'What engagement models does TechSynchronic offer?',
@@ -69,7 +69,7 @@ export const servicesFaqs: readonly FaqItem[] = [
   {
     question: 'Do you support teams outside Noida and Delhi NCR?',
     answer:
-      'Yes. While our studio is at B-85, Sector 63, Noida, we work seamlessly with teams across India and international remote clients via scheduled discovery calls, weekly staging reviews, email, and WhatsApp.',
+      'Yes. We are based in Noida and work with teams across India and international remote clients via scheduled discovery calls, weekly staging reviews, email, and WhatsApp.',
   },
 ];
 

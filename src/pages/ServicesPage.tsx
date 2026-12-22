@@ -36,7 +36,7 @@ export function ServicesPage() {
           <figure className="media-frame">
             <img
               src="/images/web-mobile-solutions.jpg"
-              alt="Responsive web application dashboard and companion mobile app designed and built by TechSynchronic"
+              alt="Illustration of a web dashboard and a companion mobile app"
               width={1408}
               height={792}
               loading="eager"

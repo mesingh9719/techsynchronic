@@ -47,7 +47,7 @@ export function buildLlmsTxt(): string {
     `- [Home](${url(pages.home.path)})`,
     `- [Services Overview](${url(pages.services.path)})`,
     `- [About ${BUSINESS.brand}](${url(pages.about.path)})`,
-    `- [Insights & Guides](${url(pages.insights.path)})`,
+    `- [Privacy Policy](${url(pages.privacy.path)})`,
     `- [Contact & Project Inquiry](${url(pages.contact.path)})`,
     `- [Full Markdown Reference (llms-full.txt)](${url('/llms-full.txt')})`,
     '',
@@ -55,7 +55,7 @@ export function buildLlmsTxt(): string {
     `- Address: ${ADDRESS_LINES.join(', ')}`,
     `- Phone / WhatsApp: ${BUSINESS.phone} (${BUSINESS.whatsappUrl})`,
     `- Email: ${BUSINESS.infoEmail} (sales), ${BUSINESS.contactEmail} (support)`,
-    '- Delivery guarantees: 100% source code, design, cloud, and database ownership; weekly working staging demos; direct access to builders; reply within 1 business day.',
+    '- Delivery guarantees: 100% source code, design, cloud, and database ownership; weekly working staging demos; direct access to the builder; reply within 1 business day.',
     '',
   ].join('\n');
 }

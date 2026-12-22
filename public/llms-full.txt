@@ -10,7 +10,7 @@ Email: info@techsynchronic.com, contact@techsynchronic.com
 ## Delivery Commitments
 - **100% code & asset ownership**: Your repository, design files, cloud accounts, and database stay in your name—with clean documentation and zero vendor lock-in.
 - **Weekly working demos**: Review real progress on a live staging link every week instead of waiting months to see what is being built.
-- **Direct access to builders**: Speak directly with the designers and engineers working on your system—over call, WhatsApp, or at our Noida studio.
+- **Direct access to the builder**: Speak directly with the person building your system, by call or WhatsApp.
 - **Built to launch in phases**: We scope the essentials first so your team or customers can start using real software early, then iterate with feedback.
 
 ## Project Solutions
@@ -273,7 +273,7 @@ TechSynchronic builds custom CRM, ERP, LMS, and business automation software, fa
 We work from B-85, Sector 63, Noida with startups, growing sales and operations teams, clinics, training institutes, and B2B companies across Noida, Delhi NCR, India, and worldwide remote teams.
 
 **Q: How does your engagement process work from idea to launch?**
-Every project follows four stages: Discover (understanding your users, workflows, and bottlenecks), Plan (agreeing scope, priorities, and technical direction), Design & build (weekly staging demos and direct access to builders), and Launch & support.
+Every project follows four stages: Discover (understanding your users, workflows, and bottlenecks), Plan (agreeing scope, priorities, and technical direction), Design & build (weekly staging demos and direct access to the builder), and Launch & support.
 
 **Q: What engagement models does TechSynchronic offer?**
 You can work with us on a Fixed-Scope Project (milestone pricing agreed upfront for defined websites or tools), a Phased Product & SaaS Build (focused Phase 1 launch followed by structured two-week sprints), or Ongoing Support & Growth after launch.
@@ -301,4 +301,4 @@ Fixed-Scope Projects suit clearly defined websites, redesigns, and focused tools
 You do. Every client receives 100% ownership of the repository, design assets, cloud accounts, and database, along with weekly working staging demos throughout delivery.
 
 **Q: Do you support teams outside Noida and Delhi NCR?**
-Yes. While our studio is at B-85, Sector 63, Noida, we work seamlessly with teams across India and international remote clients via scheduled discovery calls, weekly staging reviews, email, and WhatsApp.
+Yes. We are based in Noida and work with teams across India and international remote clients via scheduled discovery calls, weekly staging reviews, email, and WhatsApp.
