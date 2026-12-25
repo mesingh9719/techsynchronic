@@ -1,36 +1,27 @@
-import { ArrowRight, ArrowUpRight, Check, MapPin } from 'lucide-react';
 import { Reveal } from '../components/animation/Reveal';
+import { PageIntro } from '../components/common/PageIntro';
 import { FaqSection } from '../components/common/FaqSection';
 import { ProjectCTA } from '../components/common/ProjectCTA';
 import { landingPages } from '../data/landingPages';
 import type { LandingId, LandingPageData } from '../data/landingPages';
-import { ADDRESS } from '../lib/site';
 
 export function LandingPage({ id }: { id: LandingId }) {
   const data: LandingPageData = landingPages[id];
-  const contactHref = `/contact/?service=${data.formService}`;
   return (
     <>
-      <nav className="container breadcrumbs" aria-label="Breadcrumb">
-        <ol>
-          <li><a href="/">Home</a></li>
-          <li><a href="/services/">Services</a></li>
-          <li aria-current="page">{data.serviceType}</li>
-        </ol>
-      </nav>
+      
 
-      <Reveal as="section" className="container page-intro case-intro" staggerChildren>
-        <p className="eyebrow" data-reveal-item><span className="blue-line" />{data.eyebrow}</p>
-        <h1 data-reveal-item>{data.h1[0]}<br /><span>{data.h1[1]}</span></h1>
-        <p className="lead" data-reveal-item>{data.intro}</p>
-        <div className="hero-actions" data-reveal-item>
-          <a className="button button-primary" href={contactHref}>Get a written quote <ArrowUpRight size={18} aria-hidden="true" /></a>
-          <a className="text-link" href="#compare">Ready-made or custom? <ArrowRight size={17} aria-hidden="true" /></a>
+      <PageIntro
+        crumbs={[{ label: 'Home', href: '/' }, { label: 'Services', href: '/services/' }, { label: data.serviceType }]}
+        title={<>{data.h1[0]} {data.h1[1].replace(/\.$/, '')}</>}
+        lead={data.intro}
+        shape={id === 'erp' ? 'dashboard' : 'website'}
+      >
+        <div className="actions">
+          <a className="button button-primary" href="#inquiry">Get a written quote</a>
+          <a className="text-link" href="#compare">Ready-made or custom?</a>
         </div>
-        <p className="hero-note service-location" data-reveal-item>
-          <MapPin size={14} aria-hidden="true" />{ADDRESS.street}, {ADDRESS.city}. Working across Delhi NCR and India.
-        </p>
-      </Reveal>
+      </PageIntro>
 
       <section className="section why-section" aria-labelledby="includes-title">
         <div className="container">
@@ -72,10 +63,10 @@ export function LandingPage({ id }: { id: LandingId }) {
           <div>
             <h2 id="start-title">{data.startTitle}</h2>
             <p>{data.startSummary}</p>
-            <a className="button button-primary" href={contactHref}>Tell us what you need <ArrowUpRight size={18} aria-hidden="true" /></a>
+            <a className="button button-primary" href="#inquiry">Tell us what you need</a>
           </div>
           <ul className="featured-work-list">
-            {data.start.map(item => <li key={item}><Check size={16} aria-hidden="true" />{item}</li>)}
+            {data.start.map(item => <li key={item}>{item}</li>)}
           </ul>
         </Reveal>
       </section>
@@ -85,12 +76,12 @@ export function LandingPage({ id }: { id: LandingId }) {
       <div className="container">
         <div className="services-bottom">
           <p>Related services</p>
-          <div className="hero-actions" style={{ marginTop: 0 }}>
-            {data.related.map(link => <a className="text-link" href={link.href} key={link.href}>{link.label} <ArrowRight size={16} aria-hidden="true" /></a>)}
+          <div className="actions">
+            {data.related.map(link => <a className="text-link" href={link.href} key={link.href}>{link.label}</a>)}
           </div>
         </div>
       </div>
-      <ProjectCTA />
+      <ProjectCTA service={data.formService} />
     </>
   );
 }

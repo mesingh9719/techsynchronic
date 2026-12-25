@@ -1,31 +1,27 @@
-import { ArrowRight, ArrowUpRight } from 'lucide-react';
-import { Reveal } from '../animation/Reveal';
+import { ContactSection } from '../contact/ContactSection';
+import { contactTimeline } from '../../data/solutions';
+import { PHONE, WHATSAPP_CHAT_URL } from '../../lib/site';
+import { trackWhatsAppClick } from '../../lib/analytics';
 
-export function ProjectCTA() {
+/** The enquiry form closes every page, so nobody has to go looking for it. */
+export function ProjectCTA({ service }: { service?: string }) {
   return (
-    <section className="project-cta" aria-labelledby="project-cta-title">
-      <Reveal className="container cta-inner">
-        <div>
-          <p className="eyebrow">LET’S BUILD SOMETHING USEFUL</p>
-          <h2 id="project-cta-title">
-            Ready to scope your
-            <br />
-            next software project?
-          </h2>
-          <p>
-            Share a brief or an early idea. We’ll reply within one business day with practical next steps and a clear estimate.
-          </p>
-          <p className="cta-meta">Noida, Sector 63 · Working with startups &amp; businesses across India and globally</p>
+    <section className="project-cta" id="quote" data-tone="dark" aria-labelledby="project-cta-title">
+      <div className="container cta-grid">
+        <div className="cta-copy">
+          <div className="shape cta-shape" data-shape="bloom" aria-hidden="true" />
+          <h2 id="project-cta-title">Tell us what you need. We’ll tell you what it costs.</h2>
+          <p>One line is enough to start. If you would rather talk, message or call {PHONE}.</p>
+          <div className="actions">
+            <a className="button button-ghost" href={WHATSAPP_CHAT_URL} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppClick('project_cta')}>WhatsApp us</a>
+            <a className="button button-ghost" href={`tel:${PHONE.replace(/\s/g, '')}`}>Call us</a>
+          </div>
+          <ol className="next-steps" aria-label="What happens after you send it">
+            {contactTimeline.map(item => <li key={item.step}><strong>{item.title}</strong><span>{item.detail}</span></li>)}
+          </ol>
         </div>
-        <div className="cta-actions">
-          <a className="button button-primary" href="/contact/">
-            Discuss Your Project <ArrowUpRight size={18} aria-hidden="true" />
-          </a>
-          <a className="button button-secondary" href="/services/">
-            Explore Services <ArrowRight size={17} aria-hidden="true" />
-          </a>
-        </div>
-      </Reveal>
+        <ContactSection defaultService={service} />
+      </div>
     </section>
   );
 }

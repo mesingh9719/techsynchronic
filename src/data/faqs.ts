@@ -9,12 +9,17 @@ export type FaqItem = {
 
 export const homeFaqs: readonly FaqItem[] = [
   {
-    question: 'What software and digital products does TechSynchronic build?',
+    question: 'How much does a website or software cost?',
     answer:
-      'TechSynchronic builds custom CRM, ERP, LMS, and business automation software, fast business websites and SaaS web applications, UI/UX design systems and prototypes, and Android, iOS, and cross-platform mobile apps with cloud APIs.',
+      `${BUSINESS.websiteOffer.text} Custom software and apps vary by features, integrations, and user roles, so we scope the essentials in a 30-minute discovery call first and send a written breakdown of phases, deliverables, and pricing before you decide. After launch, we offer ongoing updates, integrations, and reliability support.`,
   },
   {
-    question: 'Who does TechSynchronic work with?',
+    question: 'What software and digital products does Synchronic build?',
+    answer:
+      'Synchronic builds custom CRM, ERP, LMS, and business automation software, fast business websites and SaaS web applications, UI/UX design systems and prototypes, and Android, iOS, and cross-platform mobile apps with cloud APIs.',
+  },
+  {
+    question: 'Who does Synchronic work with?',
     answer: `We work from ${BUSINESS.address.street}, ${BUSINESS.address.city} with startups, growing sales and operations teams, clinics, training institutes, and B2B companies across Noida, Delhi NCR, India, and worldwide remote teams.`,
   },
   {
@@ -23,25 +28,20 @@ export const homeFaqs: readonly FaqItem[] = [
       'Every project follows four stages: Discover (understanding your users, workflows, and bottlenecks), Plan (agreeing scope, priorities, and technical direction), Design & build (weekly staging demos and direct access to the builder), and Launch & support.',
   },
   {
-    question: 'What engagement models does TechSynchronic offer?',
+    question: 'How do we work together and pay?',
     answer:
       'You can work with us on a Fixed-Scope Project (milestone pricing agreed upfront for defined websites or tools), a Phased Product & SaaS Build (focused Phase 1 launch followed by structured two-week sprints), or Ongoing Support & Growth after launch.',
   },
   {
-    question: 'Do clients get full source code and IP ownership?',
+    question: 'Will I own my website or software?',
     answer:
       'Yes. You retain 100% ownership of your code repository, Figma design files, cloud accounts, and database in your own name, with clean documentation and no vendor lock-in.',
-  },
-  {
-    question: 'How do you handle pricing estimates and post-launch support?',
-    answer:
-      `${BUSINESS.websiteOffer.text} Custom software and apps vary by features, integrations, and user roles, so we scope the essentials in a 30-minute discovery call first and send a written breakdown of phases, deliverables, and pricing before you decide. After launch, we offer ongoing updates, integrations, and reliability support.`,
   },
 ];
 
 export const servicesFaqs: readonly FaqItem[] = [
   {
-    question: 'What services are included under one roof at TechSynchronic?',
+    question: 'What services are included under one roof at Synchronic?',
     answer:
       'We combine four core capabilities: Custom Software Development (CRM, ERP, LMS, automation), Web Development (websites, portals, dashboards, SaaS products), UI/UX Design (user journeys, Figma design systems, prototypes, redesigns), and Mobile App Development (Android, iOS, cross-platform apps, and API backends).',
   },
@@ -53,7 +53,7 @@ export const servicesFaqs: readonly FaqItem[] = [
   {
     question: 'Can you connect WhatsApp, Meta Ads, Google Ads, or payment gateways?',
     answer:
-      'Yes. In our own SaaS CRM, Synchronic, we built lead capture from Meta, Instagram, and Google Ads, automatic WhatsApp template replies, a shared team inbox, GST invoicing, and Razorpay payment links—and we build similar integrations into client systems.',
+      'Yes. In our own product, Synchronic CRM, we built lead capture from Meta, Instagram, and Google Ads, automatic WhatsApp template replies, a shared team inbox, GST invoicing, and Razorpay payment links—and we build similar integrations into client systems.',
   },
   {
     question: 'How do Fixed-Scope Projects differ from Phased Product & SaaS Builds?',

@@ -1,76 +1,33 @@
-import { ArrowRight, ArrowUpRight, Check, MapPin } from 'lucide-react';
 import { Reveal } from '../components/animation/Reveal';
+import { PageIntro } from '../components/common/PageIntro';
 import { FaqSection } from '../components/common/FaqSection';
 import { Process } from '../components/common/Process';
 import { ProjectCTA } from '../components/common/ProjectCTA';
 import { BUSINESS } from '../data/business';
 import { clinicComparisonRows, clinicWorkflowFeatures, clinicsCrmFaqs } from '../data/clinicsCrm';
-import { ADDRESS, SYNCHRONIC_URL } from '../lib/site';
+import { SYNCHRONIC_URL } from '../lib/site';
 
 export function ClinicsCrmPage() {
   return (
     <>
-      <nav className="container breadcrumbs" aria-label="Breadcrumb">
-        <ol>
-          <li>
-            <a href="/">Home</a>
-          </li>
-          <li>
-            <a href="/services/">Services</a>
-          </li>
-          <li aria-current="page">Clinic &amp; Healthcare CRM</li>
-        </ol>
-      </nav>
+      
 
-      <Reveal as="section" className="container page-intro case-intro" staggerChildren>
-        <p className="eyebrow" data-reveal-item>
-          <span className="blue-line" />
-          CLINICS &amp; HEALTHCARE · WHATSAPP CRM
-        </p>
-        <div className="services-hero-split" data-reveal-item>
-          <div>
-            <h1>
-              Turn patient enquiries
-              <br />
-              <span>into booked visits.</span>
-            </h1>
-            <p className="lead">
-              Capture consultation enquiries from Meta Ads, Google Ads, and your clinic website into one pipeline, send instant WhatsApp appointment replies, and manage follow-ups from a shared reception inbox.
-            </p>
-            <div className="hero-actions">
-              <a className="button button-primary" href="/contact/?service=custom-software">
-                Discuss a clinic CRM <ArrowUpRight size={18} aria-hidden="true" />
-              </a>
-              <a className="text-link" href={SYNCHRONIC_URL} target="_blank" rel="noopener">
-                {BUSINESS.synchronicTrial.ctaText} <ArrowUpRight size={17} aria-hidden="true" />
-              </a>
-            </div>
-            <p className="hero-note service-location">
-              <MapPin size={14} aria-hidden="true" />
-              Built by {BUSINESS.brand} in {ADDRESS.street}, {ADDRESS.city} for clinics across India and worldwide.
-            </p>
-          </div>
-          <figure className="media-frame">
-            <img
-              src="/images/synchronic-inbox.webp"
-              alt="Synchronic shared inbox showing an automatic WhatsApp reply and a sample customer’s answer"
-              width={1600}
-              height={886}
-              loading="eager"
-              decoding="async"
-            />
-            <figcaption className="media-caption">
-              <strong>Synchronic product screen with sample data</strong> — Shared WhatsApp Business inbox, instant replies, and daily follow-up tasks.
-            </figcaption>
-          </figure>
+      <PageIntro
+        crumbs={[{ label: 'Home', href: '/' }, { label: 'Services', href: '/services/' }, { label: 'Clinic and healthcare CRM' }]}
+        title="Turn patient enquiries into booked visits"
+        lead="Capture consultation enquiries from Meta Ads, Google Ads and your clinic website in one pipeline, send instant WhatsApp replies, and manage follow-ups from a shared reception inbox."
+        image={{ src: '/images/synchronic-inbox.webp', alt: 'Synchronic CRM shared inbox showing an automatic WhatsApp reply and a sample customer’s answer', width: 1600, height: 886 }}
+      >
+        <div className="actions">
+          <a className="button button-primary" href="#inquiry">Discuss a clinic CRM</a>
+          <a className="text-link" href={SYNCHRONIC_URL} target="_blank" rel="noopener">{BUSINESS.synchronicTrial.ctaText}</a>
         </div>
-      </Reveal>
+      </PageIntro>
 
       <section className="section why-section" aria-labelledby="clinics-capabilities-title">
         <div className="container">
           <Reveal className="answer-heading">
             <div>
-              <p className="eyebrow">CLINIC WORKFLOW CAPABILITIES</p>
               <h2 id="clinics-capabilities-title">What does a clinic WhatsApp CRM automate for your front desk?</h2>
             </div>
             <p className="answer-summary">
@@ -96,11 +53,10 @@ export function ClinicsCrmPage() {
       <section className="container section" aria-labelledby="clinics-compare-title">
         <Reveal className="answer-heading">
           <div>
-            <p className="eyebrow">SYNCHRONIC OR CUSTOM BUILD</p>
             <h2 id="clinics-compare-title">Should your clinic use Synchronic CRM or a custom clinic CRM?</h2>
           </div>
           <p className="answer-summary">
-            Single-location and growing clinics that need WhatsApp follow-ups and Meta/Google lead capture immediately can start with Synchronic ({BUSINESS.synchronicTrial.answerText}). Multi-branch clinics needing custom slot workflows or system integrations can commission a custom build.
+            Single-location and growing clinics that need WhatsApp follow-ups and Meta/Google lead capture immediately can start with Synchronic CRM ({BUSINESS.synchronicTrial.answerText}). Multi-branch clinics needing custom slot workflows or system integrations can commission a custom build.
           </p>
         </Reveal>
 
@@ -128,12 +84,12 @@ export function ClinicsCrmPage() {
 
         <div className="services-bottom">
           <p>Want to see the underlying WhatsApp CRM architecture in detail?</p>
-          <div className="hero-actions" style={{ marginTop: 0 }}>
+          <div className="actions">
             <a className="text-link" href="/case-studies/synchronic-whatsapp-crm/">
-              Read the Synchronic case study <ArrowRight size={16} aria-hidden="true" />
+              Read the Synchronic CRM case study
             </a>
             <a className="text-link" href="/services/custom-software-development/">
-              Custom software services <ArrowRight size={16} aria-hidden="true" />
+              Custom software services
             </a>
           </div>
         </div>
@@ -141,7 +97,6 @@ export function ClinicsCrmPage() {
 
       <section className="about-story section" aria-labelledby="clinics-benefits-title">
         <Reveal className="container story-grid">
-          <p className="eyebrow">WHY TEAMS SWITCH</p>
           <div>
             <h2 id="clinics-benefits-title">Stop losing ad enquiries to personal phones and spreadsheets.</h2>
             <p>
@@ -155,7 +110,6 @@ export function ClinicsCrmPage() {
                 'Role-based staff permissions, two-step sign-in, and audit log',
               ].map(item => (
                 <li key={item}>
-                  <Check size={15} aria-hidden="true" />
                   {item}
                 </li>
               ))}
@@ -168,12 +122,11 @@ export function ClinicsCrmPage() {
 
       <FaqSection
         id="clinics-faq-title"
-        eyebrow="CLINIC CRM QUESTIONS"
         title="Clinic & healthcare WhatsApp CRM FAQs"
         faqs={clinicsCrmFaqs}
       />
 
-      <ProjectCTA />
+      <ProjectCTA service="custom-software" />
     </>
   );
 }

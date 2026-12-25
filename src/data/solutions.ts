@@ -18,9 +18,18 @@ import {
 
 export const projectSolutions = [
   {
+    icon: Sparkles,
+    tag: 'WEB & REDESIGNS',
+    title: 'Business websites',
+    description:
+      'A fast website that works well on phones, explains what you do, and makes it easy for people to contact you.',
+    deliverables: ['Responsive mobile-first UI', 'Technical SEO & fast load', 'CMS or static deployment'],
+    serviceId: 'web-development',
+  },
+  {
     icon: MessageSquareCode,
     tag: 'CRM & WHATSAPP',
-    title: 'Lead & sales automation systems',
+    title: 'Enquiry and WhatsApp follow-up systems',
     description:
       'Capture enquiries from Meta, Google Ads, and your website into one pipeline with instant WhatsApp replies, team assignment, and follow-up tracking.',
     deliverables: ['Ad & form lead capture', 'WhatsApp Business API flows', 'Sales pipeline & GST billing'],
@@ -29,7 +38,7 @@ export const projectSolutions = [
   {
     icon: Workflow,
     tag: 'OPERATIONS & ERP',
-    title: 'Internal tools & workflow portals',
+    title: 'Software for orders, stock and approvals',
     description:
       'Replace fragile spreadsheets and manual WhatsApp updates with a single web system for orders, inventory, approvals, and daily operations.',
     deliverables: ['Role-based team access', 'Automated PDF & Excel reports', 'Audit trails & notifications'],
@@ -38,34 +47,25 @@ export const projectSolutions = [
   {
     icon: Rocket,
     tag: 'SAAS & PORTALS',
-    title: 'SaaS MVPs & customer portals',
+    title: 'Online products and customer login areas',
     description:
-      'Turn a product concept into a multi-user web application with onboarding, subscription billing, admin controls, and clean APIs.',
+      'Turn a product idea into a working web app with user accounts, subscription payments, and an admin area.',
     deliverables: ['Interactive UI/UX prototype', 'Multi-tenant architecture', 'Razorpay / Stripe billing'],
-    serviceId: 'web-development',
-  },
-  {
-    icon: Sparkles,
-    tag: 'WEB & REDESIGNS',
-    title: 'Conversion-focused business websites',
-    description:
-      'Fast, responsive websites structured around what your buyers need to know, built with technical SEO and clear enquiry paths from day one.',
-    deliverables: ['Responsive mobile-first UI', 'Technical SEO & fast load', 'CMS or static deployment'],
     serviceId: 'web-development',
   },
   {
     icon: Smartphone,
     tag: 'MOBILE & FIELD',
-    title: 'Customer & field-team mobile apps',
+    title: 'Apps for customers and field staff',
     description:
-      'Android and iOS apps for bookings, orders, tracking, or field staff updates—connected directly to your central database and dashboards.',
+      'Android and iOS apps for bookings, orders, tracking, or field staff updates, connected to the same data your office uses.',
     deliverables: ['Android & iOS builds', 'Offline-friendly field sync', 'Push alerts & API backend'],
     serviceId: 'mobile-apps',
   },
   {
     icon: GraduationCap,
     tag: 'EDUCATION & B2B',
-    title: 'LMS & training management platforms',
+    title: 'Software for training institutes',
     description:
       'Manage batches, study material, student progress, counselling follow-ups, and fee schedules in one branded web and mobile experience.',
     deliverables: ['Student & batch portals', 'Counselling lead tracker', 'Attendance & fee records'],
@@ -76,15 +76,15 @@ export const projectSolutions = [
 export const deliveryCommitments = [
   {
     icon: Code2,
-    title: '100% code & asset ownership',
+    title: 'You own everything',
     description:
-      'Your repository, design files, cloud accounts, and database stay in your name—with clean documentation and zero vendor lock-in.',
+      'The code, design files, accounts, and data are in your name. You are free to move to another developer.',
   },
   {
     icon: ClipboardCheck,
-    title: 'Weekly working demos',
+    title: 'A working demo every week',
     description:
-      'Review real progress on a live staging link every week instead of waiting months to see what is being built.',
+      'Review real progress on a private test link every week instead of waiting months to see what is being built.',
   },
   {
     icon: ShieldCheck,
@@ -94,7 +94,7 @@ export const deliveryCommitments = [
   },
   {
     icon: Layers,
-    title: 'Built to launch in phases',
+    title: 'Launch early, then grow',
     description:
       'We scope the essentials first so your team or customers can start using real software early, then iterate with feedback.',
   },
@@ -132,7 +132,7 @@ export const engagementModels = [
 ] as const;
 
 export const contactTimeline = [
-  { step: '01', title: 'Reply within 1 business day', detail: 'We review your message and respond by email or WhatsApp—no automated sales spam.' },
-  { step: '02', title: '30-minute discovery conversation', detail: 'We walk through your workflows, goals, and constraints to recommend a practical approach.' },
-  { step: '03', title: 'Clear scope, timeline & estimate', detail: 'You receive a written breakdown of phases, deliverables, and pricing before deciding.' },
+  { step: '01', title: 'We reply within one business day', detail: 'We review your message and respond by email or WhatsApp.' },
+  { step: '02', title: 'We talk for 30 minutes', detail: 'We ask about your business and what you need, then suggest a practical way to do it.' },
+  { step: '03', title: 'You get a written scope and price', detail: 'You receive a written breakdown of phases, deliverables, and pricing before deciding.' },
 ] as const;

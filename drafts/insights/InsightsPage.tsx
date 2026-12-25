@@ -26,7 +26,7 @@ export function InsightsPage() {
           <span>CRM &amp; custom software.</span>
         </h1>
         <p className="lead" data-reveal-item>
-          Technical guides and architecture outlines from the TechSynchronic team on WhatsApp lead automation, custom software scoping, and building maintainable web products.
+          Technical guides and architecture outlines from the Synchronic team on WhatsApp lead automation, custom software scoping, and building maintainable web products.
         </p>
       </Reveal>
 
@@ -60,7 +60,7 @@ export function InsightsPage() {
           <p>Explore our live WhatsApp CRM case study and clinic CRM capabilities while full guides are prepared.</p>
           <div className="hero-actions" style={{ marginTop: 0 }}>
             <a className="text-link" href="/case-studies/synchronic-whatsapp-crm/">
-              Synchronic case study <ArrowUpRight size={16} aria-hidden="true" />
+              Synchronic CRM case study <ArrowUpRight size={16} aria-hidden="true" />
             </a>
             <a className="text-link" href="/solutions/clinics-crm/">
               Clinic &amp; healthcare CRM <ArrowRight size={16} aria-hidden="true" />

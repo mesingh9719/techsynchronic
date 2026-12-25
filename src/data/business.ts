@@ -1,9 +1,12 @@
-// Single source of truth for TechSynchronic business facts.
+// Single source of truth for Synchronic business facts.
 // Update values here to propagate across JSON-LD, pages, footer, contact page, and llms.txt.
 // Keep strictly factual: do not invent metrics, dates, team names, or external URLs.
 
 export const BUSINESS = {
-  brand: 'TechSynchronic',
+  brand: 'Synchronic',
+  // Name used until December 2026. Keeps search engines and past visitors connected to the new one.
+  formerBrand: 'TechSynchronic',
+  // TODO(owner): Change only after the registered company name has changed.
   legalName: 'Techsynchronic (OPC) Private Limited',
   siteUrl: 'https://www.techsynchronic.com',
   synchronicUrl: 'https://thesynchronic.tech/',
@@ -36,8 +39,8 @@ export const BUSINESS = {
   // Trial and prices must match https://thesynchronic.tech/pricing (checked 2026-12-22).
   synchronicTrial: {
     label: '14 days',
-    ctaText: 'Try Synchronic free for 14 days',
-    answerText: '14-day free trial and no card is needed',
+    ctaText: 'Try Synchronic CRM free for 14 days',
+    answerText: '14-day free trial, no card needed',
     schemaDescription: '14-day free trial with no card required',
   },
   synchronicPlansText: 'Free plan available. Paid plans start at ₹999 per month plus GST, with a 14-day free trial and no card needed.',
@@ -97,7 +100,7 @@ export const BUSINESS = {
     path: '/og-image.png',
     width: 1200,
     height: 630,
-    alt: 'TechSynchronic — custom software, web and mobile app development in Noida, India',
+    alt: 'Synchronic — custom software, web and mobile app development in Noida, India',
   },
   logoPath: '/favicon.svg',
 } as const;

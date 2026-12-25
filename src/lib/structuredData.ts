@@ -44,6 +44,7 @@ export function organizationSchemaNode() {
     '@type': 'ProfessionalService',
     '@id': `${BUSINESS.siteUrl}/#organization`,
     name: BUSINESS.brand,
+    alternateName: BUSINESS.formerBrand,
     legalName: BUSINESS.legalName,
     url: `${BUSINESS.siteUrl}/`,
     email: BUSINESS.infoEmail,
@@ -168,7 +169,7 @@ export function pageStructuredData(id: PageId): object[] {
           {
             '@type': 'ItemList',
             '@id': `${url}#service-list`,
-            name: 'TechSynchronic Software, Web, UI/UX & Mobile Services',
+            name: 'Synchronic Software, Web, UI/UX & Mobile Services',
             itemListElement: services.map((service, index) => ({
               '@type': 'ListItem',
               position: index + 1,
@@ -350,7 +351,7 @@ export function pageStructuredData(id: PageId): object[] {
           {
             '@type': 'Article',
             '@id': `${url}#article`,
-            headline: 'Synchronic: building a WhatsApp lead management CRM for small sales teams',
+            headline: 'Synchronic CRM: building a WhatsApp lead management CRM for small sales teams',
             description: page.description,
             url,
             image: `${BUSINESS.siteUrl}/images/synchronic-pipeline.webp`,
@@ -369,7 +370,7 @@ export function pageStructuredData(id: PageId): object[] {
           {
             '@type': 'SoftwareApplication',
             '@id': `${BUSINESS.synchronicUrl}#software`,
-            name: 'Synchronic',
+            name: 'Synchronic CRM',
             url: BUSINESS.synchronicUrl,
             applicationCategory: 'BusinessApplication',
             operatingSystem: 'Web',
@@ -387,7 +388,7 @@ export function pageStructuredData(id: PageId): object[] {
           breadcrumbs([
             { name: 'Home', path: '/' },
             { name: 'Custom software', path: pages['service-custom-software'].path },
-            { name: 'Synchronic case study', path: page.path },
+            { name: 'Synchronic CRM case study', path: page.path },
           ]),
         ],
       },

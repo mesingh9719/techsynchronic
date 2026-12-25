@@ -2,8 +2,8 @@ import { CalendarCheck2, Inbox, Mic, ShieldCheck, Target, Users } from 'lucide-r
 import { BUSINESS } from './business';
 import type { FaqItem } from './faqs';
 
-// Grounded clinic & healthcare CRM capabilities based on Synchronic + custom build capabilities.
-// Any roadmap item not yet live in Synchronic MUST carry comingSoon: true.
+// Grounded clinic & healthcare CRM capabilities based on Synchronic CRM + custom build capabilities.
+// Any roadmap item not yet live in Synchronic CRM MUST carry comingSoon: true.
 
 export const clinicWorkflowFeatures = [
   {
@@ -82,15 +82,15 @@ export const clinicsCrmFaqs: readonly FaqItem[] = [
   {
     question: 'Is call recording included in the clinic CRM?',
     answer:
-      'One-tap calling and call follow-up tasks are available today in Synchronic, while integrated call recording and telephony logs are marked as coming soon. If your clinic requires custom telephony integration now, we can scope it in a custom CRM build.',
+      'One-tap calling and call follow-up tasks are available today in Synchronic CRM, while integrated call recording and telephony logs are marked as coming soon. If your clinic requires custom telephony integration now, we can scope it in a custom CRM build.',
   },
   {
-    question: 'Should our clinic start with Synchronic or commission a custom CRM?',
-    answer: `Small clinics and multi-specialist practices that want fast WhatsApp lead follow-up right away can start on Synchronic with a ${BUSINESS.synchronicTrial.answerText}. Clinics needing custom multi-branch workflows, patient portals, or existing system integrations can commission a custom build.`,
+    question: 'Should our clinic start with Synchronic CRM or commission a custom CRM?',
+    answer: `Small clinics and multi-specialist practices that want fast WhatsApp lead follow-up right away can start on Synchronic CRM with a ${BUSINESS.synchronicTrial.answerText}. Clinics needing custom multi-branch workflows, patient portals, or existing system integrations can commission a custom build.`,
   },
   {
     question: 'Can you build a custom healthcare web or mobile portal alongside the CRM?',
     answer:
-      'Yes. TechSynchronic designs and develops custom web portals, booking flows, admin dashboards, and Android/iOS apps connected to your CRM via APIs and webhooks.',
+      'Yes. Synchronic designs and develops custom web portals, booking flows, admin dashboards, and Android/iOS apps connected to your CRM via APIs and webhooks.',
   },
 ];

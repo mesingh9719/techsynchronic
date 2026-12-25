@@ -3,37 +3,27 @@ import type { FaqItem } from '../../data/faqs';
 
 type FaqSectionProps = {
   id: string;
-  eyebrow?: string;
   title: string;
   description?: string;
   faqs: readonly FaqItem[];
-  className?: string;
 };
 
-export function FaqSection({
-  id,
-  eyebrow = 'QUESTIONS',
-  title,
-  description,
-  faqs,
-  className = 'container section case-faq',
-}: FaqSectionProps) {
+export function FaqSection({ id, title, description, faqs }: FaqSectionProps) {
   return (
-    <section className={className} aria-labelledby={id}>
-      <Reveal className="section-heading">
-        <div>
-          <p className="eyebrow">{eyebrow}</p>
+    <section className="section faq-section" aria-labelledby={id}>
+      <div className="container faq-grid">
+        <Reveal>
           <h2 id={id}>{title}</h2>
+          {description ? <p>{description}</p> : null}
+        </Reveal>
+        <div className="faq-list">
+          {faqs.map(faq => (
+            <details key={faq.question}>
+              <summary>{faq.question}</summary>
+              <p>{faq.answer}</p>
+            </details>
+          ))}
         </div>
-        {description ? <p>{description}</p> : null}
-      </Reveal>
-      <div className="faq-list">
-        {faqs.map(faq => (
-          <details key={faq.question}>
-            <summary>{faq.question}</summary>
-            <p>{faq.answer}</p>
-          </details>
-        ))}
       </div>
     </section>
   );

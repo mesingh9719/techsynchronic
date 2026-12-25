@@ -1,42 +1,36 @@
 import { createElement, useEffect, useRef } from 'react';
 import type { HTMLAttributes, ReactNode } from 'react';
-import { stagger, useAnimate, useInView } from 'motion/react';
 import { useAnimations } from './animationContext';
 
 type RevealProps = HTMLAttributes<HTMLElement> & {
   as?: 'div' | 'section' | 'article' | 'li';
   children: ReactNode;
+  /** How far out of step this item starts. Neighbours with different values land together. */
   delay?: number;
-  staggerChildren?: boolean;
 };
 
-export function Reveal({ as = 'div', children, delay = 0, staggerChildren = false, ...props }: RevealProps) {
-  const [scope, animate] = useAnimate<HTMLElement>();
-  const visible = useInView(scope, { once: true, amount: 0.12 });
+// Items below the fold start at different depths and arrive in line at the same moment.
+// Nothing is hidden in the HTML, so the page stays readable without JavaScript.
+export function Reveal({ as = 'div', children, delay = 0, ...props }: RevealProps) {
+  const element = useRef<HTMLElement>(null);
   const { enabled } = useAnimations();
-  const revealed = useRef(false);
 
   useEffect(() => {
-    if (!visible || !enabled || revealed.current || !scope.current) return;
-    const children = Array.from(scope.current.querySelectorAll<HTMLElement>(':scope > [data-reveal-item]'));
-    const elements = staggerChildren && children.length ? children : [scope.current];
-    const controls = animate(elements, { opacity: [0, 1], y: [20, 0] }, {
-      duration: 0.65,
-      delay: staggerChildren ? stagger(0.085, { startDelay: delay }) : delay,
-      ease: [0.22, 1, 0.36, 1],
-    });
-    revealed.current = true;
-    return () => {
-      controls.stop();
-      // Leave content visible when motion is disabled or the effect is cleaned up.
-      elements.forEach(element => {
-        element.style.removeProperty('opacity');
-        element.style.removeProperty('transform');
-      });
-      revealed.current = false;
-    };
-  }, [visible, enabled, animate, scope, delay, staggerChildren]);
+    const node = element.current;
+    if (!node || !enabled || node.getBoundingClientRect().top < window.innerHeight) return;
+    node.style.opacity = '0';
+    const observer = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      observer.disconnect();
+      node.style.opacity = '';
+      node.animate(
+        [{ opacity: 0, transform: `translateY(${28 + delay * 420}px)` }, { opacity: 1, transform: 'none' }],
+        { duration: 800, easing: 'cubic-bezier(.2,.8,.2,1)' },
+      );
+    }, { rootMargin: '0px 0px -8% 0px' });
+    observer.observe(node);
+    return () => { observer.disconnect(); node.style.opacity = ''; };
+  }, [enabled, delay]);
 
-  // No hidden initial styles: static HTML and failed/disabled JS remain readable.
-  return createElement(as, { ...props, ref: scope }, children);
+  return createElement(as, { ...props, ref: element }, children);
 }

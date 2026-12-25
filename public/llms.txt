@@ -1,6 +1,6 @@
-# TechSynchronic
+# Synchronic
 
-> TechSynchronic (Techsynchronic (OPC) Private Limited) is a software design and engineering studio based at B-85, Sector 63, Noida, Uttar Pradesh 201301, India. We design and build custom business software (CRM, ERP, LMS, automation), websites, SaaS web applications, UI/UX design systems, and Android/iOS mobile apps for businesses across Noida, Delhi NCR, India, and worldwide remote clients.
+> Synchronic (Techsynchronic (OPC) Private Limited) is a software design and engineering studio based at B-85, Sector 63, Noida, Uttar Pradesh 201301, India. We design and build custom business software (CRM, ERP, LMS, automation), websites, SaaS web applications, UI/UX design systems, and Android/iOS mobile apps for businesses across Noida, Delhi NCR, India, and worldwide remote clients.
 
 ## Core Services
 - [Custom Software](https://www.techsynchronic.com/services/custom-software-development/): Bring your people, processes, and data together with software that works the way your business does. Stack: React & TypeScript, Node.js & PostgreSQL, WhatsApp Business API, Razorpay & REST APIs.
@@ -14,19 +14,19 @@
 - **Ongoing Support & Growth** (Live products & growing teams): Keep your software fast, secure, and evolving after launch with feature additions, API integrations, monitoring, and technical support.
 
 ## Products & Industry Solutions
-- [Synchronic WhatsApp CRM](https://thesynchronic.tech/) ([Case Study](https://www.techsynchronic.com/case-studies/synchronic-whatsapp-crm/)): SaaS lead management CRM built by TechSynchronic with Meta/Google Ads lead capture, instant WhatsApp template replies, shared team inbox, pipelines, GST invoices, and Razorpay links (14-day free trial and no card is needed).
+- [Synchronic CRM](https://thesynchronic.tech/) ([Case Study](https://www.techsynchronic.com/case-studies/synchronic-whatsapp-crm/)): SaaS lead management CRM built by Synchronic with Meta/Google Ads lead capture, instant WhatsApp template replies, shared team inbox, pipelines, GST invoices, and Razorpay links (14-day free trial, no card needed).
 - [Clinic & Healthcare WhatsApp CRM](https://www.techsynchronic.com/solutions/clinics-crm/): Patient enquiry capture, WhatsApp appointment follow-up, shared reception inbox, and follow-up pipelines for clinics (call recording & telephony logs marked coming soon).
 - Restaurant POS with table QR menu: Point-of-sale and table QR menu capability (public product name and URL pending confirmation).
 
 ## Specific Services
-- [E-commerce website development](https://www.techsynchronic.com/services/ecommerce-website-development/): Online stores with catalogue, checkout, Razorpay and UPI payments, stock, and GST invoices. Built by TechSynchronic in Noida for businesses across Delhi NCR.
-- [Custom ERP software development](https://www.techsynchronic.com/services/erp-software-development/): Custom ERP software for orders, stock, purchase, production, and GST billing. Start with one module. Built by TechSynchronic in Noida for Delhi NCR businesses.
+- [E-commerce website development](https://www.techsynchronic.com/services/ecommerce-website-development/): Online stores with catalogue, checkout, Razorpay and UPI payments, stock, and GST invoices. Built by Synchronic in Noida for businesses across Delhi NCR.
+- [Custom ERP software development](https://www.techsynchronic.com/services/erp-software-development/): Custom ERP software for orders, stock, purchase, production, and GST billing. Start with one module. Built by Synchronic in Noida for Delhi NCR businesses.
 - Pricing: Simple brand websites start at ₹4,500, including domain and hosting for the first year.
 
 ## Key Pages
 - [Home](https://www.techsynchronic.com/)
 - [Services Overview](https://www.techsynchronic.com/services/)
-- [About TechSynchronic](https://www.techsynchronic.com/about/)
+- [About Synchronic](https://www.techsynchronic.com/about/)
 - [Privacy Policy](https://www.techsynchronic.com/privacy/)
 - [Contact & Project Inquiry](https://www.techsynchronic.com/contact/)
 - [Full Markdown Reference (llms-full.txt)](https://www.techsynchronic.com/llms-full.txt)

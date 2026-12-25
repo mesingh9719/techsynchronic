@@ -62,7 +62,7 @@ export const insightArticles: readonly InsightOutline[] = [
     sections: [
       {
         heading: 'When an off-the-shelf SaaS CRM is the better choice',
-        todoNote: 'TODO(owner): Describe standard sales pipelines where ready-made SaaS tools (like Synchronic for WhatsApp-first teams) are faster and more economical.',
+        todoNote: 'TODO(owner): Describe standard sales pipelines where ready-made SaaS tools (like Synchronic CRM for WhatsApp-first teams) are faster and more economical.',
       },
       {
         heading: 'Signs your business has outgrown spreadsheets and generic CRMs',

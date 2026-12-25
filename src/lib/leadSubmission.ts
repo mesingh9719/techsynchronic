@@ -14,7 +14,7 @@ export async function submitLead(subject: string, fields: Record<string, string>
     body: JSON.stringify({
       access_key: WEB3FORMS_ACCESS_KEY,
       subject,
-      from_name: 'TechSynchronic website',
+      from_name: 'Synchronic website',
       // Lets you reply to the visitor straight from the notification email.
       ...(fields.email ? { replyto: fields.email } : {}),
       ...fields

@@ -1,6 +1,5 @@
 import { useSyncExternalStore } from 'react';
 import type { ReactNode } from 'react';
-import { MotionConfig } from 'motion/react';
 import { AnimationContext } from './animationContext';
 
 const reducedMotionQuery = '(prefers-reduced-motion: reduce)';
@@ -18,9 +17,7 @@ export function AnimationProvider({ children }: { children: ReactNode }) {
 
   return (
     <AnimationContext.Provider value={{ enabled, reducedMotion }}>
-      <MotionConfig reducedMotion={enabled ? 'never' : 'always'}>
-        <div className="site-shell" data-motion={enabled ? 'on' : 'off'}>{children}</div>
-      </MotionConfig>
+      <div className="site-shell" data-motion={enabled ? 'on' : 'off'}>{children}</div>
     </AnimationContext.Provider>
   );
 }

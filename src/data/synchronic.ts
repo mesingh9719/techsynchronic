@@ -1,11 +1,11 @@
 import { BarChart3, Inbox, ListChecks, MessageCircle, ReceiptText, Target } from 'lucide-react';
 import { BUSINESS } from './business';
 
-// Everything here describes Synchronic as it is live at thesynchronic.tech.
+// Everything here describes Synchronic CRM as it is live at thesynchronic.tech.
 // Keep it factual: no invented clients, metrics, or prices.
 
 export const synchronicFacts = [
-  { label: 'Product', value: 'Synchronic — SaaS lead management CRM' },
+  { label: 'Product', value: 'Synchronic CRM, for lead management' },
   { label: 'Built for', value: 'Small sales teams that run ads and sell on WhatsApp' },
   { label: 'Our role', value: 'Product strategy, UI/UX, web app, integrations, launch' },
   { label: 'Live at', value: 'thesynchronic.tech' },
@@ -44,11 +44,11 @@ export const synchronicIndustries = [
 export const synchronicIntegrations = ['Meta lead ads', 'Instagram', 'Google Ads lead forms', 'WhatsApp Business', 'Razorpay', 'CSV & Excel', 'Webhooks & API'] as const;
 
 export const synchronicFaqs = [
-  { question: 'Can TechSynchronic build a custom CRM for my business?', answer: 'Yes. Synchronic shows the kind of CRM work we do: lead capture, pipelines, automation, team permissions, and reporting. For a custom build we start from your sales process and build only what your team needs.' },
+  { question: 'Can Synchronic build a custom CRM for my business?', answer: 'Yes. Synchronic CRM shows the kind of CRM work we do: lead capture, pipelines, automation, team permissions, and reporting. For a custom build we start from your sales process and build only what your team needs.' },
   { question: 'Can you integrate WhatsApp into our existing software?', answer: 'Yes. We have built WhatsApp template replies, a shared WhatsApp inbox, and automated follow-up workflows, and we can connect the same features to your website, CRM, or internal tools.' },
-  { question: 'Should I use Synchronic or build a custom CRM?', answer: `If you are a small sales team that needs WhatsApp follow-up and lead management now, start with Synchronic. Its paid plans begin with a ${BUSINESS.synchronicTrial.answerText}. If your process needs custom workflows, ERP links, or features no ready-made tool offers, a custom build is the better fit.` },
+  { question: 'Should I use Synchronic CRM or build a custom CRM?', answer: `If you are a small sales team that needs WhatsApp follow-up and lead management now, start with Synchronic CRM. Its paid plans begin with a ${BUSINESS.synchronicTrial.answerText}. If your process needs custom workflows, ERP links, or features no ready-made tool offers, a custom build is the better fit.` },
   { question: 'How much does a custom CRM or SaaS product cost?', answer: 'It depends on the features, integrations, and number of user roles. We agree the scope with you first, then give a clear estimate and a phased plan, so you can launch the essentials before adding more.' },
-  { question: 'Do you build SaaS products from scratch?', answer: 'Yes. Synchronic is a full SaaS product with subscription plans, a payments wallet, multi-user teams, and an API. We can take your product from idea and design through development, launch, and ongoing improvement.' },
+  { question: 'Do you build SaaS products from scratch?', answer: 'Yes. Synchronic CRM is a full SaaS product with subscription plans, a payments wallet, multi-user teams, and an API. We can take your product from idea and design through development, launch, and ongoing improvement.' },
 ] as const;
 
 export const synchronicComparisonRows = [
@@ -64,12 +64,12 @@ export const synchronicComparisonRows = [
   },
   {
     criterion: 'Customization',
-    synchronic: 'Configurable stages, templates, team roles, and API/webhooks within the Synchronic platform.',
+    synchronic: 'Configurable stages, templates, team roles, and API/webhooks within the Synchronic CRM platform.',
     customCrm: 'Built specifically around your internal workflows, approvals, ERP links, and custom reporting.',
   },
   {
     criterion: 'Ownership',
-    synchronic: 'Hosted and maintained SaaS product operated by TechSynchronic at thesynchronic.tech.',
+    synchronic: 'Hosted and maintained SaaS product operated by Synchronic at thesynchronic.tech.',
     customCrm: '100% ownership of source code, design files, cloud accounts, and database in your name.',
   },
   {

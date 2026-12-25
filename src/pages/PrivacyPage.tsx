@@ -1,13 +1,10 @@
+import { PageIntro } from '../components/common/PageIntro';
 import { BUSINESS } from '../data/business';
 
 export function PrivacyPage() {
   return (
     <>
-      <section className="container page-intro">
-        <p className="eyebrow">PRIVACY</p>
-        <h1>Privacy policy</h1>
-        <p className="lead">What this website collects, why, and how to contact us about it. Last updated 22 December 2026.</p>
-      </section>
+      <PageIntro title="Privacy policy" lead="What this website collects, why, and how to contact us about it. Last updated 25 December 2026." />
       <section className="container legal-copy">
         <h2>Who we are</h2>
         <p>
@@ -15,7 +12,7 @@ export function PrivacyPage() {
         </p>
         <h2>What we collect</h2>
         <ul>
-          <li><strong>Inquiry form:</strong> your name, email, the service you choose, your project description and, if you add them, your phone number and budget.</li>
+          <li><strong>Inquiry form:</strong> your name, your phone number or email, the service you choose and, if you add it, your project description.</li>
           <li><strong>Email and WhatsApp:</strong> your contact details and whatever you send us.</li>
           <li><strong>Website usage:</strong> pages visited, approximate location, device and browser information, and whether an inquiry was sent or the WhatsApp button was used.</li>
         </ul>

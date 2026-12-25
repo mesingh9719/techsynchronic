@@ -14,11 +14,14 @@ import { PrivacyPage } from './pages/PrivacyPage';
 import { SITE_URL } from './lib/site';
 import { getPage } from './lib/pages';
 import { AnimationProvider } from './components/animation/AnimationProvider';
-import { SiteParticles } from './components/animation/SiteParticles';
+import { SyncField } from './components/animation/SyncField';
+import { PageIntro } from './components/common/PageIntro';
 import { WhatsAppWidget } from './components/contact/WhatsAppWidget';
 
 export default function App({ pathname = typeof window === 'undefined' ? '/' : window.location.pathname }: { pathname?: string }) {
   const page = getPage(pathname);
+  // Pages without the closing enquiry form send visitors to the contact page.
+  const quoteHref = page.id === 'privacy' || page.id === 'not-found' ? '/contact/' : '#inquiry';
   useEffect(() => {
     const legacyLinks: Record<string, string> = {
       '#estimator': '/contact/', '#pricing': '/contact/', '#portfolio': '/#why-us',
@@ -47,17 +50,15 @@ export default function App({ pathname = typeof window === 'undefined' ? '/' : w
   }, [page]);
   return <AnimationProvider>
     <a className="skip-link" href="#main-content">Skip to content</a>
-    <Navbar currentPage={page.id} />
+    <SyncField />
+    <Navbar currentPage={page.id} quoteHref={quoteHref} />
     <main id="main-content" tabIndex={-1}>
-      <SiteParticles />
       {page.id === 'home' ? <HomePage /> : page.id === 'services' ? <ServicesPage /> : page.id === 'about' ? <AboutPage /> : page.id === 'contact' ? <ContactPage /> : page.id === 'synchronic' ? <SynchronicCaseStudyPage /> : page.id === 'solutions-clinics-crm' ? <ClinicsCrmPage /> : page.id === 'privacy' ? <PrivacyPage /> : 'landingId' in page ? <LandingPage id={page.landingId} /> : 'serviceId' in page ? <ServiceDetailPage serviceId={page.serviceId} /> : (
-        <section className="container page-intro not-found">
-          <p className="eyebrow">PAGE NOT FOUND</p><h1>Let’s get you<br />back on track.</h1>
-          <p className="lead">This page may have moved. Explore our services or tell us what you’re looking to build.</p>
-          <a className="button button-primary" href="/">Back to home</a>
-        </section>
+        <PageIntro title="This page isn’t here" lead="It may have moved. You can start again from the home page, or tell us what you were looking for." shape="bloom">
+          <div className="actions"><a className="button button-primary" href="/">Go to the home page</a><a className="button button-ghost" href="/contact/">Contact us</a></div>
+        </PageIntro>
       )}
     </main>
-    <Footer /><WhatsAppWidget /><Analytics />
+    <Footer /><WhatsAppWidget quoteHref={quoteHref} /><Analytics />
   </AnimationProvider>;
 }

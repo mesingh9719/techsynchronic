@@ -4,7 +4,6 @@ import type { FaqItem } from './faqs';
 // Do not add near-identical pages per city: Google treats those as doorway pages.
 
 export type LandingPageData = {
-  eyebrow: string;
   h1: [string, string];
   intro: string;
   formService: 'custom-software' | 'web-development';
@@ -25,9 +24,8 @@ export type LandingPageData = {
 
 export const landingPages = {
   ecommerce: {
-    eyebrow: 'E-COMMERCE WEBSITES · NOIDA',
     h1: ['E-commerce website', 'development in Noida.'],
-    intro: 'TechSynchronic builds online stores for businesses in Noida, Delhi NCR, and across India: a clear catalogue, a short checkout, online payments, and an order system your staff can run every day.',
+    intro: 'Synchronic builds online stores for businesses in Noida, Delhi NCR, and across India: a clear catalogue, a short checkout, online payments, and an order system your staff can run every day.',
     formService: 'web-development',
     serviceType: 'E-commerce website development',
     includesTitle: 'What does an e-commerce website need?',
@@ -54,7 +52,7 @@ export const landingPages = {
     start: ['Roughly how many products you sell, and how many have sizes or colours', 'Where you deliver, and who handles delivery', 'How you want to be paid, including cash on delivery', 'Whether stock is also sold from a shop or another marketplace', 'Two or three online stores you like'],
     faqs: [
       { question: 'How much does an e-commerce website cost in Noida?', answer: 'It depends on the number of products, payment and delivery rules, and whether stock must sync with another system. We agree the scope first and give you a written price before work starts. Our ₹4,500 brand website package does not include an online store.' },
-      { question: 'Can you add Razorpay, UPI, and cash on delivery?', answer: 'Yes. We have already built Razorpay payment links into our own product, Synchronic. A store can take UPI, cards, and net banking through a payment gateway, and offer cash on delivery with limits you choose. The gateway charges its own fees.' },
+      { question: 'Can you add Razorpay, UPI, and cash on delivery?', answer: 'Yes. We have already built Razorpay payment links into our own product, Synchronic CRM. A store can take UPI, cards, and net banking through a payment gateway, and offer cash on delivery with limits you choose. The gateway charges its own fees.' },
       { question: 'Can my staff add products without a developer?', answer: 'Yes. The store includes an admin area where your staff can add products, change prices and stock, and update orders.' },
       { question: 'Will I own the website?', answer: 'Yes. The code, design files, domain, hosting account, and customer data are in your name.' },
       { question: 'Do you work with businesses in Delhi and Greater Noida?', answer: 'Yes. We are based in Sector 63, Noida and work with businesses across Delhi NCR and the rest of India by call, WhatsApp, and weekly demos.' },
@@ -62,9 +60,8 @@ export const landingPages = {
     related: [{ label: 'Website development', href: '/services/web-development/' }, { label: 'ERP software development', href: '/services/erp-software-development/' }],
   },
   erp: {
-    eyebrow: 'ERP SOFTWARE · NOIDA & DELHI NCR',
     h1: ['Custom ERP software', 'development in Noida.'],
-    intro: 'TechSynchronic builds custom ERP software for small and mid-sized businesses in Noida and Delhi NCR that have outgrown Excel, paper registers, and WhatsApp groups. Orders, stock, purchases, and invoices move into one system.',
+    intro: 'Synchronic builds custom ERP software for small and mid-sized businesses in Noida and Delhi NCR that have outgrown Excel, paper registers, and WhatsApp groups. Orders, stock, purchases, and invoices move into one system.',
     formService: 'custom-software',
     serviceType: 'Custom ERP software development',
     includesTitle: 'What can a custom ERP manage?',
@@ -93,7 +90,7 @@ export const landingPages = {
       { question: 'How much does custom ERP software cost?', answer: 'It depends on the number of modules, users, and connections to other systems. We scope the first module with you and give a written price for it before work starts, so you do not have to commit to the whole ERP at once.' },
       { question: 'Can you import our existing Excel data?', answer: 'Yes. Customers, items, opening stock, and suppliers can be imported from Excel or CSV files. We check the data with you first, because duplicates and missing codes are common.' },
       { question: 'Can the ERP work with Tally?', answer: 'Often, yes. The usual approach is to export invoices and vouchers in a format your accountant can import into Tally. We confirm what your version supports before we quote.' },
-      { question: 'Have you built business software before?', answer: 'Yes. We designed, built, and run Synchronic, a CRM with GST invoices, user roles, an audit log, reports, and Razorpay payment links. You can read the case study or try it yourself.' },
+      { question: 'Have you built business software before?', answer: 'Yes. We designed, built, and run Synchronic CRM, which has GST invoices, user roles, an audit log, reports, and Razorpay payment links. You can read the case study or try it yourself.' },
       { question: 'Do you visit businesses in Noida and Delhi?', answer: 'We are based in Sector 63, Noida, so a meeting in Noida or Delhi NCR can be arranged when seeing the work in person helps. Regular updates happen by call, WhatsApp, and weekly demos.' },
     ],
     related: [{ label: 'Custom software development', href: '/services/custom-software-development/' }, { label: 'Synchronic CRM case study', href: '/case-studies/synchronic-whatsapp-crm/' }],

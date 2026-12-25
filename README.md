@@ -1,6 +1,6 @@
-# TechSynchronic
+# Synchronic
 
-A light-themed company website built with React, TypeScript, and Vite. The pages are Home (`/`), Services (`/services/`), About (`/about/`), and Project Inquiry (`/contact/`). Shared content and components live in `src/data` and `src/components`; page compositions live in `src/pages`.
+The company website, built with React, TypeScript, and Vite. Every page is listed in `src/lib/pages.ts`. Shared content and components live in `src/data` and `src/components`; page compositions live in `src/pages`.
 
 ## Local development
 
@@ -10,24 +10,24 @@ A light-themed company website built with React, TypeScript, and Vite. The pages
 - `npm run preview` serves the production build.
 - `npm run lint` and `npm run typecheck` are available for manual checks.
 
-Deploy the contents of `dist/` to a static host supporting directory index files. `scripts/prerender.tsx` generates page-specific HTML, titles, descriptions, social metadata, and `404.html`. Preserve directory URLs when configuring hosting. Existing homepage section destinations for services, process, and why-us remain available; former contact/estimator/pricing destinations lead to the inquiry page.
+Deploy the contents of `dist/` to a static host supporting directory index files. `scripts/prerender.tsx` generates page-specific HTML, titles, descriptions, social metadata, and `404.html`. Preserve directory URLs when configuring hosting. Existing homepage section destinations for services, process, and why-us remain available; former contact, estimator and pricing destinations lead to the contact page.
 
-## Contact integration
+## Names
 
-`src/lib/leadSubmission.ts` retains the existing FormSubmit AJAX endpoint and both configured recipient email addresses. The form supports service preselection, accessible validation, loading, confirmed success, retryable errors, and a 20-second request timeout. A response must explicitly report success before the success message appears. Delivery still depends on the existing FormSubmit account activation and service availability. Direct email links provide an alternative.
+The company is **Synchronic** and its product is **Synchronic CRM**; always write the product name in full so the two are not confused. The website was called TechSynchronic until December 2026, and `formerBrand` in `src/data/business.ts` keeps that name in the structured data for search engines. The domain, email addresses and registered legal name have not changed. Update them in `src/data/business.ts` (and the domain in `index.html` and `public/robots.txt`) if they do.
 
-The floating WhatsApp button is available on every page. Visitors select a service and enter a custom message, then continue to a prefilled chat with **+91 9650266046**. The widget uses a native GET form to `https://wa.me/919650266046`, with the selected service and message encoded in the `text` parameter. Visitors review the message and tap Send inside WhatsApp; the website does not send it automatically. Closing and reopening the panel retains the draft. Escape and the close button return focus to the floating button.
+## Contact paths
 
-Selecting a service fills in a ready-to-send message, with three relevant quick-message options per service, including “I’m not sure yet.” Visitors can edit the suggested text or use “Write my own” to start fresh. Switching services replaces untouched suggestions while preserving personalized messages.
+- The enquiry form closes every page (`ProjectCTA`) and is the main part of `/contact/`. It needs a service, a name, and either a phone number or an email. `src/lib/leadSubmission.ts` delivers it through Web3Forms.
+- "Send on WhatsApp instead" opens a chat containing what the visitor has already typed.
+- `WhatsAppWidget` is a floating button on desktop and a Call / WhatsApp / Get a quote bar on phones. It hides while the form is on screen.
+- `/contact/?service=<id>` preselects a service.
 
-## Animations
+## Design
 
-Motion powers the staggered hero and section entrances and detects when the business diagram is visible. The tsParticles v4 React provider initializes the slim engine in a separately loaded decorative canvas. Particles use brand blue, adapt their density to the available area, and pause when off-screen or the tab is inactive. Radar animations and connection signals also pause when outside the viewport or the tab is hidden.
-
-Device reduced-motion preferences disable animations automatically. Static HTML remains readable without JavaScript, and the particle canvas never intercepts navigation or form interaction. The hero diagram follows a flat radar layout with four service cards, a circular blue business hub, grid lines, rotating rings and sweep, and SVG connection signals. Capability pills, card hover, and keyboard focus select the highlighted service; highlights also cycle automatically while the diagram is visible and no control is being used. Cards link to their service details. The compact diagram keeps the business hub centered between all four cards at every size; descriptions are omitted in narrow containers to preserve the arrangement and readable labels. The former tilted, layered 3D scene and support card have been removed.
-
-## Brand assets and content
-
-Colors are `#3784FC`, `#000000`, and `#FDFDFD`, with neutral supporting surfaces. No uploaded company logo file was present in the supplied checkout or attachment, so the existing text wordmark and terminal symbol are retained. Replace the shared `Brand` component when the official logo asset is available. Unverified case studies, statistics, testimonials, placeholder phone/scheduling links, and non-existent policy links are omitted.
-
-The existing Google Analytics ID and Vercel Analytics integration are retained.
+- Colours: indigo `#17134F`, marigold `#FFB31F`, link indigo `#3A31C4`, mist `#F1F1FA`. Type: Anek Latin, using its width axis.
+- `SyncField` is one canvas behind every page. An element with `data-shape` is an anchor: the dots assemble into that drawing (`shapes.ts`) as it reaches the middle of the screen, then morph into the next. Add `data-pin` to hold the drawing in view between neighbouring anchors. Between anchors the dots rest in a grid that scrolling stirs.
+- Mark dark sections with `data-tone="dark"` so dots and text switch colour. Do not give a section `position` or `z-index`: its background would cover the canvas.
+- The other scroll effects are CSS view timelines at the end of `src/index.css`. Browsers without them show the finished state.
+- With reduced motion on, drawings appear in place and nothing animates. Content is never hidden in the HTML.
+- Do not add unverified case studies, statistics or testimonials.

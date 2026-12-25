@@ -1,373 +1,159 @@
-import { ArrowRight, ArrowUpRight, Check, MapPin, MoveDownRight } from 'lucide-react';
-import { services } from '../data/services';
+import { useState } from 'react';
 import { homeFaqs } from '../data/faqs';
-import { deliveryCommitments, engagementModels, projectSolutions } from '../data/solutions';
+import { deliveryCommitments, projectSolutions } from '../data/solutions';
 import { servicePath } from '../lib/pages';
 import { BUSINESS } from '../data/business';
-import { ADDRESS, SYNCHRONIC_URL } from '../lib/site';
-import { BusinessDiagram } from '../components/hero/BusinessDiagram';
+import { SYNCHRONIC_URL, WHATSAPP_CHAT_URL } from '../lib/site';
+import { trackWhatsAppClick } from '../lib/analytics';
+import type { ShapeName } from '../components/animation/shapes';
 import { FaqSection } from '../components/common/FaqSection';
 import { Process } from '../components/common/Process';
 import { ProjectCTA } from '../components/common/ProjectCTA';
 import { Reveal } from '../components/animation/Reveal';
 
-const benefits = [
+const offers: { id: string; shape: ShapeName; title: string; text: string; points: string[]; link: string }[] = [
   {
-    title: 'Your requirements lead the way',
-    description: 'We map your real workflows, bottlenecks, and team roles before recommending a stack. The technology follows the business problem.',
+    id: 'web-development',
+    shape: 'website',
+    title: 'Websites that bring you enquiries',
+    text: 'A visitor should know what you do, trust you, and reach you within seconds. We design for that, on a phone first.',
+    points: ['Business websites and landing pages', 'Online stores with UPI and card payments', 'Customer portals and web apps'],
+    link: 'See website services',
   },
   {
-    title: 'Easy to use. Built to evolve.',
-    description: 'Clear interfaces for everyday users, maintainable architecture for future features. Both matter from the first release.',
+    id: 'custom-software',
+    shape: 'dashboard',
+    title: 'Software that replaces the spreadsheets',
+    text: 'Orders, stock, leads, invoices and approvals in one system that follows the way your team already works.',
+    points: ['CRM and WhatsApp follow-up', 'ERP, inventory and GST billing', 'Student and training management'],
+    link: 'See software services',
   },
   {
-    title: 'A partner through the process',
-    description: 'Weekly staging demos, shared decisions, and technical support beyond launch. You stay in control of the roadmap.',
+    id: 'mobile-apps',
+    shape: 'phone',
+    title: 'Apps for customers and field teams',
+    text: 'Android and iOS apps for bookings, orders and field work, connected to the same data as your website and office.',
+    points: ['Customer booking and ordering apps', 'Field staff and delivery apps', 'Backend and integrations built too'],
+    link: 'See mobile app services',
   },
 ];
 
 export function HomePage() {
+  const { websiteOffer } = BUSINESS;
+  const [service, setService] = useState<string>();
   return (
     <>
-      <section className="hero container" id="home" aria-labelledby="hero-title">
-        <Reveal className="hero-copy" staggerChildren>
-          <p className="eyebrow" data-reveal-item>
-            <span className="blue-line" />
-            CUSTOM SOFTWARE DEVELOPMENT COMPANY · NOIDA
-          </p>
-          <h1 id="hero-title" data-reveal-item>
-            Software built
-            <br />
-            around{' '}
-            <span>
-              your
-              <br className="hero-break" /> business.
-            </span>
-          </h1>
-          <p className="hero-description" data-reveal-item>
-            We design and develop custom software, SaaS platforms, websites, and mobile apps that replace manual work and help your business win more customers.
-          </p>
-          <div className="hero-actions" data-reveal-item>
-            <a className="button button-primary" href="/contact/">
-              Discuss Your Project <ArrowUpRight size={18} aria-hidden="true" />
-            </a>
-            <a className="text-link" href="#solutions">
-              See what we build <ArrowRight size={17} aria-hidden="true" />
-            </a>
+      <section className="hero" id="home" data-tone="dark" aria-labelledby="hero-title">
+        <div className="container hero-grid">
+          <div className="hero-copy">
+            <h1 id="hero-title">Websites and software that keep your business in sync</h1>
+            <p className="lead">
+              Synchronic designs and builds websites, business software and mobile apps in Noida. You talk directly to the person building yours.
+            </p>
+            <div className="actions">
+              <a className="button button-primary" href="#inquiry">Get a quote</a>
+              <a className="button button-ghost" href={WHATSAPP_CHAT_URL} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppClick('hero')}>WhatsApp us</a>
+            </div>
+            <p className="hero-note">Websites start at ₹{websiteOffer.price.toLocaleString('en-IN')}. We reply within one business day.</p>
           </div>
-          <ul className="hero-trust-list" data-reveal-item aria-label="Studio highlights">
-            <li>
-              <MapPin size={13} aria-hidden="true" />
-              {ADDRESS.street.replace('B-85, ', '')}, {ADDRESS.city} · Delhi NCR &amp; Global
-            </li>
-            <li>
-              <Check size={13} aria-hidden="true" />
-              100% code &amp; IP ownership
-            </li>
-            <li>
-              <Check size={13} aria-hidden="true" />
-              Reply within 1 business day
-            </li>
-            <li>
-              <Check size={13} aria-hidden="true" />
-              <a href="/services/web-development/#brand-website">{BUSINESS.websiteOffer.label}</a>
-            </li>
-          </ul>
-        </Reveal>
-        <Reveal className="diagram-reveal" delay={0.18}>
-          <BusinessDiagram />
-        </Reveal>
+          <div className="shape hero-shape" data-shape="bloom" data-pin="" aria-hidden="true" />
+        </div>
       </section>
 
-      <div className="container">
-        <div className="capability-strip">
-          <span>
-            From the first idea.
-            <br />
-            <strong>Through what comes next.</strong>
-          </span>
-          <p>
-            Strategy <span aria-hidden="true">/</span> UI/UX Design <span aria-hidden="true">/</span> Full-Stack Engineering <span aria-hidden="true">/</span> Ongoing Support
-          </p>
-          <MoveDownRight size={25} aria-hidden="true" />
-        </div>
+      <div className="story" id="services" data-tone="dark">
+        {offers.map(offer => (
+          <section className="story-step" key={offer.id} aria-labelledby={`${offer.id}-title`}>
+            <div className="container story-inner">
+              <div className="shape story-shape" data-shape={offer.shape} data-pin="" aria-hidden="true" />
+              <div className="story-copy">
+                <h2 id={`${offer.id}-title`}>{offer.title}</h2>
+                <p>{offer.text}</p>
+                <ul>{offer.points.map(point => <li key={point}>{point}</li>)}</ul>
+                <a className="text-link" href={servicePath(offer.id)}>{offer.link}</a>
+              </div>
+            </div>
+          </section>
+        ))}
       </div>
 
-      <section className="section services-section" id="services" aria-labelledby="services-title">
-        <div className="container">
-          <Reveal className="answer-heading">
-            <div>
-              <p className="eyebrow">CORE CAPABILITIES · THE RIGHT EXPERTISE</p>
-              <h2 id="services-title">What custom software does TechSynchronic build?</h2>
-            </div>
-            <p className="answer-summary">
-              TechSynchronic designs and builds custom CRM, ERP, LMS, and workflow automation software, fast business websites and SaaS web applications, UI/UX design systems, and Android/iOS mobile apps. Every system is scoped around your daily operations and delivered with 100% source code and IP ownership.
-            </p>
-          </Reveal>
-          <div className="services-grid">
-            {services.map((service, index) => (
-              <Reveal as="article" className="service-item" key={service.id} delay={(index % 2) * 0.08}>
-                <a className="service-thumb" href={servicePath(service.id)} aria-label={`Explore ${service.name}`}>
-                  <img
-                    src={service.image}
-                    alt={service.imageAlt}
-                    width={1408}
-                    height={792}
-                    loading="lazy"
-                    decoding="async"
-                  />
-                  <span className="service-thumb-badge">{service.number} · {service.name}</span>
-                </a>
-                <div className="service-card-body">
-                  <div className="service-top">
-                    <span className="service-icon-badge">
-                      <service.icon size={20} strokeWidth={1.6} aria-hidden="true" />
-                    </span>
-                    <span className="service-caption-pill">{service.imageCaption}</span>
-                  </div>
-                  <h3>
-                    <a href={servicePath(service.id)}>
-                      {service.name}
-                      <ArrowUpRight size={20} aria-hidden="true" />
-                    </a>
-                  </h3>
-                  <p>{service.description}</p>
-                  {service.id === 'web-development' ? <p className="price-note">{BUSINESS.websiteOffer.text}</p> : null}
-                  <ul className="service-examples">
-                    {service.examples.map(example => (
-                      <li key={example}>{example}</li>
-                    ))}
-                  </ul>
-                  <div className="service-card-footer">
-                    <a className="text-link service-learn" href={servicePath(service.id)}>
-                      Explore {service.name.toLowerCase()} <ArrowRight size={15} aria-hidden="true" />
-                    </a>
-                    <a className="service-quote-link" href={`/contact/?service=${service.id}`}>
-                      Request quote
-                    </a>
-                  </div>
-                </div>
-              </Reveal>
-            ))}
+      <section className="section offer-section" id="website-offer" aria-labelledby="offer-title">
+        <div className="container offer-grid">
+          <div>
+            <h2 id="offer-title">Your business website, from</h2>
+            <p className="offer-price">₹{websiteOffer.price.toLocaleString('en-IN')}</p>
+            <p className="offer-terms">For a simple business website. Online stores and larger websites are quoted separately. Renewal of domain and hosting after the first year is charged separately. You get the full cost in writing before work starts.</p>
           </div>
-          <div className="services-bottom">
-            <p>Not sure which service fits your goal? Tell us the problem and we’ll map the right path.</p>
-            <a className="text-link" href="/services/">
-              View detailed services <ArrowRight size={17} aria-hidden="true" />
-            </a>
+          <div>
+            <ul className="offer-list">{websiteOffer.includes.map(item => <li key={item}>{item}</li>)}</ul>
+            <a className="button button-dark" href="#inquiry" onClick={() => setService('web-development')}>Get my website</a>
           </div>
         </div>
       </section>
 
-      <section className="section featured-work-section" id="work" aria-labelledby="work-title">
+      <section className="section work-section" id="work" aria-labelledby="work-title">
         <div className="container">
-          <Reveal className="section-heading">
+          <Reveal className="section-heading split-heading">
+            <h2 id="work-title">We build software for ourselves too</h2>
             <div>
-              <p className="eyebrow">PROOF OF EXECUTION</p>
-              <h2 id="work-title">
-                Software we’ve built
-                <br />
-                and run ourselves.
-              </h2>
-            </div>
-            <p>See how we take a real business bottleneck from concept to a live, revenue-ready SaaS product.</p>
-          </Reveal>
-
-          <Reveal className="featured-work featured-work-showcase">
-            <div className="featured-work-body">
-              <p className="eyebrow">LIVE PRODUCT / SAAS CRM</p>
-              <h3>Synchronic: a WhatsApp CRM for small sales teams</h3>
               <p>
-                We designed, engineered, and launched a lead management CRM that captures enquiries from Meta, Instagram, Google Ads, and website forms, replies automatically on WhatsApp, and gives every lead an owner and a next step.
+                Synchronic CRM is our own product. It captures leads from Meta, Instagram and Google ads, replies on WhatsApp straight away, and gives every lead an owner. It is live, and you can try it today.
               </p>
-              <ul className="featured-work-list">
-                {[
-                  'Lead capture from ads, forms, and spreadsheets',
-                  'Instant WhatsApp template replies & round-robin assignment',
-                  'Shared team inbox and mobile-first “My day” follow-up list',
-                  'Sales pipelines, reports, quotes, and GST invoices with Razorpay',
-                ].map(item => (
-                  <li key={item}>
-                    <Check size={15} aria-hidden="true" />
-                    {item}
-                  </li>
-                ))}
-              </ul>
-              <div className="hero-actions">
-                <a className="button button-primary" href="/case-studies/synchronic-whatsapp-crm/">
-                  Read the case study <ArrowRight size={18} aria-hidden="true" />
-                </a>
-                <a className="text-link" href={SYNCHRONIC_URL} target="_blank" rel="noopener">
-                  {BUSINESS.synchronicTrial.ctaText} <ArrowUpRight size={17} aria-hidden="true" />
-                </a>
+              <div className="actions">
+                <a className="button button-secondary" href="/case-studies/synchronic-whatsapp-crm/">Read the case study</a>
+                <a className="text-link" href={SYNCHRONIC_URL} target="_blank" rel="noopener">{BUSINESS.synchronicTrial.ctaText}</a>
               </div>
-              <p className="hero-note">{BUSINESS.synchronicPlansText}</p>
             </div>
-            <figure className="media-frame featured-work-media">
-              <img
-                src="/images/synchronic-pipeline.webp"
-                alt="Synchronic sales pipeline with sample leads in New, Contacted, Site visit, Quote sent and Won stages"
-                width={1920}
-                height={1080}
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption className="media-caption">
-                <strong>Synchronic product screen with sample data</strong> — Synchronic pairs a pipeline and WhatsApp inbox with mobile “My day” follow-ups.
-              </figcaption>
-            </figure>
           </Reveal>
+          <figure className="work-screens">
+            <img className="work-screen-main" src="/images/synchronic-pipeline.webp" alt="Synchronic CRM sales pipeline with sample leads in New, Contacted, Site visit, Quote sent and Won stages" width={1920} height={1080} loading="lazy" decoding="async" />
+            <img className="work-screen-over" src="/images/synchronic-inbox.webp" alt="Synchronic CRM shared inbox showing an automatic WhatsApp reply and a sample customer’s answer" width={1600} height={886} loading="lazy" decoding="async" />
+            <figcaption>Real product screens, shown with sample data.</figcaption>
+          </figure>
         </div>
       </section>
 
-      <section className="section solutions-section" id="solutions" aria-labelledby="solutions-title">
+      <section className="section" id="solutions" aria-labelledby="solutions-title">
         <div className="container">
-          <Reveal className="section-heading">
-            <div>
-              <p className="eyebrow">PROJECT SOLUTIONS</p>
-              <h2 id="solutions-title">
-                What TechSynchronic
-                <br />
-                can build for you.
-              </h2>
-            </div>
-            <p>
-              Whether you’re replacing manual spreadsheets or launching a new digital product, here is where we can help.
-            </p>
-          </Reveal>
-          <div className="solutions-grid">
-            {projectSolutions.map((solution, index) => (
-              <Reveal as="article" className="solution-card" key={solution.title} delay={(index % 3) * 0.07}>
-                <div className="solution-card-head">
-                  <span className="solution-tag">{solution.tag}</span>
-                  <solution.icon size={20} strokeWidth={1.6} aria-hidden="true" />
-                </div>
+          <Reveal className="section-heading"><h2 id="solutions-title">What we can build for you</h2></Reveal>
+          <div className="solution-rows">
+            {projectSolutions.map(solution => (
+              <a className="solution-row" href={`/contact/?service=${solution.serviceId}`} key={solution.title}>
+                <solution.icon size={26} strokeWidth={1.7} aria-hidden="true" />
                 <h3>{solution.title}</h3>
                 <p>{solution.description}</p>
-                <ul className="solution-deliverables">
-                  {solution.deliverables.map(item => (
-                    <li key={item}>
-                      <Check size={14} aria-hidden="true" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-                <a className="text-link solution-cta" href={`/contact/?service=${solution.serviceId}`}>
-                  Scope a similar project <ArrowUpRight size={15} aria-hidden="true" />
-                </a>
-              </Reveal>
+                <span>Get a quote</span>
+              </a>
             ))}
           </div>
-          <div className="services-bottom">
-            <p>Looking for something specific?</p>
-            <div className="hero-actions" style={{ marginTop: 0 }}>
-              <a className="text-link" href="/services/ecommerce-website-development/">
-                E-commerce websites <ArrowRight size={17} aria-hidden="true" />
-              </a>
-              <a className="text-link" href="/services/erp-software-development/">
-                ERP software <ArrowRight size={17} aria-hidden="true" />
-              </a>
-              <a className="text-link" href="/solutions/clinics-crm/">
-                Clinic &amp; healthcare CRM <ArrowRight size={17} aria-hidden="true" />
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="section why-section" id="why-us" aria-labelledby="why-title">
-        <div className="container">
-          <div className="why-grid">
-            <Reveal className="why-intro">
-              <p className="eyebrow">WHY TECHSYNCHRONIC · BUILT FOR YOUR BUSINESS</p>
-              <h2 id="why-title">
-                How does TechSynchronic work with clients in Noida and worldwide?
-              </h2>
-              <p>
-                TechSynchronic is founder-led and based in {ADDRESS.city}. You speak directly with the person building your software, not an account manager. We work with founders and operational teams across Delhi NCR, India, and worldwide remote time zones. We map workflows first, ship weekly working staging demos, and hand over full repository, design, and cloud ownership without agency layers.
-              </p>
-              <a className="text-link" href="/about/">
-                Get to know our approach <ArrowRight size={17} aria-hidden="true" />
-              </a>
-            </Reveal>
-
-            <div className="why-right">
-              <div className="benefits">
-                {benefits.map((benefit, index) => (
-                  <Reveal className="benefit" key={benefit.title} delay={index * 0.08}>
-                    <span className="check-icon">
-                      <Check size={16} aria-hidden="true" />
-                    </span>
-                    <div>
-                      <h3>{benefit.title}</h3>
-                      <p>{benefit.description}</p>
-                    </div>
-                  </Reveal>
-                ))}
-              </div>
-
-              <div className="commitments-grid" aria-label="How we protect your project">
-                {deliveryCommitments.map((item, index) => (
-                  <Reveal as="article" className="commitment-card" key={item.title} delay={index * 0.06}>
-                    <item.icon size={19} strokeWidth={1.6} aria-hidden="true" />
-                    <h3>{item.title}</h3>
-                    <p>{item.description}</p>
-                  </Reveal>
-                ))}
-              </div>
-            </div>
-          </div>
+          <p className="more-links">
+            Also see <a className="inline-link" href="/services/ecommerce-website-development/">e-commerce websites</a>, <a className="inline-link" href="/services/erp-software-development/">ERP software</a>, <a className="inline-link" href="/solutions/clinics-crm/">clinic CRM</a> and <a className="inline-link" href={servicePath('ui-ux-design')}>UI/UX design</a>.
+          </p>
         </div>
       </section>
 
       <Process />
 
-      <section className="section engagement-section" aria-labelledby="engagement-title">
-        <div className="container">
-          <Reveal className="answer-heading">
-            <div>
-              <p className="eyebrow">WAYS TO WORK TOGETHER · FLEXIBLE MODELS</p>
-              <h2 id="engagement-title">How can businesses engage TechSynchronic for a software build?</h2>
-            </div>
-            <p className="answer-summary">
-              Businesses can engage TechSynchronic through a Fixed-Scope Project with milestone pricing agreed upfront, a Phased Product &amp; SaaS Build delivered in two-week sprints, or Ongoing Support &amp; Growth for post-launch features, integrations, and reliability care.
-            </p>
+      <section className="section promise-section" id="why-us" aria-labelledby="why-title">
+        <div className="container promise-grid">
+          <Reveal>
+            <h2 id="why-title">What you can hold us to</h2>
+            <p>Synchronic is founder-led. There is no account manager between you and the work.</p>
+            <a className="text-link" href="/about/">More about us</a>
           </Reveal>
-          <div className="engagement-grid">
-            {engagementModels.map((model, index) => (
-              <Reveal as="article" className="engagement-card" key={model.title} delay={index * 0.08}>
-                <div className="engagement-top">
-                  <span className="step-number">{model.number}</span>
-                  <span className="engagement-best-for">{model.bestFor}</span>
-                </div>
-                <h3>{model.title}</h3>
-                <p>{model.description}</p>
-                <ul>
-                  {model.points.map(point => (
-                    <li key={point}>
-                      <Check size={14} aria-hidden="true" />
-                      {point}
-                    </li>
-                  ))}
-                </ul>
-                <a className="text-link" href="/contact/">
-                  Ask about {model.title.toLowerCase()} <ArrowRight size={15} aria-hidden="true" />
-                </a>
+          <div className="promise-list">
+            {deliveryCommitments.map((item, index) => (
+              <Reveal as="article" key={item.title} delay={(index % 2) * 0.12}>
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
               </Reveal>
             ))}
           </div>
         </div>
       </section>
 
-      <FaqSection
-        id="home-faq-title"
-        eyebrow="FREQUENTLY ASKED QUESTIONS"
-        title="Questions about custom software, process, and ownership"
-        description="Direct answers on what we build, how projects are scoped, and how we work with teams in India and globally."
-        faqs={homeFaqs}
-      />
+      <FaqSection id="home-faq-title" title="Questions people ask before starting" faqs={homeFaqs} />
 
-      <ProjectCTA />
+      <ProjectCTA service={service} />
     </>
   );
 }
