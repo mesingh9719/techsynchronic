@@ -15,6 +15,7 @@ export function Footer() {
           <div>
             <h2>What we build</h2>
             {services.map(service => <a key={service.id} href={servicePath(service.id)}>{service.name}</a>)}
+            <a href="/services/crm-software-development/">CRM software</a>
             <a href="/services/ecommerce-website-development/">E-commerce websites</a>
             <a href="/services/erp-software-development/">ERP software</a>
           </div>
@@ -23,6 +24,7 @@ export function Footer() {
             <a href="/services/">All services</a>
             <a href="/case-studies/synchronic-whatsapp-crm/">Synchronic CRM case study</a>
             <a href="/solutions/clinics-crm/">Clinic CRM</a>
+            <a href="/guides/">Price guides</a>
             <a href="/about/">About us</a>
             <a href="/contact/">Contact</a>
           </div>

@@ -1,6 +1,6 @@
 # Synchronic
 
-> Synchronic (Techsynchronic (OPC) Private Limited) is a software design and engineering studio based at B-85, Sector 63, Noida, Uttar Pradesh 201301, India. We design and build custom business software (CRM, ERP, LMS, automation), websites, SaaS web applications, UI/UX design systems, and Android/iOS mobile apps for businesses across Noida, Delhi NCR, India, and worldwide remote clients.
+> Synchronic (SYNCHRONIC (OPC) PRIVATE LIMITED) is a software design and engineering studio based at B-85, Sector 63, Noida, Uttar Pradesh 201301, India. We design and build custom business software (CRM, ERP, LMS, automation), websites, SaaS web applications, UI/UX design systems, and Android/iOS mobile apps for businesses across Noida, Delhi NCR, India, and worldwide remote clients.
 
 ## Core Services
 - [Custom Software](https://www.techsynchronic.com/services/custom-software-development/): Bring your people, processes, and data together with software that works the way your business does. Stack: React & TypeScript, Node.js & PostgreSQL, WhatsApp Business API, Razorpay & REST APIs.
@@ -20,8 +20,15 @@
 
 ## Specific Services
 - [E-commerce website development](https://www.techsynchronic.com/services/ecommerce-website-development/): Online stores with catalogue, checkout, Razorpay and UPI payments, stock, and GST invoices. Built by Synchronic in Noida for businesses across Delhi NCR.
+- [CRM software development](https://www.techsynchronic.com/services/crm-software-development/): Custom CRM software with WhatsApp replies, ad lead capture, follow-ups, and GST quotes. Built in Noida by the team behind Synchronic CRM.
 - [Custom ERP software development](https://www.techsynchronic.com/services/erp-software-development/): Custom ERP software for orders, stock, purchase, production, and GST billing. Start with one module. Built by Synchronic in Noida for Delhi NCR businesses.
 - Pricing: Simple brand websites start at ₹4,500, including domain and hosting for the first year.
+
+## Price Guides
+- [How much does a website cost in India?](https://www.techsynchronic.com/guides/website-cost-india/): A small business website of up to 5 pages costs about ₹5,000 to ₹1,20,000 in India, based on prices web firms publish. A larger site your team can edit runs from ₹20,000 to ₹2,80,000, and an online store from ₹30,000 to ₹4,50,000. Domain and hosting renewals come on top every year.
+- [How much does website maintenance cost per year in India?](https://www.techsynchronic.com/guides/website-maintenance-cost-india/): If you look after a small website yourself, expect about ₹4,400 to ₹6,900 a year for the domain and hosting. If a firm maintains it for you, published prices run from about ₹3,600 to ₹60,000 a year for a simple site and ₹55,000 to ₹4,80,000 for an online store.
+- [WhatsApp Business API pricing in India, per message](https://www.techsynchronic.com/guides/whatsapp-business-api-pricing-india/): Meta charges ₹0.8631 for each marketing message delivered in India, and ₹0.115 for each utility, authentication or service message, before tax. The first 1,000 service messages per phone number are free every month. Meta says these rupee rates stay the same for India on 1 January 2027.
+- [How much does custom software cost in India?](https://www.techsynchronic.com/guides/custom-software-development-cost-india/): Indian software firms publish prices of about ₹1.5 lakh to ₹8 lakh for a simple internal tool, ₹2 lakh to ₹15 lakh for a custom CRM or inventory system, and ₹8 lakh to ₹40 lakh for a custom ERP. The number of user roles, integrations and special rules decides where you fall.
 
 ## Key Pages
 - [Home](https://www.techsynchronic.com/)

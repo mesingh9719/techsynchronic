@@ -6,8 +6,8 @@ export const BUSINESS = {
   brand: 'Synchronic',
   // Name used until December 2026. Keeps search engines and past visitors connected to the new one.
   formerBrand: 'TechSynchronic',
-  // TODO(owner): Change only after the registered company name has changed.
-  legalName: 'Techsynchronic (OPC) Private Limited',
+  // Registered name, confirmed by the owner on 2026-12-25.
+  legalName: 'SYNCHRONIC (OPC) PRIVATE LIMITED',
   siteUrl: 'https://www.techsynchronic.com',
   synchronicUrl: 'https://thesynchronic.tech/',
   phone: '+91 9650266046',
@@ -34,7 +34,7 @@ export const BUSINESS = {
     role: '',
   },
   // TODO(owner): Add verified profile URLs (LinkedIn, GitHub, Google Business Profile, Facebook, Clutch/GoodFirms).
-  sameAs: [] as string[],
+  sameAs: ['https://www.facebook.com/61575104760226/'] as string[],
   areasServed: ['Noida', 'Delhi NCR', 'India', 'Worldwide (remote)'] as const,
   // Trial and prices must match https://thesynchronic.tech/pricing (checked 2026-12-22).
   synchronicTrial: {

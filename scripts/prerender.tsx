@@ -24,6 +24,7 @@ for (const page of Object.values(pages)) {
   }
 
   const url = SITE_URL + page.path;
+  if ('guideId' in page) html = html.replace('property="og:type" content="website"', 'property="og:type" content="article"');
   if (page.id === 'not-found') {
     html = html.replace(/\s*<link rel="canonical"[^>]*>/, '').replace(/\s*<meta property="og:url"[^>]*>/, '');
   } else {

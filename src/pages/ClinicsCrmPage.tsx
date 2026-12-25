@@ -91,6 +91,9 @@ export function ClinicsCrmPage() {
             <a className="text-link" href="/services/custom-software-development/">
               Custom software services
             </a>
+            <a className="text-link" href="/guides/whatsapp-business-api-pricing-india/">
+              WhatsApp API pricing in India
+            </a>
           </div>
         </div>
       </section>

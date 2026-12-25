@@ -192,6 +192,9 @@ export function SynchronicCaseStudyPage() {
               <a className="text-link" href="/solutions/clinics-crm/">
                 Clinic &amp; healthcare CRM
               </a>
+              <a className="text-link" href="/services/crm-software-development/">
+                Custom CRM development
+              </a>
             </div>
           </div>
         </Reveal>

@@ -14,7 +14,7 @@ Deploy the contents of `dist/` to a static host supporting directory index files
 
 ## Names
 
-The company is **Synchronic** and its product is **Synchronic CRM**; always write the product name in full so the two are not confused. The website was called TechSynchronic until December 2026, and `formerBrand` in `src/data/business.ts` keeps that name in the structured data for search engines. The domain, email addresses and registered legal name have not changed. Update them in `src/data/business.ts` (and the domain in `index.html` and `public/robots.txt`) if they do.
+The company is **Synchronic** and its product is **Synchronic CRM**; always write the product name in full so the two are not confused. The website was called TechSynchronic until December 2026, and `formerBrand` in `src/data/business.ts` keeps that name in the structured data for search engines. The registered name is SYNCHRONIC (OPC) PRIVATE LIMITED. The domain and email addresses have not changed. Update them in `src/data/business.ts` (and the domain in `index.html` and `public/robots.txt`) if they do.
 
 ## Contact paths
 

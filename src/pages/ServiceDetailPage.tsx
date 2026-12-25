@@ -5,10 +5,11 @@ import { PageIntro } from '../components/common/PageIntro';
 import { FaqSection } from '../components/common/FaqSection';
 import { Process } from '../components/common/Process';
 import { ProjectCTA } from '../components/common/ProjectCTA';
+import { guides } from '../data/guides';
 import { services } from '../data/services';
 import { serviceDetails } from '../data/serviceDetails';
 import { deliveryCommitments } from '../data/solutions';
-import { pages, servicePath } from '../lib/pages';
+import { guidePath, pages, servicePath } from '../lib/pages';
 
 export function ServiceDetailPage({ serviceId }: { serviceId: string }) {
   const service = services.find(item => item.id === serviceId)!;
@@ -193,12 +194,23 @@ export function ServiceDetailPage({ serviceId }: { serviceId: string }) {
             <a className="text-link" href={pages['landing-ecommerce'].path}>
               E-commerce websites
             </a>
+            <a className="text-link" href={pages['landing-crm'].path}>
+              CRM software
+            </a>
             <a className="text-link" href={pages['landing-erp'].path}>
               ERP software
             </a>
             <a className="text-link" href={pages['solutions-clinics-crm'].path}>
               Clinic &amp; healthcare CRM
             </a>
+          </div>
+        </div>
+        <div className="services-bottom">
+          <p>Working out a budget?</p>
+          <div className="actions">
+            {(service.id === 'web-development' || service.id === 'ui-ux-design' ? (['website-cost', 'website-maintenance'] as const) : (['custom-software-cost'] as const)).map(id => (
+              <a className="text-link" href={guidePath(id)} key={id}>{guides[id].label}</a>
+            ))}
           </div>
         </div>
       </section>

@@ -10,6 +10,8 @@ import { SynchronicCaseStudyPage } from './pages/SynchronicCaseStudyPage';
 import { ServiceDetailPage } from './pages/ServiceDetailPage';
 import { ClinicsCrmPage } from './pages/ClinicsCrmPage';
 import { LandingPage } from './pages/LandingPage';
+import { GuidePage } from './pages/GuidePage';
+import { GuidesPage } from './pages/GuidesPage';
 import { PrivacyPage } from './pages/PrivacyPage';
 import { SITE_URL } from './lib/site';
 import { getPage } from './lib/pages';
@@ -53,7 +55,7 @@ export default function App({ pathname = typeof window === 'undefined' ? '/' : w
     <SyncField />
     <Navbar currentPage={page.id} quoteHref={quoteHref} />
     <main id="main-content" tabIndex={-1}>
-      {page.id === 'home' ? <HomePage /> : page.id === 'services' ? <ServicesPage /> : page.id === 'about' ? <AboutPage /> : page.id === 'contact' ? <ContactPage /> : page.id === 'synchronic' ? <SynchronicCaseStudyPage /> : page.id === 'solutions-clinics-crm' ? <ClinicsCrmPage /> : page.id === 'privacy' ? <PrivacyPage /> : 'landingId' in page ? <LandingPage id={page.landingId} /> : 'serviceId' in page ? <ServiceDetailPage serviceId={page.serviceId} /> : (
+      {page.id === 'home' ? <HomePage /> : page.id === 'services' ? <ServicesPage /> : page.id === 'about' ? <AboutPage /> : page.id === 'contact' ? <ContactPage /> : page.id === 'synchronic' ? <SynchronicCaseStudyPage /> : page.id === 'solutions-clinics-crm' ? <ClinicsCrmPage /> : page.id === 'privacy' ? <PrivacyPage /> : page.id === 'guides' ? <GuidesPage /> : 'guideId' in page ? <GuidePage id={page.guideId} /> : 'landingId' in page ? <LandingPage id={page.landingId} /> : 'serviceId' in page ? <ServiceDetailPage serviceId={page.serviceId} /> : (
         <PageIntro title="This page isn’t here" lead="It may have moved. You can start again from the home page, or tell us what you were looking for." shape="bloom">
           <div className="actions"><a className="button button-primary" href="/">Go to the home page</a><a className="button button-ghost" href="/contact/">Contact us</a></div>
         </PageIntro>

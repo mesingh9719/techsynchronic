@@ -3,7 +3,7 @@ import { Menu, X } from 'lucide-react';
 import type { PageId } from '../../lib/pages';
 import { Brand } from '../common/Brand';
 
-const links = [{ id: 'services', label: 'Services', href: '/services/' }, { id: 'synchronic', label: 'Our work', href: '/case-studies/synchronic-whatsapp-crm/' }, { id: 'about', label: 'About', href: '/about/' }, { id: 'contact', label: 'Contact', href: '/contact/' }];
+const links = [{ id: 'services', label: 'Services', href: '/services/' }, { id: 'synchronic', label: 'Our work', href: '/case-studies/synchronic-whatsapp-crm/' }, { id: 'guides', label: 'Price guides', href: '/guides/' }, { id: 'about', label: 'About', href: '/about/' }, { id: 'contact', label: 'Contact', href: '/contact/' }];
 
 export function Navbar({ currentPage, quoteHref }: { currentPage: PageId; quoteHref: string }) {
   const [open, setOpen] = useState(false);

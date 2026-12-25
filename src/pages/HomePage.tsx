@@ -82,6 +82,7 @@ export function HomePage() {
             <h2 id="offer-title">Your business website, from</h2>
             <p className="offer-price">₹{websiteOffer.price.toLocaleString('en-IN')}</p>
             <p className="offer-terms">For a simple business website. Online stores and larger websites are quoted separately. Renewal of domain and hosting after the first year is charged separately. You get the full cost in writing before work starts.</p>
+            <p className="offer-terms"><a className="inline-link" href="/guides/website-cost-india/">Compare website prices in India</a></p>
           </div>
           <div>
             <ul className="offer-list">{websiteOffer.includes.map(item => <li key={item}>{item}</li>)}</ul>

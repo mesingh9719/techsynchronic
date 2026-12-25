@@ -6,10 +6,9 @@ import { SITE_URL } from './src/lib/site.ts';
 // Sitemap of every indexable page, built from the same page list the site uses,
 // so a new page is listed automatically and noindex pages are excluded.
 function buildSitemap() {
-  const today = new Date().toISOString().slice(0, 10);
   const urls = Object.values(pages)
     .filter(page => page.id !== 'not-found' && !('noindex' in page && page.noindex))
-    .map(page => `  <url><loc>${SITE_URL}${page.path}</loc><lastmod>${today}</lastmod></url>`);
+    .map(page => `  <url><loc>${SITE_URL}${page.path}</loc>${'updated' in page ? `<lastmod>${page.updated}</lastmod>` : ''}</url>`);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
 }
 

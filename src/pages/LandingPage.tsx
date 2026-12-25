@@ -15,7 +15,7 @@ export function LandingPage({ id }: { id: LandingId }) {
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Services', href: '/services/' }, { label: data.serviceType }]}
         title={<>{data.h1[0]} {data.h1[1].replace(/\.$/, '')}</>}
         lead={data.intro}
-        shape={id === 'erp' ? 'dashboard' : 'website'}
+        shape={id === 'ecommerce' ? 'website' : 'dashboard'}
       >
         <div className="actions">
           <a className="button button-primary" href="#inquiry">Get a written quote</a>
@@ -47,7 +47,7 @@ export function LandingPage({ id }: { id: LandingId }) {
         </Reveal>
         <Reveal className="table-wrap">
           <table className="comparison-table">
-            <caption>{data.compareHeads[1]} vs {data.compareHeads[2].toLowerCase().replace('erp', 'ERP')}</caption>
+            <caption>{data.compareHeads[1]} vs {data.compareHeads[2].replace(/^Custom/, 'custom')}</caption>
             <thead><tr>{data.compareHeads.map(head => <th scope="col" key={head}>{head}</th>)}</tr></thead>
             <tbody>
               {data.compareRows.map(([label, ready, custom]) => (

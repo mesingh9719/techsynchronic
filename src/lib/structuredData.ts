@@ -1,11 +1,12 @@
 import { landingPages } from '../data/landingPages';
 import { BUSINESS } from '../data/business';
 import { clinicsCrmFaqs } from '../data/clinicsCrm';
+import { guideIds, guides, type Guide } from '../data/guides';
 import { homeFaqs, servicesFaqs, type FaqItem } from '../data/faqs';
 import { serviceDetails } from '../data/serviceDetails';
 import { services } from '../data/services';
 import { synchronicFaqs, synchronicModules } from '../data/synchronic';
-import { pages, servicePath, type PageId } from './pages';
+import { guidePath, pages, servicePath, type PageId } from './pages';
 
 const organizationRef = { '@id': `${BUSINESS.siteUrl}/#organization` };
 const websiteRef = { '@id': `${BUSINESS.siteUrl}/#website` };
@@ -265,6 +266,65 @@ export function pageStructuredData(id: PageId): object[] {
             { name: 'Home', path: '/' },
             { name: 'Services', path: '/services/' },
             { name: landing.serviceType, path: page.path },
+          ]),
+        ],
+      },
+    ];
+  }
+
+  if (id === 'guides') {
+    return [
+      {
+        '@context': 'https://schema.org',
+        '@graph': [
+          ...baseNodes,
+          {
+            ...baseWebPage,
+            '@type': 'CollectionPage',
+            mainEntity: {
+              '@type': 'ItemList',
+              itemListElement: guideIds.map((guideId, index) => ({
+                '@type': 'ListItem',
+                position: index + 1,
+                name: guides[guideId].title,
+                url: BUSINESS.siteUrl + guidePath(guideId),
+              })),
+            },
+          },
+          breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Guides', path: page.path }]),
+        ],
+      },
+    ];
+  }
+
+  if ('guideId' in page) {
+    const guide: Guide = guides[page.guideId];
+    return [
+      {
+        '@context': 'https://schema.org',
+        '@graph': [
+          ...baseNodes,
+          {
+            '@type': 'Article',
+            '@id': `${url}#article`,
+            headline: guide.title,
+            description: page.description,
+            abstract: guide.answer,
+            url,
+            image: BUSINESS.siteUrl + BUSINESS.ogImage.path,
+            inLanguage: 'en-IN',
+            datePublished: guide.published,
+            dateModified: guide.updated,
+            author: organizationRef,
+            publisher: organizationRef,
+            mainEntityOfPage: { '@id': `${url}#webpage` },
+            ...(guide.sources.length ? { citation: guide.sources.map(source => source.href) } : {}),
+          },
+          { ...baseWebPage, '@type': ['WebPage', 'FAQPage'], mainEntity: faqEntities(guide.faqs) },
+          breadcrumbs([
+            { name: 'Home', path: '/' },
+            { name: 'Guides', path: pages.guides.path },
+            { name: guide.label, path: page.path },
           ]),
         ],
       },

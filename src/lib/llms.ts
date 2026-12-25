@@ -1,6 +1,8 @@
 import { ADDRESS_LINES, BUSINESS } from '../data/business';
 import { clinicComparisonRows, clinicWorkflowFeatures, clinicsCrmFaqs } from '../data/clinicsCrm';
 import { engagementComparisonRows, homeFaqs, servicesFaqs } from '../data/faqs';
+import { guideIds, guides, type Guide } from '../data/guides';
+import { landingPages } from '../data/landingPages';
 import { serviceDetails } from '../data/serviceDetails';
 import { services } from '../data/services';
 import { deliveryCommitments, engagementModels, projectSolutions } from '../data/solutions';
@@ -14,7 +16,7 @@ import {
   synchronicIntegrations,
   synchronicModules,
 } from '../data/synchronic';
-import { pages, servicePath } from './pages';
+import { formatDate, guidePath, pages, servicePath } from './pages';
 
 export function buildLlmsTxt(): string {
   const url = (path: string) => `${BUSINESS.siteUrl}${path}`;
@@ -45,8 +47,12 @@ export function buildLlmsTxt(): string {
     '',
     '## Specific Services',
     `- [E-commerce website development](${url(pages['landing-ecommerce'].path)}): ${pages['landing-ecommerce'].description}`,
+    `- [CRM software development](${url(pages['landing-crm'].path)}): ${pages['landing-crm'].description}`,
     `- [Custom ERP software development](${url(pages['landing-erp'].path)}): ${pages['landing-erp'].description}`,
     `- Pricing: ${BUSINESS.websiteOffer.text}`,
+    '',
+    '## Price Guides',
+    ...guideIds.map(id => `- [${guides[id].title}](${url(guidePath(id))}): ${guides[id].answer}`),
     '',
     '## Key Pages',
     `- [Home](${url(pages.home.path)})`,
@@ -159,6 +165,39 @@ export function buildLlmsFullTxt(): string {
     '',
     '### Synchronic CRM & Custom CRM FAQs',
     ...synchronicFaqs.flatMap(f => [`**Q: ${f.question}**`, f.answer, '']),
+    ...[pages['landing-crm'], pages['landing-ecommerce'], pages['landing-erp']].flatMap(page => {
+      const landing = landingPages[page.landingId];
+      return [
+        `## ${landing.serviceType} (${url(page.path)})`,
+        '',
+        landing.intro,
+        '',
+        ...landing.includes.map(item => `- **${item.title}**: ${item.description}`),
+        '',
+        ...landing.faqs.flatMap(f => [`**Q: ${f.question}**`, f.answer, '']),
+      ];
+    }),
+    ...guideIds.flatMap(id => {
+      const guide: Guide = guides[id];
+      const row = (cells: string[]) => `| ${cells.join(' | ')} |`;
+      return [
+        `## Guide: ${guide.title} (${url(guidePath(id))})`,
+        '',
+        guide.answer,
+        '',
+        `Updated ${formatDate(guide.updated)}. ${guide.sourcesNote}`,
+        ...guide.sources.map(source => `- [${source.label}](${source.href})`),
+        '',
+        ...guide.sections.flatMap(section => [
+          `### ${section.title}`,
+          ...(section.text ?? []).map(text => text.replaceAll('](/', `](${BUSINESS.siteUrl}/`)),
+          ...(section.list ?? []).map(item => `- ${item}`),
+          ...(section.table ? [section.table.caption, '', row(section.table.head), row(section.table.head.map(() => '---')), ...section.table.rows.map(row)] : []),
+          '',
+        ]),
+        ...guide.faqs.flatMap(f => [`**Q: ${f.question}**`, f.answer, '']),
+      ];
+    }),
     '## General FAQs (Home)',
     ...homeFaqs.flatMap(f => [`**Q: ${f.question}**`, f.answer, '']),
     '## Services Overview FAQs',
